@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Impl/IndirectionTable.i.dfy
+
+Total build time: 2683 seconds
+
+Slowest files:
+	364.04	./Impl/IndirectionTable.i.dfy
+	234.5	./lib/Base/BitsetLemmas.i.dfy
+	196.87	./lib/Base/total_order.i.dfy
+	161.45	./lib/Buckets/PackedKV.i.dfy
+	113.74	./lib/Buckets/BucketFlushModel.i.dfy
+	111.19	./BlockCacheSystem/BlockCache.i.dfy
+	99.33	./lib/Buckets/PackedStringArray.i.dfy
+	84.96	./lib/DataStructures/LinearMutableMap.i.dfy
+	81.41	./ByteBlockCacheSystem/Marshalling.i.dfy
+	79.21	./BlockCacheSystem/JournalCache.i.dfy
