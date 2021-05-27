@@ -1,6 +1,8 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification out of resource (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 11 verified, 0 errors, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification inconclusive (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+
+Dafny program verifier finished with 11 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-17.92user 0.36system 0:16.33elapsed 111%CPU (0avgtext+0avgdata 217052maxresident)k
-0inputs+0outputs (0major+98454minor)pagefaults 0swaps
+21.97user 0.40system 0:20.07elapsed 111%CPU (0avgtext+0avgdata 214292maxresident)k
+0inputs+0outputs (0major+87350minor)pagefaults 0swaps

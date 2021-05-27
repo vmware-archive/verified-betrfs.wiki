@@ -7,6 +7,6 @@
 	
 	Dafny program verifier finished with 54 verified, 1 error
 	Command exited with non-zero status 4
-	50.57user 1.07system 0:23.10elapsed 223%CPU (0avgtext+0avgdata 503788maxresident)k
-	0inputs+0outputs (0major+168519minor)pagefaults 0swaps
+	50.22user 1.25system 0:22.40elapsed 229%CPU (0avgtext+0avgdata 503748maxresident)k
+	0inputs+0outputs (0major+169857minor)pagefaults 0swaps
 

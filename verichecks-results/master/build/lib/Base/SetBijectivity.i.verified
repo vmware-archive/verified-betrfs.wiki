@@ -3,4 +3,4 @@ Overall: Success
 Total build time: 3 seconds
 
 Slowest files:
-	3.41	./lib/Base/SetBijectivity.i.dfy
+	3.4	./lib/Base/SetBijectivity.i.dfy
