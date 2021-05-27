@@ -1,8 +1,6 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/EvictImpl.i.dfy(89,9): Verification out of resource (Impl$$EvictImpl.__default.EvictOrDealloc)
 
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/EvictImpl.i.dfy(89,9): Verification inconclusive (Impl$$EvictImpl.__default.EvictOrDealloc)
-
-Dafny program verifier finished with 9 verified, 0 errors, 1 inconclusive
+Dafny program verifier finished with 9 verified, 0 errors, 1 out of resource
 Command exited with non-zero status 4
-84.27user 1.96system 0:51.42elapsed 167%CPU (0avgtext+0avgdata 1618808maxresident)k
-0inputs+0outputs (0major+575717minor)pagefaults 0swaps
+89.70user 2.06system 0:57.53elapsed 159%CPU (0avgtext+0avgdata 1602984maxresident)k
+0inputs+0outputs (0major+574451minor)pagefaults 0swaps

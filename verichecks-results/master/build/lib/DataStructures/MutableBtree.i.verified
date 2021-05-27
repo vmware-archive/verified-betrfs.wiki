@@ -3,16 +3,16 @@ Overall: Fail
 Files failing with verification error
 	./lib/DataStructures/MutableBtree.i.dfy
 
-Total build time: 579 seconds
+Total build time: 582 seconds
 
 Slowest files:
-	195.99	./lib/Base/total_order.i.dfy
-	130.57	./lib/DataStructures/BtreeModel.i.dfy
-	74.68	./lib/Base/total_order_impl.i.dfy
-	53.63	./lib/Base/Sequences.i.dfy
-	50.53	./lib/DataStructures/MutableBtree.i.dfy
-	17.1	./lib/Lang/LinearSequence.i.dfy
-	9.66	./lib/Base/Maps.i.dfy
-	8.64	./lib/Lang/LinearBox.i.dfy
-	5.5	./lib/Lang/LinearSequence.s.dfy
-	5.46	./lib/Base/Arrays.i.dfy
+	197.32	./lib/Base/total_order.i.dfy
+	132.16	./lib/DataStructures/BtreeModel.i.dfy
+	74.22	./lib/Base/total_order_impl.i.dfy
+	54.64	./lib/Base/Sequences.i.dfy
+	50.57	./lib/DataStructures/MutableBtree.i.dfy
+	16.92	./lib/Lang/LinearSequence.i.dfy
+	9.11	./lib/Base/Maps.i.dfy
+	8.59	./lib/Lang/LinearBox.i.dfy
+	5.65	./lib/Lang/LinearSequence.s.dfy
+	5.53	./lib/Base/Arrays.i.dfy

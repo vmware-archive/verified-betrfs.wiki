@@ -3,7 +3,7 @@ Overall: Success
 Total build time: 13 seconds
 
 Slowest files:
-	5.28	./lib/Marshalling/Seqs.i.dfy
-	3.3	./lib/Lang/NativeTypes.s.dfy
-	3.26	./lib/Lang/System/NativeArrays.s.dfy
-	1.8	./lib/Lang/System/SeqComparison.s.dfy
+	5.23	./lib/Marshalling/Seqs.i.dfy
+	3.31	./lib/Lang/NativeTypes.s.dfy
+	3.25	./lib/Lang/System/NativeArrays.s.dfy
+	1.71	./lib/Lang/System/SeqComparison.s.dfy

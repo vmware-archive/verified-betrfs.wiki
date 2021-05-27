@@ -1,3 +1,20 @@
+./lib/DataStructures/LinearContentMutableMap.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Probe)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Remove)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Remove)
+	
+	Dafny program verifier finished with 45 verified, 0 errors, 4 inconclusives
+	Command exited with non-zero status 4
+	69.49user 0.98system 0:28.18elapsed 250%CPU (0avgtext+0avgdata 349984maxresident)k
+	0inputs+0outputs (0major+170445minor)pagefaults 0swaps
+
 ./lib/DataStructures/KMBtree.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](377,2): Error: A postcondition might not hold on this return path.
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](371,18): Related location: This is the postcondition that might not hold.
@@ -9,25 +26,8 @@
 	
 	Dafny program verifier finished with 125 verified, 1 error
 	Command exited with non-zero status 4
-	101.16user 2.49system 0:40.46elapsed 256%CPU (0avgtext+0avgdata 698020maxresident)k
-	0inputs+0outputs (0major+324683minor)pagefaults 0swaps
-
-./lib/DataStructures/LinearContentMutableMap.i.dfy
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Probe)
-	Prover error: Invalid PING response from the prover: unsat
-	
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Remove)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
-	
-	Dafny program verifier finished with 45 verified, 0 errors, 4 inconclusives
-	Command exited with non-zero status 4
-	70.18user 0.88system 0:28.11elapsed 252%CPU (0avgtext+0avgdata 360488maxresident)k
-	0inputs+0outputs (0major+172347minor)pagefaults 0swaps
+	101.41user 2.27system 0:39.98elapsed 259%CPU (0avgtext+0avgdata 683664maxresident)k
+	0inputs+0outputs (0major+335574minor)pagefaults 0swaps
 
 ./lib/DataStructures/MutableBtree.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(390,38): Error: A precondition for this call might not hold.
@@ -38,6 +38,6 @@
 	
 	Dafny program verifier finished with 54 verified, 1 error
 	Command exited with non-zero status 4
-	50.53user 1.11system 0:22.57elapsed 228%CPU (0avgtext+0avgdata 518304maxresident)k
-	0inputs+0outputs (0major+172347minor)pagefaults 0swaps
+	50.57user 1.07system 0:23.10elapsed 223%CPU (0avgtext+0avgdata 503788maxresident)k
+	0inputs+0outputs (0major+168519minor)pagefaults 0swaps
 

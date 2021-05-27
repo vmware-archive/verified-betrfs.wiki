@@ -1,24 +1,22 @@
 Overall: Fail
 
 Files failing with verification error
-	./BlockCacheSystem/JournalInterval.i.dfy
 	./lib/DataStructures/KMBtree.i.dfy
 	./lib/DataStructures/MutableBtree.i.dfy
 
 Files failing with exceeded rlimit
 	./Impl/IndirectionTable.i.dfy
-	./lib/DataStructures/LinearDList.i.dfy
 
-Total build time: 4108 seconds
+Total build time: 4114 seconds
 
 Slowest files:
-	361.12	./Impl/IndirectionTable.i.dfy
-	316.6	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	232.34	./Betree/BetreeInv.i.dfy
-	231.39	./lib/Base/BitsetLemmas.i.dfy
-	195.99	./lib/Base/total_order.i.dfy
-	163.42	./lib/Buckets/PackedKV.i.dfy
-	130.57	./lib/DataStructures/BtreeModel.i.dfy
-	123.53	./lib/Buckets/BucketImpl.i.dfy
-	113.78	./lib/Buckets/BucketFlushModel.i.dfy
-	110.93	./BlockCacheSystem/BlockCache.i.dfy
+	363.27	./Impl/IndirectionTable.i.dfy
+	328.24	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	233.16	./Betree/BetreeInv.i.dfy
+	232.13	./lib/Base/BitsetLemmas.i.dfy
+	197.32	./lib/Base/total_order.i.dfy
+	160.83	./lib/Buckets/PackedKV.i.dfy
+	132.16	./lib/DataStructures/BtreeModel.i.dfy
+	120.3	./lib/Buckets/BucketImpl.i.dfy
+	113.6	./lib/Buckets/BucketFlushModel.i.dfy
+	112.1	./BlockCacheSystem/BlockCache.i.dfy

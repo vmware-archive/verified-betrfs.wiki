@@ -3,6 +3,6 @@ Overall: Success
 Total build time: 9 seconds
 
 Slowest files:
-	4.21	./lib/Lang/System/PackedInts.s.dfy
-	3.3	./lib/Lang/NativeTypes.s.dfy
-	2.27	./lib/Base/PackedIntsLib.i.dfy
+	4.2	./lib/Lang/System/PackedInts.s.dfy
+	3.31	./lib/Lang/NativeTypes.s.dfy
+	2.1	./lib/Base/PackedIntsLib.i.dfy

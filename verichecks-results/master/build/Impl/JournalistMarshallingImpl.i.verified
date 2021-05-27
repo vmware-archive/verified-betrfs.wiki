@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 381 seconds
+Total build time: 379 seconds
 
 Slowest files:
-	53.63	./lib/Base/Sequences.i.dfy
-	41.63	./Impl/JournalistMarshallingModel.i.dfy
-	27.75	./lib/Checksums/CRC32C_Lemmas.i.dfy
-	25.51	./lib/Checksums/F2_X_Lemmas.i.dfy
-	20.51	./lib/Checksums/CRC32CArrayImpl.i.dfy
-	17.1	./lib/Lang/LinearSequence.i.dfy
-	16.89	./Impl/JournalistMarshallingImpl.i.dfy
-	15.84	./BlockCacheSystem/JournalRange.i.dfy
-	14.96	./lib/Checksums/BitLemmas.i.dfy
-	13.45	./lib/Checksums/CRC32C_Lut.i.dfy
+	54.64	./lib/Base/Sequences.i.dfy
+	41.82	./Impl/JournalistMarshallingModel.i.dfy
+	27.65	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.66	./lib/Checksums/F2_X_Lemmas.i.dfy
+	17.92	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	16.92	./lib/Lang/LinearSequence.i.dfy
+	16.1	./Impl/JournalistMarshallingImpl.i.dfy
+	15.9	./BlockCacheSystem/JournalRange.i.dfy
+	14.86	./lib/Checksums/BitLemmas.i.dfy
+	13.78	./ByteBlockCacheSystem/JournalBytes.i.dfy
