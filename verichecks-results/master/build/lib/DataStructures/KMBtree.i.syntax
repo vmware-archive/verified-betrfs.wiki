@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 29 seconds
+Total build time: 26 seconds
 
 Slowest files:
-	4.19	./lib/DataStructures/KMBtree.i.dfy
-	3.53	./lib/DataStructures/MutableBtree.i.dfy
-	3.45	./lib/DataStructures/BtreeModel.i.dfy
-	2.92	./lib/Base/total_order_impl.i.dfy
-	2.52	./lib/Base/total_order.i.dfy
-	1.14	./lib/Base/Message.i.dfy
-	1.05	./lib/Lang/LinearSequence.i.dfy
-	1.01	./lib/Base/Sequences.i.dfy
-	0.98	./lib/Base/Arrays.i.dfy
-	0.73	./lib/Lang/LinearBox.i.dfy
+	3.64	./lib/DataStructures/KMBtree.i.dfy
+	3.14	./lib/DataStructures/MutableBtree.i.dfy
+	3.04	./lib/DataStructures/BtreeModel.i.dfy
+	2.63	./lib/Base/total_order_impl.i.dfy
+	2.11	./lib/Base/total_order.i.dfy
+	0.99	./lib/Base/Message.i.dfy
+	0.91	./lib/Lang/LinearSequence.i.dfy
+	0.89	./lib/Base/Sequences.i.dfy
+	0.85	./lib/Base/Arrays.i.dfy
+	0.65	./lib/Lang/LinearSequence.s.dfy

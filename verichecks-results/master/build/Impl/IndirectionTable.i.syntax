@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 140 seconds
+Total build time: 123 seconds
 
 Slowest files:
-	8.58	./Impl/IndirectionTable.i.dfy
-	6.87	./ByteBlockCacheSystem/Marshalling.i.dfy
-	5.28	./lib/Buckets/PackedKVMarshalling.i.dfy
-	4.81	./BlockCacheSystem/BlockCache.i.dfy
-	4.45	./lib/Buckets/BucketFlushModel.i.dfy
-	4.27	./lib/Buckets/PackedKV.i.dfy
-	4.12	./PivotBetree/PivotBetreeSpec.i.dfy
-	4.11	./lib/Buckets/PackedStringArrayMarshalling.i.dfy
-	4.02	./BlockCacheSystem/JournalCache.i.dfy
-	3.9	./BlockCacheSystem/JournalDisk.i.dfy
+	7.59	./Impl/IndirectionTable.i.dfy
+	5.92	./ByteBlockCacheSystem/Marshalling.i.dfy
+	4.76	./lib/Buckets/PackedKVMarshalling.i.dfy
+	4.23	./BlockCacheSystem/BlockCache.i.dfy
+	4.02	./lib/Buckets/BucketFlushModel.i.dfy
+	3.88	./lib/Buckets/PackedKV.i.dfy
+	3.76	./PivotBetree/PivotBetreeSpec.i.dfy
+	3.69	./BlockCacheSystem/JournalCache.i.dfy
+	3.67	./lib/Buckets/PackedStringArrayMarshalling.i.dfy
+	3.54	./BlockCacheSystem/JournalDisk.i.dfy

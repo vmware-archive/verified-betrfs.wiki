@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 385 seconds
+Total build time: 339 seconds
 
 Slowest files:
-	13.19	./Impl/BookkeepingImpl.i.dfy
-	13.03	./Impl/DeallocImpl.i.dfy
-	12.59	./Impl/IOImpl.i.dfy
-	12.08	./Impl/MarshallingImpl.i.dfy
-	11.77	./Impl/BookkeepingModel.i.dfy
-	11.74	./Impl/IOModel.i.dfy
-	11.51	./Impl/StateBCImpl.i.dfy
-	10.68	./Impl/MarshallingModel.i.dfy
-	10.52	./Impl/StateSectorImpl.i.dfy
-	8.58	./Impl/IndirectionTable.i.dfy
+	11.54	./Impl/DeallocImpl.i.dfy
+	11.48	./Impl/BookkeepingImpl.i.dfy
+	11.29	./Impl/IOImpl.i.dfy
+	10.76	./Impl/MarshallingImpl.i.dfy
+	10.63	./Impl/BookkeepingModel.i.dfy
+	10.24	./Impl/IOModel.i.dfy
+	10.04	./Impl/StateBCImpl.i.dfy
+	9.51	./Impl/MarshallingModel.i.dfy
+	9.37	./Impl/StateSectorImpl.i.dfy
+	7.59	./Impl/IndirectionTable.i.dfy

@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 106 seconds
+Total build time: 93 seconds
 
 Slowest files:
-	5.16	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	5.14	./PivotBetree/StatesViewPivotBetree.i.dfy
-	5.12	./PivotBetree/PivotBetree_Refines_Map.i.dfy
-	5.11	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
-	5.02	./PivotBetree/PivotBetree.i.dfy
-	4.93	./PivotBetree/PivotBetree_Refines_Betree.i.dfy
-	4.45	./lib/Buckets/BucketFlushModel.i.dfy
-	4.33	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
-	4.12	./PivotBetree/PivotBetreeSpec.i.dfy
-	3.77	./lib/Buckets/BucketWeights.i.dfy
+	4.6	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	4.49	./PivotBetree/PivotBetree.i.dfy
+	4.48	./PivotBetree/PivotBetree_Refines_Map.i.dfy
+	4.47	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	4.45	./PivotBetree/StatesViewPivotBetree.i.dfy
+	4.35	./PivotBetree/PivotBetree_Refines_Betree.i.dfy
+	4.02	./lib/Buckets/BucketFlushModel.i.dfy
+	3.81	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	3.76	./PivotBetree/PivotBetreeSpec.i.dfy
+	3.35	./PivotBetree/PivotBetreeBlockInterface.i.dfy

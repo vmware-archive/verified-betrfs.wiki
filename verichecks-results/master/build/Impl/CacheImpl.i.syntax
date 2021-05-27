@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 147 seconds
+Total build time: 130 seconds
 
 Slowest files:
-	8.09	./Impl/CacheImpl.i.dfy
-	7.28	./Impl/NodeImpl.i.dfy
-	6.02	./lib/Buckets/BucketImpl.i.dfy
-	5.96	./Impl/BucketGeneratorImpl.i.dfy
-	5.72	./lib/Buckets/LKMBPKVOps.i.dfy
-	5.16	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	5.02	./PivotBetree/PivotBetree.i.dfy
-	4.45	./lib/Buckets/BucketFlushModel.i.dfy
-	4.33	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
-	4.27	./lib/Buckets/PackedKV.i.dfy
+	6.94	./Impl/CacheImpl.i.dfy
+	6.53	./Impl/NodeImpl.i.dfy
+	5.25	./Impl/BucketGeneratorImpl.i.dfy
+	5.11	./lib/Buckets/LKMBPKVOps.i.dfy
+	5.1	./lib/Buckets/BucketImpl.i.dfy
+	4.6	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	4.49	./PivotBetree/PivotBetree.i.dfy
+	4.02	./lib/Buckets/BucketFlushModel.i.dfy
+	3.88	./lib/Buckets/PackedKV.i.dfy
+	3.81	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy

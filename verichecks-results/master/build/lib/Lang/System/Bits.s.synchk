@@ -1,2 +1,2 @@
-0.67user 0.03system 0:00.73elapsed 96%CPU (0avgtext+0avgdata 67380maxresident)k
-0inputs+0outputs (0major+8784minor)pagefaults 0swaps
+0.59user 0.03system 0:00.65elapsed 95%CPU (0avgtext+0avgdata 60964maxresident)k
+0inputs+0outputs (0major+8641minor)pagefaults 0swaps

@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 15 seconds
+Total build time: 13 seconds
 
 Slowest files:
-	2.97	./lib/Buckets/MapSeqs.i.dfy
-	2.52	./lib/Base/total_order.i.dfy
-	1.21	./lib/Base/Multisets.i.dfy
-	1.14	./lib/Base/Message.i.dfy
-	1.01	./lib/Base/Sequences.i.dfy
-	0.73	./lib/Base/Maps.i.dfy
-	0.73	./lib/Lang/LinearSequence.s.dfy
-	0.7	./lib/Lang/System/NativeArrays.s.dfy
-	0.66	./lib/Base/KeyType.s.dfy
-	0.59	./lib/Lang/System/SeqComparison.s.dfy
+	2.6	./lib/Buckets/MapSeqs.i.dfy
+	2.11	./lib/Base/total_order.i.dfy
+	1.06	./lib/Base/Multisets.i.dfy
+	0.99	./lib/Base/Message.i.dfy
+	0.89	./lib/Base/Sequences.i.dfy
+	0.65	./lib/Lang/LinearSequence.s.dfy
+	0.6	./lib/Base/Maps.i.dfy
+	0.59	./lib/Base/KeyType.s.dfy
+	0.58	./lib/Lang/System/NativeArrays.s.dfy
+	0.53	./lib/Lang/System/SeqComparison.s.dfy

@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 281 seconds
+Total build time: 248 seconds
 
 Slowest files:
-	9.61	./ByteBlockCacheSystem/ByteSystem.i.dfy
-	9.53	./ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.dfy
-	7.48	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
-	7.39	./ByteBlockCacheSystem/ByteCache.i.dfy
-	7.34	./BlockCacheSystem/BetreeJournalSystem.i.dfy
-	7.06	./ByteBlockCacheSystem/InterpretationDiskContents.i.dfy
-	6.94	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
-	6.87	./ByteBlockCacheSystem/Marshalling.i.dfy
-	6.03	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
-	6.02	./BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.dfy
+	8.33	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	8.33	./ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.dfy
+	6.58	./BlockCacheSystem/BetreeJournalSystem.i.dfy
+	6.58	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	6.57	./ByteBlockCacheSystem/ByteCache.i.dfy
+	6.12	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
+	6.1	./ByteBlockCacheSystem/InterpretationDiskContents.i.dfy
+	5.92	./ByteBlockCacheSystem/Marshalling.i.dfy
+	5.26	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+	5.24	./BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.dfy

@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 311 seconds
+Total build time: 274 seconds
 
 Slowest files:
-	9.61	./ByteBlockCacheSystem/ByteSystem.i.dfy
-	9.53	./ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.dfy
-	9.47	./ByteBlockCacheSystem/ByteSystem_Refines_ThreeStateVersionedMap.i.dfy
-	7.48	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
-	7.45	./BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy
-	7.39	./ByteBlockCacheSystem/ByteCache.i.dfy
-	7.37	./BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.dfy
-	7.34	./BlockCacheSystem/BetreeJournalSystem.i.dfy
-	7.06	./ByteBlockCacheSystem/InterpretationDiskContents.i.dfy
-	6.94	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
+	8.33	./ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.dfy
+	8.33	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	8.26	./ByteBlockCacheSystem/ByteSystem_Refines_ThreeStateVersionedMap.i.dfy
+	6.61	./BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.dfy
+	6.58	./BlockCacheSystem/BetreeJournalSystem.i.dfy
+	6.58	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	6.57	./ByteBlockCacheSystem/ByteCache.i.dfy
+	6.5	./BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy
+	6.12	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
+	6.1	./ByteBlockCacheSystem/InterpretationDiskContents.i.dfy

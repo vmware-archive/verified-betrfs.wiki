@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 908 seconds
+Total build time: 795 seconds
 
 Slowest files:
-	17.54	./Impl/MainHandlers.i.dfy
-	14.98	./Impl/CoordinationImpl.i.dfy
-	14.75	./Impl/Mkfs.i.dfy
-	13.78	./Impl/FullImpl.i.dfy
-	13.78	./Impl/HandleWriteResponseImpl.i.dfy
-	13.71	./Impl/InsertImpl.i.dfy
-	13.67	./Impl/HandleReadResponseImpl.i.dfy
-	13.62	./Impl/CommitterImpl.i.dfy
-	13.61	./Impl/FlushPolicyImpl.i.dfy
-	13.43	./Impl/HandleReadResponseModel.i.dfy
+	15.07	./Impl/MainHandlers.i.dfy
+	13.01	./Impl/Mkfs.i.dfy
+	12.66	./Impl/CoordinationImpl.i.dfy
+	12.06	./Impl/HandleReadResponseImpl.i.dfy
+	12.01	./Impl/FullImpl.i.dfy
+	11.91	./Impl/HandleWriteResponseImpl.i.dfy
+	11.8	./Impl/SplitImpl.i.dfy
+	11.77	./Impl/InsertImpl.i.dfy
+	11.74	./Impl/HandleReadResponseModel.i.dfy
+	11.68	./Impl/CommitterImpl.i.dfy

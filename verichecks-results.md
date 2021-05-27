@@ -1,2 +1,2 @@
 - latest
-- master[[Syntax status SVG](verichecks-results/master/build/Impl/Bundle.i.syntax-status.svg)][[Syntax status PDF](verichecks-results/master/build/Impl/Bundle.i.syntax-status.pdf)]
+- master[[Syntax status PDF](verichecks-results/master/build/Impl/Bundle.i.syntax-status.pdf)]
