@@ -1,11 +1,14 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 59 seconds
+Files failing with exceeded rlimit
+	./lib/DataStructures/LinearDList.i.dfy
+
+Total build time: 58 seconds
 
 Slowest files:
-	29.14	./lib/DataStructures/LinearDList.i.dfy
-	17.41	./lib/Lang/LinearSequence.i.dfy
-	5.42	./lib/Lang/LinearSequence.s.dfy
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	2.74	./lib/Lang/LinearMaybe.s.dfy
-	1.75	./lib/Base/Option.s.dfy
+	28.31	./lib/DataStructures/LinearDList.i.dfy
+	17.1	./lib/Lang/LinearSequence.i.dfy
+	5.5	./lib/Lang/LinearSequence.s.dfy
+	3.3	./lib/Lang/NativeTypes.s.dfy
+	2.58	./lib/Lang/LinearMaybe.s.dfy
+	1.69	./lib/Base/Option.s.dfy

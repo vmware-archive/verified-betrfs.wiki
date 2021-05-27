@@ -3,4 +3,4 @@ Overall: Success
 Total build time: 3 seconds
 
 Slowest files:
-	3.33	./lib/Lang/NativeTypes.s.dfy
+	3.3	./lib/Lang/NativeTypes.s.dfy

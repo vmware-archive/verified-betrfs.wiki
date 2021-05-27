@@ -1,18 +1,22 @@
 Overall: Fail
 
+Files failing with verification error
+	./BlockCacheSystem/JournalInterval.i.dfy
+
 Files failing with exceeded rlimit
 	./Impl/IndirectionTable.i.dfy
+	./lib/DataStructures/LinearDList.i.dfy
 
-Total build time: 2709 seconds
+Total build time: 2674 seconds
 
 Slowest files:
-	366.28	./Impl/IndirectionTable.i.dfy
-	229.59	./lib/Base/BitsetLemmas.i.dfy
-	198.19	./lib/Base/total_order.i.dfy
-	164.66	./lib/Buckets/PackedKV.i.dfy
-	118.17	./lib/Buckets/BucketFlushModel.i.dfy
-	112.68	./BlockCacheSystem/BlockCache.i.dfy
-	99.56	./lib/Buckets/PackedStringArray.i.dfy
-	84.29	./lib/DataStructures/LinearMutableMap.i.dfy
-	82.04	./ByteBlockCacheSystem/Marshalling.i.dfy
-	79.46	./BlockCacheSystem/JournalCache.i.dfy
+	361.12	./Impl/IndirectionTable.i.dfy
+	231.39	./lib/Base/BitsetLemmas.i.dfy
+	195.99	./lib/Base/total_order.i.dfy
+	163.42	./lib/Buckets/PackedKV.i.dfy
+	113.78	./lib/Buckets/BucketFlushModel.i.dfy
+	110.93	./BlockCacheSystem/BlockCache.i.dfy
+	97.59	./lib/Buckets/PackedStringArray.i.dfy
+	84.12	./lib/DataStructures/LinearMutableMap.i.dfy
+	81.46	./ByteBlockCacheSystem/Marshalling.i.dfy
+	78.98	./BlockCacheSystem/JournalCache.i.dfy

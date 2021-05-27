@@ -3,5 +3,5 @@ Overall: Success
 Total build time: 5 seconds
 
 Slowest files:
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	1.69	./lib/Lang/System/SeqComparison.s.dfy
+	3.3	./lib/Lang/NativeTypes.s.dfy
+	1.8	./lib/Lang/System/SeqComparison.s.dfy

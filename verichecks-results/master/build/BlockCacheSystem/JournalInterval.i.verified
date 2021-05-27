@@ -1,15 +1,18 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 152 seconds
+Files failing with verification error
+	./BlockCacheSystem/JournalInterval.i.dfy
+
+Total build time: 148 seconds
 
 Slowest files:
-	54.13	./lib/Base/Sequences.i.dfy
-	24.15	./BlockCacheSystem/JournalInterval.i.dfy
-	15.49	./BlockCacheSystem/JournalRange.i.dfy
+	53.63	./lib/Base/Sequences.i.dfy
+	20.39	./BlockCacheSystem/JournalInterval.i.dfy
+	15.84	./BlockCacheSystem/JournalRange.i.dfy
 	12.88	./lib/Base/Message.i.dfy
-	9.29	./BlockCacheSystem/DiskLayout.i.dfy
-	6.58	./PivotBetree/Bounds.i.dfy
-	5.42	./lib/Lang/LinearSequence.s.dfy
-	4.9	./MapSpec/Journal.i.dfy
-	4.3	./lib/Lang/System/PackedInts.s.dfy
-	3.33	./lib/Lang/NativeTypes.s.dfy
+	9.09	./BlockCacheSystem/DiskLayout.i.dfy
+	6.4	./PivotBetree/Bounds.i.dfy
+	5.5	./lib/Lang/LinearSequence.s.dfy
+	5.25	./MapSpec/Journal.i.dfy
+	4.21	./lib/Lang/System/PackedInts.s.dfy
+	3.3	./lib/Lang/NativeTypes.s.dfy

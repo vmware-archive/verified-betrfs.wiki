@@ -1,15 +1,18 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 11457 seconds
+Files failing with verification error
+	./BlockCacheSystem/JournalInterval.i.dfy
+
+Total build time: 11219 seconds
 
 Slowest files:
-	3487.15	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
-	1696.72	./Versions/CompositeView_Refines_TSJMap.i.dfy
-	1426.18	./ByteBlockCacheSystem/ByteSystem.i.dfy
-	868.04	./BlockCacheSystem/BlockSystem.i.dfy
-	332.21	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	238.29	./Betree/BetreeInv.i.dfy
-	234.97	./BlockCacheSystem/JournalSystem.i.dfy
-	198.19	./lib/Base/total_order.i.dfy
-	164.66	./lib/Buckets/PackedKV.i.dfy
-	118.17	./lib/Buckets/BucketFlushModel.i.dfy
+	3444.27	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1615.24	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	1391.57	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	852.98	./BlockCacheSystem/BlockSystem.i.dfy
+	316.6	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	232.34	./Betree/BetreeInv.i.dfy
+	229.28	./BlockCacheSystem/JournalSystem.i.dfy
+	195.99	./lib/Base/total_order.i.dfy
+	163.42	./lib/Buckets/PackedKV.i.dfy
+	113.78	./lib/Buckets/BucketFlushModel.i.dfy
