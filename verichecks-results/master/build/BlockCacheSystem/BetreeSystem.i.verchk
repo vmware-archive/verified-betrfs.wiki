@@ -1,8 +1,6 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeSystem.i.dfy(149,8): Verification out of resource (Impl$$BetreeSystem.__default.BlockCacheMoveStepPreservesInv)
 
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeSystem.i.dfy(149,8): Verification inconclusive (Impl$$BetreeSystem.__default.BlockCacheMoveStepPreservesInv)
-
-Dafny program verifier finished with 16 verified, 0 errors, 1 inconclusive
+Dafny program verifier finished with 16 verified, 0 errors, 1 out of resource
 Command exited with non-zero status 4
-71.73user 1.45system 0:48.60elapsed 150%CPU (0avgtext+0avgdata 963228maxresident)k
-0inputs+0outputs (0major+335165minor)pagefaults 0swaps
+71.24user 1.42system 0:46.43elapsed 156%CPU (0avgtext+0avgdata 953464maxresident)k
+0inputs+0outputs (0major+328441minor)pagefaults 0swaps

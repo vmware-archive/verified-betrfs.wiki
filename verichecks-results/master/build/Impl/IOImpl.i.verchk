@@ -9,13 +9,10 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
 Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IOImpl.i.dfy(423,9): Verification inconclusive (Impl$$IOImpl.__default.PageInNodeResp)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IOImpl.i.dfy(507,9): Verification inconclusive (Impl$$IOImpl.__default.writeNodeResponse)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IOImpl.i.dfy(601,9): Verification inconclusive (Impl$$IOImpl.__default.cleanUp)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IOImpl.i.dfy(507,9): Verification out of resource (Impl$$IOImpl.__default.writeNodeResponse)
 
-Dafny program verifier finished with 26 verified, 0 errors, 3 inconclusives
+Dafny program verifier finished with 27 verified, 0 errors, 1 inconclusive, 1 out of resource
 Command exited with non-zero status 4
-166.75user 3.40system 1:12.93elapsed 233%CPU (0avgtext+0avgdata 2039316maxresident)k
-0inputs+0outputs (0major+800470minor)pagefaults 0swaps
+164.26user 3.28system 1:11.90elapsed 233%CPU (0avgtext+0avgdata 2270044maxresident)k
+0inputs+0outputs (0major+797943minor)pagefaults 0swaps

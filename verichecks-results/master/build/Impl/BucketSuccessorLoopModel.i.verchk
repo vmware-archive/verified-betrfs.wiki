@@ -1,6 +1,4 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketSuccessorLoopModel.i.dfy(96,8): Verification out of resource (Impl$$BucketSuccessorLoopModel.__default.ProcessGeneratorResult)
 
-Dafny program verifier finished with 8 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-34.97user 0.58system 0:29.46elapsed 120%CPU (0avgtext+0avgdata 430916maxresident)k
-0inputs+0outputs (0major+150850minor)pagefaults 0swaps
+Dafny program verifier finished with 9 verified, 0 errors
+33.12user 0.62system 0:27.96elapsed 120%CPU (0avgtext+0avgdata 427896maxresident)k
+0inputs+0outputs (0major+148604minor)pagefaults 0swaps

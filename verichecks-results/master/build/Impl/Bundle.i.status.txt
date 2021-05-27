@@ -1,7 +1,6 @@
 verification error:
-  lib/DataStructures/KMBtree.i.dfy
   lib/DataStructures/MutableBtree.i.dfy
+  lib/DataStructures/KMBtree.i.dfy
 exceeded rlimit:
-  Impl/IOImpl.i.dfy
   lib/DataStructures/LinearContentMutableMap.i.dfy
   Impl/IndirectionTable.i.dfy

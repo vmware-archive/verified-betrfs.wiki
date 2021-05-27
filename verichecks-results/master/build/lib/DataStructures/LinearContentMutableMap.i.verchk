@@ -3,13 +3,16 @@ Prover error: Unexpected prover response (getting info about 'unknown' response)
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Probe)
 Prover error: Invalid PING response from the prover: unsat
 
+Prover error: Invalid PING response from the prover: unsat
+
 Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(675,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Insert)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Remove)
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Remove)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
 
-Dafny program verifier finished with 45 verified, 0 errors, 4 inconclusives
+Dafny program verifier finished with 44 verified, 0 errors, 5 inconclusives
 Command exited with non-zero status 4
-69.76user 0.88system 0:28.53elapsed 247%CPU (0avgtext+0avgdata 353796maxresident)k
-0inputs+0outputs (0major+170385minor)pagefaults 0swaps
+72.50user 0.88system 0:29.27elapsed 250%CPU (0avgtext+0avgdata 363176maxresident)k
+0inputs+0outputs (0major+173358minor)pagefaults 0swaps

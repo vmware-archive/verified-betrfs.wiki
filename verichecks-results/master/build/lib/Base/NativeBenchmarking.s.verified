@@ -3,4 +3,4 @@ Overall: Success
 Total build time: 0 seconds
 
 Slowest files:
-	0.71	./lib/Base/NativeBenchmarking.s.dfy
+	0.72	./lib/Base/NativeBenchmarking.s.dfy

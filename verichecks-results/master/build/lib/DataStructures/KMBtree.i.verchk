@@ -8,5 +8,5 @@ Execution trace:
 
 Dafny program verifier finished with 125 verified, 1 error
 Command exited with non-zero status 4
-101.93user 2.29system 0:41.14elapsed 253%CPU (0avgtext+0avgdata 715180maxresident)k
-0inputs+0outputs (0major+283482minor)pagefaults 0swaps
+100.93user 2.65system 0:39.86elapsed 259%CPU (0avgtext+0avgdata 699780maxresident)k
+0inputs+0outputs (0major+310649minor)pagefaults 0swaps
