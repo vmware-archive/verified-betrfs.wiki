@@ -1,18 +1,15 @@
-Overall: Fail
+Overall: Success
 
-Files failing with verification error
-	./BlockCacheSystem/JournalInterval.i.dfy
-
-Total build time: 1119 seconds
+Total build time: 1134 seconds
 
 Slowest files:
-	230.79	./BlockCacheSystem/JournalSystem.i.dfy
-	197.82	./lib/Base/total_order.i.dfy
-	78.03	./BlockCacheSystem/JournalCache.i.dfy
-	77.1	./Betree/Graph.i.dfy
-	75.33	./lib/Base/total_order_impl.i.dfy
-	68.48	./lib/Buckets/BucketsLib.i.dfy
-	53.64	./lib/Base/Sequences.i.dfy
-	37.0	./lib/Buckets/BoundedPivotsLib.i.dfy
-	33.71	./lib/Buckets/MapSeqs.i.dfy
-	27.73	./lib/Buckets/BucketMap.i.dfy
+	234.97	./BlockCacheSystem/JournalSystem.i.dfy
+	198.19	./lib/Base/total_order.i.dfy
+	79.46	./BlockCacheSystem/JournalCache.i.dfy
+	79.05	./Betree/Graph.i.dfy
+	74.86	./lib/Base/total_order_impl.i.dfy
+	68.55	./lib/Buckets/BucketsLib.i.dfy
+	54.13	./lib/Base/Sequences.i.dfy
+	39.0	./lib/Buckets/BoundedPivotsLib.i.dfy
+	34.32	./lib/Buckets/MapSeqs.i.dfy
+	27.44	./lib/Buckets/BucketMap.i.dfy

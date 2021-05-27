@@ -3,4 +3,4 @@ Overall: Success
 Total build time: 0 seconds
 
 Slowest files:
-	0.91	./BlockCacheSystem/AsyncSectorDiskModelTypes.i.dfy
+	0.9	./BlockCacheSystem/AsyncSectorDiskModelTypes.i.dfy

@@ -7,8 +7,8 @@
 	
 	Dafny program verifier finished with 54 verified, 1 error
 	Command exited with non-zero status 4
-	49.21user 1.26system 0:21.58elapsed 233%CPU (0avgtext+0avgdata 505780maxresident)k
-	0inputs+0outputs (0major+168503minor)pagefaults 0swaps
+	51.11user 1.09system 0:23.93elapsed 218%CPU (0avgtext+0avgdata 504488maxresident)k
+	0inputs+0outputs (0major+172062minor)pagefaults 0swaps
 
 ./lib/DataStructures/KMBtree.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](377,2): Error: A postcondition might not hold on this return path.
@@ -21,6 +21,6 @@
 	
 	Dafny program verifier finished with 125 verified, 1 error
 	Command exited with non-zero status 4
-	100.68user 2.36system 0:40.19elapsed 256%CPU (0avgtext+0avgdata 683836maxresident)k
-	0inputs+0outputs (0major+276904minor)pagefaults 0swaps
+	101.84user 2.34system 0:41.11elapsed 253%CPU (0avgtext+0avgdata 706220maxresident)k
+	0inputs+0outputs (0major+284190minor)pagefaults 0swaps
 

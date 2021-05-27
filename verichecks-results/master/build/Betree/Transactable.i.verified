@@ -1,12 +1,12 @@
 Overall: Success
 
-Total build time: 149 seconds
+Total build time: 152 seconds
 
 Slowest files:
-	77.1	./Betree/Graph.i.dfy
-	53.64	./lib/Base/Sequences.i.dfy
-	10.17	./Betree/Transactable.i.dfy
-	3.28	./lib/Lang/NativeTypes.s.dfy
-	2.27	./lib/Base/mathematics.i.dfy
-	1.66	./lib/Base/Option.s.dfy
-	1.54	./lib/Base/SequencesLite.s.dfy
+	79.05	./Betree/Graph.i.dfy
+	54.13	./lib/Base/Sequences.i.dfy
+	10.42	./Betree/Transactable.i.dfy
+	3.33	./lib/Lang/NativeTypes.s.dfy
+	2.34	./lib/Base/mathematics.i.dfy
+	1.75	./lib/Base/Option.s.dfy
+	1.62	./lib/Base/SequencesLite.s.dfy

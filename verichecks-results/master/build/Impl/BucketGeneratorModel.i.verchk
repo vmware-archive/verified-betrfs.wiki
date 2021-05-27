@@ -1,7 +1,9 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(279,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenPopIsRemove)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(279,8): Verification inconclusive (Impl$$BucketGeneratorModel.__default.GenPopIsRemove)
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(377,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenComposeIsCompose)
 
-Dafny program verifier finished with 28 verified, 0 errors, 2 out of resource
+Dafny program verifier finished with 28 verified, 0 errors, 1 inconclusive, 1 out of resource
 Command exited with non-zero status 4
-73.25user 1.13system 0:32.69elapsed 227%CPU (0avgtext+0avgdata 610272maxresident)k
-0inputs+0outputs (0major+222099minor)pagefaults 0swaps
+74.41user 1.14system 0:32.82elapsed 230%CPU (0avgtext+0avgdata 523832maxresident)k
+0inputs+0outputs (0major+213855minor)pagefaults 0swaps
