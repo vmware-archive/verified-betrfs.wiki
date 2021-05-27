@@ -1,0 +1,14 @@
+Overall: Success
+
+Total build time: 86 seconds
+
+Slowest files:
+	53.64	./lib/Base/Sequences.i.dfy
+	12.7	./lib/Base/Message.i.dfy
+	5.34	./lib/Lang/LinearSequence.s.dfy
+	3.28	./lib/Lang/NativeTypes.s.dfy
+	3.05	./lib/Base/KeyType.s.dfy
+	2.58	./lib/Lang/LinearMaybe.s.dfy
+	2.27	./lib/Base/mathematics.i.dfy
+	1.66	./lib/Base/Option.s.dfy
+	1.54	./lib/Base/SequencesLite.s.dfy
