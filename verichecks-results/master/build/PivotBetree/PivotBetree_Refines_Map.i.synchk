@@ -1,0 +1,4 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/../PivotBetree/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/../PivotBetree/../Betree/../lib/Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+4.47user 0.09system 0:04.35elapsed 105%CPU (0avgtext+0avgdata 166944maxresident)k
+0inputs+0outputs (0major+36447minor)pagefaults 0swaps

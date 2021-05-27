@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 134 seconds
+
+Slowest files:
+	5.27	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+	5.17	./BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.dfy
+	5.15	./BlockCacheSystem/BetreeSystem.i.dfy
+	4.88	./BlockCacheSystem/BlockSystem_Refines_StatesView.i.dfy
+	4.68	./BlockCacheSystem/BlockSystem.i.dfy
+	4.65	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	4.56	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	4.52	./PivotBetree/StatesViewPivotBetree.i.dfy
+	4.49	./BlockCacheSystem/BetreeCache.i.dfy
+	4.47	./PivotBetree/PivotBetree_Refines_Map.i.dfy

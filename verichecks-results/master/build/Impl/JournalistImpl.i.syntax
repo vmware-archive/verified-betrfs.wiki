@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 36 seconds
+
+Slowest files:
+	2.64	./Impl/JournalistImpl.i.dfy
+	2.22	./Impl/JournalistMarshallingImpl.i.dfy
+	1.78	./Impl/JournalistParsingImpl.i.dfy
+	1.76	./Impl/JournalistMarshallingModel.i.dfy
+	1.6	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	1.38	./ByteBlockCacheSystem/JournalBytes.i.dfy
+	1.29	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	1.25	./lib/Checksums/CRC32CImpl.i.dfy
+	1.09	./BlockCacheSystem/JournalRange.i.dfy
+	1.08	./lib/Checksums/CRC32C_Lut.i.dfy

@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 10 seconds
+
+Slowest files:
+	0.89	./Impl/MainDiskIOHandler.s.dfy
+	0.88	./Impl/Main.s.dfy
+	0.87	./ByteBlockCacheSystem/AsyncDiskModel.s.dfy
+	0.85	./MapSpec/ThreeStateVersionedMap.s.dfy
+	0.81	./MapSpec/ThreeStateVersioned.s.dfy
+	0.76	./MapSpec/MapSpec.s.dfy
+	0.67	./lib/Checksums/CRC32C.s.dfy
+	0.62	./lib/Lang/System/F2_X.s.dfy
+	0.59	./lib/Base/KeyType.s.dfy
+	0.59	./MapSpec/UIStateMachine.s.dfy

@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 253 seconds
+
+Slowest files:
+	8.43	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	8.12	./Impl/MkfsModel.i.dfy
+	6.6	./ByteBlockCacheSystem/ByteCache.i.dfy
+	6.56	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	6.56	./BlockCacheSystem/BetreeJournalSystem.i.dfy
+	6.46	./BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.dfy
+	6.23	./ByteBlockCacheSystem/InterpretationDiskContents.i.dfy
+	6.11	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
+	6.09	./ByteBlockCacheSystem/Marshalling.i.dfy
+	5.27	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy

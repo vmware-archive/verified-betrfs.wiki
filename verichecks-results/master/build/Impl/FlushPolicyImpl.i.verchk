@@ -1,9 +1,0 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(103,9): Verification out of resource (Impl$$FlushPolicyImpl.__default.getActionToFlush)
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(158,9): Verification inconclusive (Impl$$FlushPolicyImpl.__default.runFlushPolicy)
-
-Dafny program verifier finished with 4 verified, 0 errors, 1 inconclusive, 1 out of resource
-Command exited with non-zero status 4
-85.82user 2.00system 0:50.23elapsed 174%CPU (0avgtext+0avgdata 1457416maxresident)k
-0inputs+0outputs (0major+583524minor)pagefaults 0swaps

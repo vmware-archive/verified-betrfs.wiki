@@ -1,6 +1,0 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/GrowModel.i.dfy(63,8): Verification out of resource (Impl$$GrowModel.__default.growCorrect)
-
-Dafny program verifier finished with 2 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-58.01user 1.13system 0:46.08elapsed 128%CPU (0avgtext+0avgdata 1051156maxresident)k
-0inputs+0outputs (0major+382362minor)pagefaults 0swaps

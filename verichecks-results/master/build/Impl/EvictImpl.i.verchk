@@ -1,8 +1,0 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/EvictImpl.i.dfy(89,9): Verification inconclusive (Impl$$EvictImpl.__default.EvictOrDealloc)
-
-Dafny program verifier finished with 9 verified, 0 errors, 1 inconclusive
-Command exited with non-zero status 4
-87.89user 2.14system 0:53.91elapsed 167%CPU (0avgtext+0avgdata 1637000maxresident)k
-0inputs+0outputs (0major+573334minor)pagefaults 0swaps

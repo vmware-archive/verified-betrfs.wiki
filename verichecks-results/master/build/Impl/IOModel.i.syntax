@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 266 seconds
+
+Slowest files:
+	10.45	./Impl/IOModel.i.dfy
+	10.09	./Impl/StateBCImpl.i.dfy
+	9.45	./Impl/StateSectorImpl.i.dfy
+	9.2	./Impl/MarshallingModel.i.dfy
+	7.55	./Impl/IndirectionTable.i.dfy
+	7.0	./Impl/CacheImpl.i.dfy
+	6.6	./ByteBlockCacheSystem/ByteCache.i.dfy
+	6.43	./Impl/NodeImpl.i.dfy
+	6.11	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
+	6.09	./ByteBlockCacheSystem/Marshalling.i.dfy

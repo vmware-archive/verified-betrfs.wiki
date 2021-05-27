@@ -1,9 +1,0 @@
-Overall: Success
-
-Total build time: 28 seconds
-
-Slowest files:
-	17.09	./lib/Lang/LinearSequence.i.dfy
-	5.06	./lib/Lang/LinearSequence.s.dfy
-	3.43	./lib/Lang/NativeTypes.s.dfy
-	2.53	./lib/Lang/LinearMaybe.s.dfy

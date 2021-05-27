@@ -1,8 +1,0 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(75,8): Verification inconclusive (Impl$$BetreeSystem__Refines__StatesViewPivotBetree.__default.BlockCacheMoveStepRefines)
-
-Dafny program verifier finished with 12 verified, 0 errors, 1 inconclusive
-Command exited with non-zero status 4
-65.75user 1.36system 0:41.82elapsed 160%CPU (0avgtext+0avgdata 996012maxresident)k
-0inputs+0outputs (0major+358349minor)pagefaults 0swaps

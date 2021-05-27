@@ -1,1 +1,1 @@
-- master  [[Verification summary](verichecks-results/master/build/Impl/Bundle.i.verified)]  [[Verification status SVG](verichecks-results/master/build/Impl/Bundle.i.status.svg)]  [[Verification status PDF](verichecks-results/master/build/Impl/Bundle.i.status.pdf)]  
+- master  \(d47258d135afd96c2f608240032166a3baafc88b\)  [[Syntax status SVG](verichecks-results/master/build/Impl/Bundle.i.syntax-status.svg)]  [[Syntax status PDF](verichecks-results/master/build/Impl/Bundle.i.syntax-status.pdf)]  

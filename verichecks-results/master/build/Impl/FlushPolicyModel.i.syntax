@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 329 seconds
+
+Slowest files:
+	10.84	./Impl/FlushPolicyModel.i.dfy
+	10.74	./Impl/FlushModel.i.dfy
+	10.57	./Impl/SplitModel.i.dfy
+	10.55	./Impl/LeafModel.i.dfy
+	10.45	./Impl/IOModel.i.dfy
+	10.32	./Impl/GrowModel.i.dfy
+	10.22	./Impl/BookkeepingModel.i.dfy
+	10.09	./Impl/StateBCImpl.i.dfy
+	9.45	./Impl/StateSectorImpl.i.dfy
+	9.2	./Impl/MarshallingModel.i.dfy
