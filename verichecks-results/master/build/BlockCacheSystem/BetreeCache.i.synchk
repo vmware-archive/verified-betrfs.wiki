@@ -1,4 +1,4 @@
 /home/runner/work/verified-betrfs/verified-betrfs/BlockCacheSystem/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/BlockCacheSystem/../PivotBetree/../lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-5.23user 0.13system 0:05.45elapsed 98%CPU (0avgtext+0avgdata 179076maxresident)k
-0inputs+0outputs (0major+39415minor)pagefaults 0swaps
+5.23user 0.16system 0:05.36elapsed 100%CPU (0avgtext+0avgdata 177388maxresident)k
+0inputs+0outputs (0major+39257minor)pagefaults 0swaps

@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 681 seconds
+Total build time: 675 seconds
 
 Slowest files:
-	15.09	./Impl/CoordinationImpl.i.dfy
-	14.11	./Impl/CommitterImpl.i.dfy
-	13.75	./Impl/InsertImpl.i.dfy
-	13.74	./Impl/FullImpl.i.dfy
-	13.7	./Impl/FlushPolicyImpl.i.dfy
-	13.43	./Impl/QueryImpl.i.dfy
-	13.4	./Impl/BookkeepingImpl.i.dfy
-	13.38	./Impl/SuccImpl.i.dfy
-	13.38	./Impl/SplitImpl.i.dfy
-	13.3	./Impl/SyncImpl.i.dfy
+	14.98	./Impl/CoordinationImpl.i.dfy
+	13.78	./Impl/FullImpl.i.dfy
+	13.71	./Impl/InsertImpl.i.dfy
+	13.62	./Impl/CommitterImpl.i.dfy
+	13.61	./Impl/FlushPolicyImpl.i.dfy
+	13.37	./Impl/SyncImpl.i.dfy
+	13.33	./Impl/SuccImpl.i.dfy
+	13.32	./Impl/SplitImpl.i.dfy
+	13.31	./Impl/QueryImpl.i.dfy
+	13.19	./Impl/BookkeepingImpl.i.dfy

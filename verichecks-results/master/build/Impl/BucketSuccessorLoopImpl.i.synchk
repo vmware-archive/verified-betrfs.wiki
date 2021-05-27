@@ -3,5 +3,5 @@
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/../DataStructures/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
-6.07user 0.12system 0:06.30elapsed 98%CPU (0avgtext+0avgdata 197100maxresident)k
-0inputs+0outputs (0major+41495minor)pagefaults 0swaps
+6.05user 0.12system 0:06.13elapsed 100%CPU (0avgtext+0avgdata 198120maxresident)k
+0inputs+0outputs (0major+41529minor)pagefaults 0swaps

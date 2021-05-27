@@ -1,3 +1,3 @@
 /home/runner/work/verified-betrfs/verified-betrfs/lib/Base/BitsetLemmas.i.dfy(541,4): Warning: /!\ No terms found to trigger on.
-0.86user 0.02system 0:00.89elapsed 99%CPU (0avgtext+0avgdata 79564maxresident)k
-0inputs+0outputs (0major+11696minor)pagefaults 0swaps
+0.84user 0.05system 0:00.90elapsed 99%CPU (0avgtext+0avgdata 79640maxresident)k
+0inputs+0outputs (0major+11700minor)pagefaults 0swaps

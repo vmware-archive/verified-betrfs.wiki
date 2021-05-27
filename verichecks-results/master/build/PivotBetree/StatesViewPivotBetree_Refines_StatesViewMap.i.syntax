@@ -3,13 +3,13 @@ Overall: Success
 Total build time: 106 seconds
 
 Slowest files:
-	5.17	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	5.14	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
-	5.08	./PivotBetree/PivotBetree_Refines_Map.i.dfy
-	5.07	./PivotBetree/PivotBetree.i.dfy
-	5.03	./PivotBetree/StatesViewPivotBetree.i.dfy
-	4.98	./PivotBetree/PivotBetree_Refines_Betree.i.dfy
-	4.52	./lib/Buckets/BucketFlushModel.i.dfy
-	4.32	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
-	4.2	./PivotBetree/PivotBetreeSpec.i.dfy
-	3.76	./lib/Buckets/BucketWeights.i.dfy
+	5.16	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	5.14	./PivotBetree/StatesViewPivotBetree.i.dfy
+	5.12	./PivotBetree/PivotBetree_Refines_Map.i.dfy
+	5.11	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	5.02	./PivotBetree/PivotBetree.i.dfy
+	4.93	./PivotBetree/PivotBetree_Refines_Betree.i.dfy
+	4.45	./lib/Buckets/BucketFlushModel.i.dfy
+	4.33	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	4.12	./PivotBetree/PivotBetreeSpec.i.dfy
+	3.77	./lib/Buckets/BucketWeights.i.dfy

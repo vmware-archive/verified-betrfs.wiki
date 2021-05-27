@@ -1,3 +1,3 @@
 /home/runner/work/verified-betrfs/verified-betrfs/lib/DataStructures/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
-1.22user 0.05system 0:01.28elapsed 99%CPU (0avgtext+0avgdata 89564maxresident)k
-0inputs+0outputs (0major+14464minor)pagefaults 0swaps
+1.22user 0.06system 0:01.32elapsed 96%CPU (0avgtext+0avgdata 89592maxresident)k
+0inputs+0outputs (0major+14454minor)pagefaults 0swaps

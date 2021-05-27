@@ -1,4 +1,4 @@
 /home/runner/work/verified-betrfs/verified-betrfs/PivotBetree/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/PivotBetree/../Betree/../lib/Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-5.03user 0.15system 0:05.26elapsed 98%CPU (0avgtext+0avgdata 177788maxresident)k
-0inputs+0outputs (0major+37220minor)pagefaults 0swaps
+5.14user 0.10system 0:05.26elapsed 99%CPU (0avgtext+0avgdata 177844maxresident)k
+0inputs+0outputs (0major+37055minor)pagefaults 0swaps

@@ -1,4 +1,4 @@
 /home/runner/work/verified-betrfs/verified-betrfs/lib/Marshalling/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/lib/Marshalling/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-3.88user 0.07system 0:04.17elapsed 94%CPU (0avgtext+0avgdata 146328maxresident)k
-0inputs+0outputs (0major+27141minor)pagefaults 0swaps
+3.69user 0.11system 0:03.89elapsed 97%CPU (0avgtext+0avgdata 142024maxresident)k
+0inputs+0outputs (0major+27267minor)pagefaults 0swaps

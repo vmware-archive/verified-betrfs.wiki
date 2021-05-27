@@ -699,545 +699,425 @@ subgraph cluster_legend {
 "dynamic frames" [style=filled; fillcolor=blue; shape=egg; label="dynamic frames"];
 "syntax ok" [style=filled; fillcolor=green; shape=ellipse; label="syntax ok"];
 }
-"Impl/CacheImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CacheImpl.i.dfy
-8.15s"; href="../Impl/CacheImpl.i.synchk"];
-"Impl/SplitImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SplitImpl.i.dfy
-13.38s"; href="../Impl/SplitImpl.i.synchk"];
-"ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ByteSystem_Refines_BetreeJournalSystem.i.dfy
-9.63s"; href="../ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.synchk"];
-"lib/DataStructures/BitmapModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BitmapModel.i.dfy
-0.88s"; href="../lib/DataStructures/BitmapModel.i.synchk"];
-"lib/Checksums/CRC32C_Lemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32C_Lemmas.i.dfy
-1.85s"; href="../lib/Checksums/CRC32C_Lemmas.i.synchk"];
+"Impl/JournalistImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalistImpl.i.dfy
+2.98s"; href="../Impl/JournalistImpl.i.synchk"];
 "lib/Base/SetBijectivity.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SetBijectivity.i.dfy
 0.62s"; href="../lib/Base/SetBijectivity.i.synchk"];
-"Betree/Transactable.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Transactable.i.dfy
-1.07s"; href="../Betree/Transactable.i.synchk"];
-"ByteBlockCacheSystem/InterpretationDiskContents.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="InterpretationDiskContents.i.dfy
-7.08s"; href="../ByteBlockCacheSystem/InterpretationDiskContents.i.synchk"];
-"BlockCacheSystem/BlockSystem_Refines_StatesView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockSystem_Refines_StatesView.i.dfy
-5.44s"; href="../BlockCacheSystem/BlockSystem_Refines_StatesView.i.synchk"];
-"Impl/DiskOpModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="DiskOpModel.i.dfy
-5.93s"; href="../Impl/DiskOpModel.i.synchk"];
-"Betree/Graph.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Graph.i.dfy
-1.06s"; href="../Betree/Graph.i.synchk"];
-"lib/DataStructures/LinearDList.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearDList.i.dfy
-1.22s"; href="../lib/DataStructures/LinearDList.i.synchk"];
-"BlockCacheSystem/BetreeJournalSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeJournalSystem.i.dfy
-7.37s"; href="../BlockCacheSystem/BetreeJournalSystem.i.synchk"];
-"lib/Buckets/PackedStringArrayMarshalling.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PackedStringArrayMarshalling.i.dfy
-4.09s"; href="../lib/Buckets/PackedStringArrayMarshalling.i.synchk"];
-"Impl/HandleReadResponseImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="HandleReadResponseImpl.i.dfy
-13.69s"; href="../Impl/HandleReadResponseImpl.i.synchk"];
-"Betree/Betree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Betree.i.dfy
-3.12s"; href="../Betree/Betree.i.synchk"];
-"PivotBetree/PivotBetree_Refines_Map.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetree_Refines_Map.i.dfy
-5.08s"; href="../PivotBetree/PivotBetree_Refines_Map.i.synchk"];
-"Impl/BookkeepingImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BookkeepingImpl.i.dfy
-13.4s"; href="../Impl/BookkeepingImpl.i.synchk"];
-"Betree/BetreeSpec.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeSpec.i.dfy
-3.17s"; href="../Betree/BetreeSpec.i.synchk"];
-"lib/Buckets/PackedStringArray.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="PackedStringArray.i.dfy
-3.22s"; href="../lib/Buckets/PackedStringArray.i.synchk"];
-"Impl/BucketSuccessorLoopModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketSuccessorLoopModel.i.dfy
-3.6s"; href="../Impl/BucketSuccessorLoopModel.i.synchk"];
-"lib/Base/PackedIntsLib.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PackedIntsLib.i.dfy
-0.79s"; href="../lib/Base/PackedIntsLib.i.synchk"];
-"PivotBetree/PivotBetree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetree.i.dfy
-5.07s"; href="../PivotBetree/PivotBetree.i.synchk"];
-"Impl/QueryImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="QueryImpl.i.dfy
-13.43s"; href="../Impl/QueryImpl.i.synchk"];
-"lib/Lang/LinearMaybe.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearMaybe.s.dfy
-0.52s"; href="../lib/Lang/LinearMaybe.s.synchk"];
-"Impl/BucketGeneratorModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketGeneratorModel.i.dfy
-3.71s"; href="../Impl/BucketGeneratorModel.i.synchk"];
-"Betree/Betree_Refines_Map.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Betree_Refines_Map.i.dfy
-3.34s"; href="../Betree/Betree_Refines_Map.i.synchk"];
-"lib/Lang/LinearBox.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="LinearBox.i.dfy
-0.72s"; href="../lib/Lang/LinearBox.i.synchk"];
-"lib/Base/total_order.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="total_order.i.dfy
-2.48s"; href="../lib/Base/total_order.i.synchk"];
-"PivotBetree/PivotBetreeSpec.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeSpec.i.dfy
-4.2s"; href="../PivotBetree/PivotBetreeSpec.i.synchk"];
-"lib/DataStructures/LinearMutableMapBase.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearMutableMapBase.i.dfy
-1.14s"; href="../lib/DataStructures/LinearMutableMapBase.i.synchk"];
-"lib/Checksums/F2_X_Lemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="F2_X_Lemmas.i.dfy
-1.25s"; href="../lib/Checksums/F2_X_Lemmas.i.synchk"];
-"BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeSystem_Refines_StatesViewMap.i.dfy
-6.09s"; href="../BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.synchk"];
-"ByteBlockCacheSystem/Marshalling.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Marshalling.i.dfy
-6.94s"; href="../ByteBlockCacheSystem/Marshalling.i.synchk"];
-"Impl/BucketSuccessorLoopImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketSuccessorLoopImpl.i.dfy
-6.07s"; href="../Impl/BucketSuccessorLoopImpl.i.synchk"];
-"lib/Lang/System/NativeArrays.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="NativeArrays.s.dfy
-0.72s"; href="../lib/Lang/System/NativeArrays.s.synchk"];
-"lib/Lang/System/Arithmetic.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Arithmetic.s.dfy
-0.58s"; href="../lib/Lang/System/Arithmetic.s.synchk"];
 "Impl/IndirectionTable.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="IndirectionTable.i.dfy
-8.63s"; href="../Impl/IndirectionTable.i.synchk"];
-"lib/Math/Nonlinear.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Nonlinear.i.dfy
-0.47s"; href="../lib/Math/Nonlinear.i.synchk"];
-"lib/Base/Option.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="Option.s.dfy
-0.49s"; href="../lib/Base/Option.s.synchk"];
-"lib/Buckets/BucketImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketImpl.i.dfy
-5.84s"; href="../lib/Buckets/BucketImpl.i.synchk"];
-"Impl/FlushImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="FlushImpl.i.dfy
-13.07s"; href="../Impl/FlushImpl.i.synchk"];
-"BlockCacheSystem/JournalDisk.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalDisk.i.dfy
-3.94s"; href="../BlockCacheSystem/JournalDisk.i.synchk"];
-"ByteBlockCacheSystem/InterpretationDisk.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="InterpretationDisk.i.dfy
-7.52s"; href="../ByteBlockCacheSystem/InterpretationDisk.i.synchk"];
-"BlockCacheSystem/BlockDisk.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockDisk.i.dfy
-3.68s"; href="../BlockCacheSystem/BlockDisk.i.synchk"];
-"Impl/FullImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="FullImpl.i.dfy
-13.74s"; href="../Impl/FullImpl.i.synchk"];
-"Impl/IOModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="IOModel.i.dfy
-11.84s"; href="../Impl/IOModel.i.synchk"];
-"lib/Lang/NativeTypes.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="NativeTypes.s.dfy
-0.57s"; href="../lib/Lang/NativeTypes.s.synchk"];
-"Impl/MarshallingImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MarshallingImpl.i.dfy
-12.24s"; href="../Impl/MarshallingImpl.i.synchk"];
-"Impl/SuccModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SuccModel.i.dfy
-12.31s"; href="../Impl/SuccModel.i.synchk"];
-"lib/Marshalling/Maps.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Maps.i.dfy
-0.64s"; href="../lib/Marshalling/Maps.i.synchk"];
-"lib/Lang/LinearSequence.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearSequence.i.dfy
-1.02s"; href="../lib/Lang/LinearSequence.i.synchk"];
-"Impl/SuccImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="SuccImpl.i.dfy
-13.38s"; href="../Impl/SuccImpl.i.synchk"];
-"lib/Marshalling/Seqs.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Seqs.i.dfy
-0.8s"; href="../lib/Marshalling/Seqs.i.synchk"];
-"lib/Lang/System/F2_X.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="F2_X.s.dfy
-0.72s"; href="../lib/Lang/System/F2_X.s.synchk"];
-"BlockCacheSystem/BlockCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockCache.i.dfy
-4.81s"; href="../BlockCacheSystem/BlockCache.i.synchk"];
-"lib/Base/MathAxioms.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MathAxioms.s.dfy
-0.54s"; href="../lib/Base/MathAxioms.s.synchk"];
-"Versions/StatesViewMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StatesViewMap.i.dfy
-0.94s"; href="../Versions/StatesViewMap.i.synchk"];
-"lib/Buckets/BucketsLib.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketsLib.i.dfy
-3.53s"; href="../lib/Buckets/BucketsLib.i.synchk"];
-"Impl/DeallocImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="DeallocImpl.i.dfy
-13.23s"; href="../Impl/DeallocImpl.i.synchk"];
-"lib/Base/Arrays.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="Arrays.i.dfy
-0.97s"; href="../lib/Base/Arrays.i.synchk"];
-"lib/Math/Math.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Math.i.dfy
-0.57s"; href="../lib/Math/Math.i.synchk"];
-"lib/DataStructures/LruModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LruModel.i.dfy
-1.06s"; href="../lib/DataStructures/LruModel.i.synchk"];
-"lib/Math/ModLemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ModLemmas.i.dfy
-0.57s"; href="../lib/Math/ModLemmas.i.synchk"];
-"lib/Base/Maps.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Maps.i.dfy
-0.75s"; href="../lib/Base/Maps.i.synchk"];
-"PivotBetree/PivotBetreeSpecRefinement.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeSpecRefinement.i.dfy
-5.17s"; href="../PivotBetree/PivotBetreeSpecRefinement.i.synchk"];
-"Impl/HandleReadResponseModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="HandleReadResponseModel.i.dfy
-13.61s"; href="../Impl/HandleReadResponseModel.i.synchk"];
-"Impl/BookkeepingModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BookkeepingModel.i.dfy
-11.77s"; href="../Impl/BookkeepingModel.i.synchk"];
-"lib/Base/Message.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Message.i.dfy
-1.11s"; href="../lib/Base/Message.i.synchk"];
-"lib/DataStructures/LinearLru.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearLru.i.dfy
-2.22s"; href="../lib/DataStructures/LinearLru.i.synchk"];
-"BlockCacheSystem/JournalCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalCache.i.dfy
-4.03s"; href="../BlockCacheSystem/JournalCache.i.synchk"];
-"MapSpec/UI.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="UI.s.dfy
-0.67s"; href="../MapSpec/UI.s.synchk"];
-"Versions/JournalView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalView.i.dfy
-1.36s"; href="../Versions/JournalView.i.synchk"];
-"Impl/HandleWriteResponseImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="HandleWriteResponseImpl.i.dfy
-14.01s"; href="../Impl/HandleWriteResponseImpl.i.synchk"];
-"lib/Buckets/PackedKV.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="PackedKV.i.dfy
-4.25s"; href="../lib/Buckets/PackedKV.i.synchk"];
-"Impl/JournalistMarshallingModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalistMarshallingModel.i.dfy
-1.94s"; href="../Impl/JournalistMarshallingModel.i.synchk"];
-"lib/Lang/Inout.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Inout.i.dfy
-0.49s"; href="../lib/Lang/Inout.i.synchk"];
-"Versions/CompositeView_Refines_ThreeStateVersionedMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CompositeView_Refines_ThreeStateVersionedMap.i.dfy
-1.61s"; href="../Versions/CompositeView_Refines_ThreeStateVersionedMap.i.synchk"];
-"ByteBlockCacheSystem/ByteSystem_Refines_ThreeStateVersionedMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ByteSystem_Refines_ThreeStateVersionedMap.i.dfy
-9.69s"; href="../ByteBlockCacheSystem/ByteSystem_Refines_ThreeStateVersionedMap.i.synchk"];
-"Versions/StatesView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StatesView.i.dfy
-0.88s"; href="../Versions/StatesView.i.synchk"];
-"Impl/FlushPolicyImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="FlushPolicyImpl.i.dfy
-13.7s"; href="../Impl/FlushPolicyImpl.i.synchk"];
-"Betree/BlockInterface.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockInterface.i.dfy
-1.24s"; href="../Betree/BlockInterface.i.synchk"];
-"Impl/StateBCImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StateBCImpl.i.dfy
-11.51s"; href="../Impl/StateBCImpl.i.synchk"];
-"lib/Marshalling/GenericMarshalling.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="GenericMarshalling.i.dfy
-3.88s"; href="../lib/Marshalling/GenericMarshalling.i.synchk"];
-"MapSpec/UIStateMachine.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="UIStateMachine.s.dfy
-0.7s"; href="../MapSpec/UIStateMachine.s.synchk"];
-"lib/Buckets/BucketFlushModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketFlushModel.i.dfy
-4.52s"; href="../lib/Buckets/BucketFlushModel.i.synchk"];
-"BlockCacheSystem/BetreeSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeSystem.i.dfy
-5.97s"; href="../BlockCacheSystem/BetreeSystem.i.synchk"];
-"lib/Lang/LinearSequence.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearSequence.s.dfy
-0.74s"; href="../lib/Lang/LinearSequence.s.synchk"];
-"Impl/JournalistMarshallingImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="JournalistMarshallingImpl.i.dfy
-2.4s"; href="../Impl/JournalistMarshallingImpl.i.synchk"];
-"lib/Lang/System/SeqComparison.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SeqComparison.s.dfy
-0.6s"; href="../lib/Lang/System/SeqComparison.s.synchk"];
-"lib/Base/DebugAccumulator.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="DebugAccumulator.i.dfy
-0.72s"; href="../lib/Base/DebugAccumulator.i.synchk"];
-"lib/Base/Sets.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Sets.i.dfy
-0.58s"; href="../lib/Base/Sets.i.synchk"];
-"Impl/GrowModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="GrowModel.i.dfy
-12.11s"; href="../Impl/GrowModel.i.synchk"];
-"BlockCacheSystem/AsyncSectorDiskModelTypes.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="AsyncSectorDiskModelTypes.i.dfy
-0.39s"; href="../BlockCacheSystem/AsyncSectorDiskModelTypes.i.synchk"];
-"PivotBetree/StatesViewPivotBetree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StatesViewPivotBetree.i.dfy
-5.03s"; href="../PivotBetree/StatesViewPivotBetree.i.synchk"];
-"Impl/LeafModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LeafModel.i.dfy
-12.07s"; href="../Impl/LeafModel.i.synchk"];
-"BlockCacheSystem/JournalSystem_Refines_JournalView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalSystem_Refines_JournalView.i.dfy
-4.67s"; href="../BlockCacheSystem/JournalSystem_Refines_JournalView.i.synchk"];
-"lib/Lang/LinearBox.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="LinearBox.s.dfy
-0.62s"; href="../lib/Lang/LinearBox.s.synchk"];
-"BlockCacheSystem/BlockSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockSystem.i.dfy
-5.45s"; href="../BlockCacheSystem/BlockSystem.i.synchk"];
-"Impl/MarshallingModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MarshallingModel.i.dfy
-10.8s"; href="../Impl/MarshallingModel.i.synchk"];
-"Impl/QueryModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="QueryModel.i.dfy
-11.81s"; href="../Impl/QueryModel.i.synchk"];
-"lib/DataStructures/LinearMutableMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearMutableMap.i.dfy
-2.01s"; href="../lib/DataStructures/LinearMutableMap.i.synchk"];
-"ByteBlockCacheSystem/ByteCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ByteCache.i.dfy
-7.52s"; href="../ByteBlockCacheSystem/ByteCache.i.synchk"];
-"lib/Buckets/PackedKVMarshalling.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PackedKVMarshalling.i.dfy
-5.26s"; href="../lib/Buckets/PackedKVMarshalling.i.synchk"];
-"Impl/InsertImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="InsertImpl.i.dfy
-13.75s"; href="../Impl/InsertImpl.i.synchk"];
-"lib/Lang/System/Bits.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Bits.s.dfy
-0.65s"; href="../lib/Lang/System/Bits.s.synchk"];
-"MapSpec/ThreeStateVersionedMap.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ThreeStateVersionedMap.s.dfy
-0.88s"; href="../MapSpec/ThreeStateVersionedMap.s.synchk"];
-"lib/Lang/System/PackedInts.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="PackedInts.s.dfy
-0.74s"; href="../lib/Lang/System/PackedInts.s.synchk"];
-"BlockCacheSystem/JournalRange.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalRange.i.dfy
-1.34s"; href="../BlockCacheSystem/JournalRange.i.synchk"];
-"lib/Checksums/BitLemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BitLemmas.i.dfy
-1.24s"; href="../lib/Checksums/BitLemmas.i.synchk"];
-"Impl/MainDiskIOHandler.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="MainDiskIOHandler.s.dfy
-0.98s"; href="../Impl/MainDiskIOHandler.s.synchk"];
-"BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
-6.05s"; href="../BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.synchk"];
-"lib/Checksums/CRC32C_PowDef.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32C_PowDef.i.dfy
-0.71s"; href="../lib/Checksums/CRC32C_PowDef.i.synchk"];
-"MapSpec/TSJMap_Refines_ThreeStateVersionedMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="TSJMap_Refines_ThreeStateVersionedMap.i.dfy
-1.56s"; href="../MapSpec/TSJMap_Refines_ThreeStateVersionedMap.i.synchk"];
-"Impl/CommitterImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="CommitterImpl.i.dfy
-14.11s"; href="../Impl/CommitterImpl.i.synchk"];
-"BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeJournalSystem_Refines_CompositeView.i.dfy
-7.67s"; href="../BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.synchk"];
-"Impl/BucketGeneratorImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketGeneratorImpl.i.dfy
-5.97s"; href="../Impl/BucketGeneratorImpl.i.synchk"];
-"Versions/VOp.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="VOp.i.dfy
-0.84s"; href="../Versions/VOp.i.synchk"];
-"ByteBlockCacheSystem/AsyncDiskModel.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="AsyncDiskModel.s.dfy
-0.99s"; href="../ByteBlockCacheSystem/AsyncDiskModel.s.synchk"];
-"Impl/FlushModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="FlushModel.i.dfy
-12.05s"; href="../Impl/FlushModel.i.synchk"];
-"Versions/CompositeView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CompositeView.i.dfy
-1.55s"; href="../Versions/CompositeView.i.synchk"];
-"Impl/CoordinationImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="CoordinationImpl.i.dfy
-15.09s"; href="../Impl/CoordinationImpl.i.synchk"];
-"lib/Base/mathematics.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="mathematics.i.dfy
-0.56s"; href="../lib/Base/mathematics.i.synchk"];
-"BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy
-7.51s"; href="../BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.synchk"];
-"BlockCacheSystem/BlockJournalCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockJournalCache.i.dfy
-5.8s"; href="../BlockCacheSystem/BlockJournalCache.i.synchk"];
-"lib/Base/Sequences.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="Sequences.i.dfy
-1.03s"; href="../lib/Base/Sequences.i.synchk"];
-"ByteBlockCacheSystem/JournalBytes.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalBytes.i.dfy
-1.64s"; href="../ByteBlockCacheSystem/JournalBytes.i.synchk"];
-"lib/DataStructures/BtreeModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BtreeModel.i.dfy
-3.44s"; href="../lib/DataStructures/BtreeModel.i.synchk"];
-"Impl/BlockAllocatorModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockAllocatorModel.i.dfy
-0.97s"; href="../Impl/BlockAllocatorModel.i.synchk"];
-"lib/DataStructures/KMBtree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="KMBtree.i.dfy
-4.19s"; href="../lib/DataStructures/KMBtree.i.synchk"];
-"Impl/InsertModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="InsertModel.i.dfy
-12.5s"; href="../Impl/InsertModel.i.synchk"];
-"lib/Checksums/CRC32C.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32C.s.dfy
-0.74s"; href="../lib/Checksums/CRC32C.s.synchk"];
-"Impl/AllocationReport.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="AllocationReport.i.dfy
-7.31s"; href="../Impl/AllocationReport.i.synchk"];
-"Impl/LeafImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LeafImpl.i.dfy
-13.23s"; href="../Impl/LeafImpl.i.synchk"];
-"PivotBetree/PivotBetree_Refines_Betree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetree_Refines_Betree.i.dfy
-4.98s"; href="../PivotBetree/PivotBetree_Refines_Betree.i.synchk"];
-"lib/DataStructures/MutableBtree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MutableBtree.i.dfy
-3.54s"; href="../lib/DataStructures/MutableBtree.i.synchk"];
-"lib/DataStructures/LinearContentMutableMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearContentMutableMap.i.dfy
-1.79s"; href="../lib/DataStructures/LinearContentMutableMap.i.synchk"];
-"Impl/IOImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="IOImpl.i.dfy
-12.7s"; href="../Impl/IOImpl.i.synchk"];
-"lib/Base/KeyType.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="KeyType.s.dfy
-0.68s"; href="../lib/Base/KeyType.s.synchk"];
-"BlockCacheSystem/BetreeCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeCache.i.dfy
-5.23s"; href="../BlockCacheSystem/BetreeCache.i.synchk"];
-"MapSpec/TSJMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="TSJMap.i.dfy
-1.42s"; href="../MapSpec/TSJMap.i.synchk"];
-"MapSpec/MapSpec.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MapSpec.s.dfy
-0.85s"; href="../MapSpec/MapSpec.s.synchk"];
-"BlockCacheSystem/DiskLayout.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="DiskLayout.i.dfy
-0.84s"; href="../BlockCacheSystem/DiskLayout.i.synchk"];
-"Betree/BetreeInv.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeInv.i.dfy
-3.47s"; href="../Betree/BetreeInv.i.synchk"];
-"Impl/BlockAllocatorImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockAllocatorImpl.i.dfy
-1.16s"; href="../Impl/BlockAllocatorImpl.i.synchk"];
-"lib/Base/total_order_impl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="total_order_impl.i.dfy
-2.97s"; href="../lib/Base/total_order_impl.i.synchk"];
-"lib/Buckets/BucketMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketMap.i.dfy
-3.32s"; href="../lib/Buckets/BucketMap.i.synchk"];
-"lib/Base/LinearOption.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="LinearOption.i.dfy
-0.6s"; href="../lib/Base/LinearOption.i.synchk"];
-"lib/DataStructures/BitmapImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BitmapImpl.i.dfy
-1.0s"; href="../lib/DataStructures/BitmapImpl.i.synchk"];
-"lib/Base/NativeBenchmarking.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="NativeBenchmarking.s.dfy
-0.41s"; href="../lib/Base/NativeBenchmarking.s.synchk"];
+8.58s"; href="../Impl/IndirectionTable.i.synchk"];
+"lib/Checksums/F2_X_Lemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="F2_X_Lemmas.i.dfy
+1.24s"; href="../lib/Checksums/F2_X_Lemmas.i.synchk"];
 "Versions/CompositeView_Refines_TSJMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CompositeView_Refines_TSJMap.i.dfy
-1.63s"; href="../Versions/CompositeView_Refines_TSJMap.i.synchk"];
-"BlockCacheSystem/JournalInterval.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalInterval.i.dfy
-1.55s"; href="../BlockCacheSystem/JournalInterval.i.synchk"];
-"lib/Base/Multisets.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="Multisets.i.dfy
-1.18s"; href="../lib/Base/Multisets.i.synchk"];
-"Impl/MainHandlers.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MainHandlers.i.dfy
-17.61s"; href="../Impl/MainHandlers.i.synchk"];
-"BlockCacheSystem/SectorType.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SectorType.i.dfy
-3.63s"; href="../BlockCacheSystem/SectorType.i.synchk"];
-"lib/Marshalling/Util.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="Util.i.dfy
-0.85s"; href="../lib/Marshalling/Util.i.synchk"];
-"ByteBlockCacheSystem/ByteSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ByteSystem.i.dfy
-9.84s"; href="../ByteBlockCacheSystem/ByteSystem.i.synchk"];
-"lib/Buckets/BucketWeights.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketWeights.i.dfy
-3.76s"; href="../lib/Buckets/BucketWeights.i.synchk"];
-"Impl/DiskOpImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="DiskOpImpl.i.dfy
-7.61s"; href="../Impl/DiskOpImpl.i.synchk"];
-"PivotBetree/PivotBetreeSpecWFNodes.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeSpecWFNodes.i.dfy
-4.32s"; href="../PivotBetree/PivotBetreeSpecWFNodes.i.synchk"];
-"Impl/Mkfs.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Mkfs.i.dfy
-14.89s"; href="../Impl/Mkfs.i.synchk"];
-"lib/Buckets/MapSeqs.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MapSeqs.i.dfy
-3.01s"; href="../lib/Buckets/MapSeqs.i.synchk"];
-"lib/Base/BitsetLemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BitsetLemmas.i.dfy
-0.86s"; href="../lib/Base/BitsetLemmas.i.synchk"];
-"Impl/StateSectorImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StateSectorImpl.i.dfy
-10.61s"; href="../Impl/StateSectorImpl.i.synchk"];
-"MapSpec/Journal.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Journal.i.dfy
-1.16s"; href="../MapSpec/Journal.i.synchk"];
-"lib/Base/SequencesLite.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SequencesLite.s.dfy
-0.44s"; href="../lib/Base/SequencesLite.s.synchk"];
-"BlockCacheSystem/BlockJournalDisk.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockJournalDisk.i.dfy
-3.94s"; href="../BlockCacheSystem/BlockJournalDisk.i.synchk"];
-"Impl/SyncImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="SyncImpl.i.dfy
-13.3s"; href="../Impl/SyncImpl.i.synchk"];
-"Impl/JournalistImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalistImpl.i.dfy
-3.04s"; href="../Impl/JournalistImpl.i.synchk"];
-"lib/Base/MapRemove.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MapRemove.s.dfy
-0.58s"; href="../lib/Base/MapRemove.s.synchk"];
-"PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
-5.14s"; href="../PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.synchk"];
-"Impl/GrowImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="GrowImpl.i.dfy
-13.11s"; href="../Impl/GrowImpl.i.synchk"];
-"MapSpec/TSJ.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="TSJ.i.dfy
-1.31s"; href="../MapSpec/TSJ.i.synchk"];
-"lib/Checksums/CRC32C_Lut.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32C_Lut.i.dfy
-1.3s"; href="../lib/Checksums/CRC32C_Lut.i.synchk"];
-"Impl/JournalistParsingImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="JournalistParsingImpl.i.dfy
-2.1s"; href="../Impl/JournalistParsingImpl.i.synchk"];
-"Impl/Bundle.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Bundle.i.dfy
-17.65s"; href="../Impl/Bundle.i.synchk"];
-"Impl/Main.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="Main.s.dfy
-1.06s"; href="../Impl/Main.s.synchk"];
-"MapSpec/ThreeStateVersioned.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ThreeStateVersioned.s.dfy
-0.87s"; href="../MapSpec/ThreeStateVersioned.s.synchk"];
+1.58s"; href="../Versions/CompositeView_Refines_TSJMap.i.synchk"];
 "lib/Buckets/BucketIteratorModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketIteratorModel.i.dfy
 3.5s"; href="../lib/Buckets/BucketIteratorModel.i.synchk"];
+"Impl/BlockAllocatorModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockAllocatorModel.i.dfy
+0.97s"; href="../Impl/BlockAllocatorModel.i.synchk"];
+"MapSpec/TSJMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="TSJMap.i.dfy
+1.41s"; href="../MapSpec/TSJMap.i.synchk"];
+"BlockCacheSystem/JournalInterval.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalInterval.i.dfy
+1.58s"; href="../BlockCacheSystem/JournalInterval.i.synchk"];
+"BlockCacheSystem/BlockCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockCache.i.dfy
+4.81s"; href="../BlockCacheSystem/BlockCache.i.synchk"];
+"Impl/FlushModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="FlushModel.i.dfy
+11.89s"; href="../Impl/FlushModel.i.synchk"];
+"lib/Math/Math.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Math.i.dfy
+0.57s"; href="../lib/Math/Math.i.synchk"];
+"Impl/HandleReadResponseModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="HandleReadResponseModel.i.dfy
+13.43s"; href="../Impl/HandleReadResponseModel.i.synchk"];
+"lib/DataStructures/LinearContentMutableMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearContentMutableMap.i.dfy
+1.81s"; href="../lib/DataStructures/LinearContentMutableMap.i.synchk"];
+"lib/Base/PackedIntsLib.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PackedIntsLib.i.dfy
+0.76s"; href="../lib/Base/PackedIntsLib.i.synchk"];
+"Impl/NodeImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="NodeImpl.i.dfy
+7.28s"; href="../Impl/NodeImpl.i.synchk"];
+"lib/Lang/NativeTypes.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="NativeTypes.s.dfy
+0.57s"; href="../lib/Lang/NativeTypes.s.synchk"];
+"lib/Buckets/BucketsLib.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketsLib.i.dfy
+3.49s"; href="../lib/Buckets/BucketsLib.i.synchk"];
+"ByteBlockCacheSystem/InterpretationDiskContents.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="InterpretationDiskContents.i.dfy
+7.06s"; href="../ByteBlockCacheSystem/InterpretationDiskContents.i.synchk"];
+"lib/Buckets/PackedStringArrayMarshalling.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PackedStringArrayMarshalling.i.dfy
+4.11s"; href="../lib/Buckets/PackedStringArrayMarshalling.i.synchk"];
+"lib/Buckets/BoundedPivotsLib.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BoundedPivotsLib.i.dfy
+3.06s"; href="../lib/Buckets/BoundedPivotsLib.i.synchk"];
+"lib/Lang/LinearSequence.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearSequence.i.dfy
+1.05s"; href="../lib/Lang/LinearSequence.i.synchk"];
+"lib/Base/NativeBenchmarking.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="NativeBenchmarking.s.dfy
+0.42s"; href="../lib/Base/NativeBenchmarking.s.synchk"];
+"Impl/EvictImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="EvictImpl.i.dfy
+13.14s"; href="../Impl/EvictImpl.i.synchk"];
+"lib/Base/Sequences.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="Sequences.i.dfy
+1.01s"; href="../lib/Base/Sequences.i.synchk"];
+"lib/Lang/LinearSequence.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearSequence.s.dfy
+0.73s"; href="../lib/Lang/LinearSequence.s.synchk"];
+"lib/Base/LinearOption.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="LinearOption.i.dfy
+0.58s"; href="../lib/Base/LinearOption.i.synchk"];
+"lib/Base/Arrays.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="Arrays.i.dfy
+0.98s"; href="../lib/Base/Arrays.i.synchk"];
+"Impl/QueryModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="QueryModel.i.dfy
+11.73s"; href="../Impl/QueryModel.i.synchk"];
+"Versions/VOp.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="VOp.i.dfy
+0.85s"; href="../Versions/VOp.i.synchk"];
+"BlockCacheSystem/DiskLayout.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="DiskLayout.i.dfy
+0.85s"; href="../BlockCacheSystem/DiskLayout.i.synchk"];
+"BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeSystem_Refines_StatesViewMap.i.dfy
+6.02s"; href="../BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.synchk"];
+"Impl/SplitModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SplitModel.i.dfy
+11.85s"; href="../Impl/SplitModel.i.synchk"];
+"BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+6.03s"; href="../BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.synchk"];
+"lib/Lang/LinearBox.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="LinearBox.s.dfy
+0.65s"; href="../lib/Lang/LinearBox.s.synchk"];
+"lib/Buckets/PackedKV.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="PackedKV.i.dfy
+4.27s"; href="../lib/Buckets/PackedKV.i.synchk"];
+"lib/DataStructures/BitmapModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BitmapModel.i.dfy
+0.89s"; href="../lib/DataStructures/BitmapModel.i.synchk"];
+"Impl/FlushPolicyModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="FlushPolicyModel.i.dfy
+12.17s"; href="../Impl/FlushPolicyModel.i.synchk"];
+"Impl/JournalistParsingImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="JournalistParsingImpl.i.dfy
+2.1s"; href="../Impl/JournalistParsingImpl.i.synchk"];
+"lib/Base/DebugAccumulator.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="DebugAccumulator.i.dfy
+0.68s"; href="../lib/Base/DebugAccumulator.i.synchk"];
+"Versions/StatesViewMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StatesViewMap.i.dfy
+0.95s"; href="../Versions/StatesViewMap.i.synchk"];
+"lib/Base/total_order_impl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="total_order_impl.i.dfy
+2.92s"; href="../lib/Base/total_order_impl.i.synchk"];
+"BlockCacheSystem/BlockJournalCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockJournalCache.i.dfy
+5.67s"; href="../BlockCacheSystem/BlockJournalCache.i.synchk"];
+"Impl/BucketSuccessorLoopModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketSuccessorLoopModel.i.dfy
+3.62s"; href="../Impl/BucketSuccessorLoopModel.i.synchk"];
+"lib/Buckets/BucketWeights.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketWeights.i.dfy
+3.77s"; href="../lib/Buckets/BucketWeights.i.synchk"];
+"Betree/Transactable.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Transactable.i.dfy
+1.08s"; href="../Betree/Transactable.i.synchk"];
+"lib/Base/total_order.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="total_order.i.dfy
+2.52s"; href="../lib/Base/total_order.i.synchk"];
 "PivotBetree/PivotBetreeGraph.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeGraph.i.dfy
-3.59s"; href="../PivotBetree/PivotBetreeGraph.i.synchk"];
-"lib/DataStructures/LinearUSeq.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearUSeq.i.dfy
-2.23s"; href="../lib/DataStructures/LinearUSeq.i.synchk"];
+3.57s"; href="../PivotBetree/PivotBetreeGraph.i.synchk"];
+"lib/Lang/System/Arithmetic.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Arithmetic.s.dfy
+0.59s"; href="../lib/Lang/System/Arithmetic.s.synchk"];
+"Impl/SyncImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="SyncImpl.i.dfy
+13.37s"; href="../Impl/SyncImpl.i.synchk"];
+"ByteBlockCacheSystem/JournalBytes.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalBytes.i.dfy
+1.64s"; href="../ByteBlockCacheSystem/JournalBytes.i.synchk"];
+"Impl/SplitImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SplitImpl.i.dfy
+13.32s"; href="../Impl/SplitImpl.i.synchk"];
+"Betree/BetreeInv.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeInv.i.dfy
+3.44s"; href="../Betree/BetreeInv.i.synchk"];
+"lib/Lang/System/Bits.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Bits.s.dfy
+0.67s"; href="../lib/Lang/System/Bits.s.synchk"];
+"lib/Lang/LinearBox.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="LinearBox.i.dfy
+0.73s"; href="../lib/Lang/LinearBox.i.synchk"];
+"Impl/LeafImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LeafImpl.i.dfy
+13.03s"; href="../Impl/LeafImpl.i.synchk"];
+"BlockCacheSystem/BlockDisk.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockDisk.i.dfy
+3.68s"; href="../BlockCacheSystem/BlockDisk.i.synchk"];
+"Impl/LeafModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LeafModel.i.dfy
+11.8s"; href="../Impl/LeafModel.i.synchk"];
+"Impl/IOModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="IOModel.i.dfy
+11.74s"; href="../Impl/IOModel.i.synchk"];
+"Versions/CompositeView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CompositeView.i.dfy
+1.57s"; href="../Versions/CompositeView.i.synchk"];
+"lib/Marshalling/Seqs.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Seqs.i.dfy
+0.83s"; href="../lib/Marshalling/Seqs.i.synchk"];
+"lib/Checksums/CRC32CArrayImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32CArrayImpl.i.dfy
+1.53s"; href="../lib/Checksums/CRC32CArrayImpl.i.synchk"];
+"BlockCacheSystem/JournalRange.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalRange.i.dfy
+1.3s"; href="../BlockCacheSystem/JournalRange.i.synchk"];
+"Impl/StateSectorImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StateSectorImpl.i.dfy
+10.52s"; href="../Impl/StateSectorImpl.i.synchk"];
+"ByteBlockCacheSystem/InterpretationDiskOps.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="InterpretationDiskOps.i.dfy
+6.94s"; href="../ByteBlockCacheSystem/InterpretationDiskOps.i.synchk"];
+"lib/Checksums/BitLemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BitLemmas.i.dfy
+1.22s"; href="../lib/Checksums/BitLemmas.i.synchk"];
+"lib/Buckets/MapSeqs.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MapSeqs.i.dfy
+2.97s"; href="../lib/Buckets/MapSeqs.i.synchk"];
+"Impl/MainHandlers.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MainHandlers.i.dfy
+17.54s"; href="../Impl/MainHandlers.i.synchk"];
+"BlockCacheSystem/BetreeJournalSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeJournalSystem.i.dfy
+7.34s"; href="../BlockCacheSystem/BetreeJournalSystem.i.synchk"];
 "PivotBetree/Bounds.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Bounds.i.dfy
 0.73s"; href="../PivotBetree/Bounds.i.synchk"];
-"Impl/NodeImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="NodeImpl.i.dfy
-7.32s"; href="../Impl/NodeImpl.i.synchk"];
-"Impl/FlushPolicyModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="FlushPolicyModel.i.dfy
-12.26s"; href="../Impl/FlushPolicyModel.i.synchk"];
-"lib/Checksums/CRC32CArrayImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32CArrayImpl.i.dfy
-1.55s"; href="../lib/Checksums/CRC32CArrayImpl.i.synchk"];
-"Impl/SplitModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SplitModel.i.dfy
-12.22s"; href="../Impl/SplitModel.i.synchk"];
-"Impl/EvictImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="EvictImpl.i.dfy
-13.23s"; href="../Impl/EvictImpl.i.synchk"];
-"lib/Buckets/BoundedPivotsLib.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BoundedPivotsLib.i.dfy
-3.03s"; href="../lib/Buckets/BoundedPivotsLib.i.synchk"];
-"PivotBetree/PivotBetreeBlockInterface.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeBlockInterface.i.dfy
-3.74s"; href="../PivotBetree/PivotBetreeBlockInterface.i.synchk"];
-"Impl/MkfsModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MkfsModel.i.dfy
-9.74s"; href="../Impl/MkfsModel.i.synchk"];
-"ByteBlockCacheSystem/InterpretationDiskOps.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="InterpretationDiskOps.i.dfy
-6.98s"; href="../ByteBlockCacheSystem/InterpretationDiskOps.i.synchk"];
+"BlockCacheSystem/SectorType.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SectorType.i.dfy
+3.57s"; href="../BlockCacheSystem/SectorType.i.synchk"];
+"Impl/MarshallingImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MarshallingImpl.i.dfy
+12.08s"; href="../Impl/MarshallingImpl.i.synchk"];
+"Impl/CacheImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CacheImpl.i.dfy
+8.09s"; href="../Impl/CacheImpl.i.synchk"];
+"Impl/CommitterImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="CommitterImpl.i.dfy
+13.62s"; href="../Impl/CommitterImpl.i.synchk"];
+"lib/Base/MapRemove.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MapRemove.s.dfy
+0.55s"; href="../lib/Base/MapRemove.s.synchk"];
+"Impl/InsertModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="InsertModel.i.dfy
+12.28s"; href="../Impl/InsertModel.i.synchk"];
+"Impl/Main.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="Main.s.dfy
+1.05s"; href="../Impl/Main.s.synchk"];
+"MapSpec/UI.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="UI.s.dfy
+0.68s"; href="../MapSpec/UI.s.synchk"];
+"BlockCacheSystem/JournalSystem_Refines_JournalView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalSystem_Refines_JournalView.i.dfy
+4.71s"; href="../BlockCacheSystem/JournalSystem_Refines_JournalView.i.synchk"];
+"lib/Math/ModLemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ModLemmas.i.dfy
+0.57s"; href="../lib/Math/ModLemmas.i.synchk"];
+"ByteBlockCacheSystem/Marshalling.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Marshalling.i.dfy
+6.87s"; href="../ByteBlockCacheSystem/Marshalling.i.synchk"];
 "lib/Checksums/CRC32CImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32CImpl.i.dfy
-1.46s"; href="../lib/Checksums/CRC32CImpl.i.synchk"];
+1.45s"; href="../lib/Checksums/CRC32CImpl.i.synchk"];
+"BlockCacheSystem/BetreeSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeSystem.i.dfy
+5.89s"; href="../BlockCacheSystem/BetreeSystem.i.synchk"];
+"lib/DataStructures/BitmapImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BitmapImpl.i.dfy
+1.01s"; href="../lib/DataStructures/BitmapImpl.i.synchk"];
+"lib/Buckets/BucketFlushModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketFlushModel.i.dfy
+4.45s"; href="../lib/Buckets/BucketFlushModel.i.synchk"];
+"lib/Base/Sets.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Sets.i.dfy
+0.57s"; href="../lib/Base/Sets.i.synchk"];
+"Impl/HandleWriteResponseImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="HandleWriteResponseImpl.i.dfy
+13.78s"; href="../Impl/HandleWriteResponseImpl.i.synchk"];
+"PivotBetree/PivotBetree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetree.i.dfy
+5.02s"; href="../PivotBetree/PivotBetree.i.synchk"];
+"lib/Base/Maps.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Maps.i.dfy
+0.73s"; href="../lib/Base/Maps.i.synchk"];
+"lib/Base/BitsetLemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BitsetLemmas.i.dfy
+0.84s"; href="../lib/Base/BitsetLemmas.i.synchk"];
+"lib/DataStructures/LinearMutableMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearMutableMap.i.dfy
+2.0s"; href="../lib/DataStructures/LinearMutableMap.i.synchk"];
+"Impl/MkfsModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MkfsModel.i.dfy
+9.56s"; href="../Impl/MkfsModel.i.synchk"];
+"BlockCacheSystem/BetreeCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeCache.i.dfy
+5.23s"; href="../BlockCacheSystem/BetreeCache.i.synchk"];
+"lib/Base/Message.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Message.i.dfy
+1.14s"; href="../lib/Base/Message.i.synchk"];
+"BlockCacheSystem/BlockJournalDisk.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockJournalDisk.i.dfy
+3.93s"; href="../BlockCacheSystem/BlockJournalDisk.i.synchk"];
+"MapSpec/UIStateMachine.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="UIStateMachine.s.dfy
+0.69s"; href="../MapSpec/UIStateMachine.s.synchk"];
+"lib/Buckets/BucketImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketImpl.i.dfy
+6.02s"; href="../lib/Buckets/BucketImpl.i.synchk"];
+"PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+5.11s"; href="../PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.synchk"];
+"lib/Math/Nonlinear.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Nonlinear.i.dfy
+0.46s"; href="../lib/Math/Nonlinear.i.synchk"];
+"MapSpec/TSJ.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="TSJ.i.dfy
+1.32s"; href="../MapSpec/TSJ.i.synchk"];
+"MapSpec/ThreeStateVersionedMap.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ThreeStateVersionedMap.s.dfy
+0.89s"; href="../MapSpec/ThreeStateVersionedMap.s.synchk"];
 "BlockCacheSystem/JournalSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalSystem.i.dfy
-4.62s"; href="../BlockCacheSystem/JournalSystem.i.synchk"];
+4.64s"; href="../BlockCacheSystem/JournalSystem.i.synchk"];
+"Impl/FullImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="FullImpl.i.dfy
+13.78s"; href="../Impl/FullImpl.i.synchk"];
+"Impl/BucketGeneratorImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketGeneratorImpl.i.dfy
+5.96s"; href="../Impl/BucketGeneratorImpl.i.synchk"];
+"lib/Base/mathematics.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="mathematics.i.dfy
+0.55s"; href="../lib/Base/mathematics.i.synchk"];
+"Impl/IOImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="IOImpl.i.dfy
+12.59s"; href="../Impl/IOImpl.i.synchk"];
+"Impl/JournalistMarshallingModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalistMarshallingModel.i.dfy
+1.92s"; href="../Impl/JournalistMarshallingModel.i.synchk"];
+"lib/Base/SequencesLite.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SequencesLite.s.dfy
+0.44s"; href="../lib/Base/SequencesLite.s.synchk"];
+"Impl/DiskOpModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="DiskOpModel.i.dfy
+5.88s"; href="../Impl/DiskOpModel.i.synchk"];
+"ByteBlockCacheSystem/ByteCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ByteCache.i.dfy
+7.39s"; href="../ByteBlockCacheSystem/ByteCache.i.synchk"];
+"Impl/BlockAllocatorImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockAllocatorImpl.i.dfy
+1.19s"; href="../Impl/BlockAllocatorImpl.i.synchk"];
+"lib/DataStructures/LinearDList.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearDList.i.dfy
+1.22s"; href="../lib/DataStructures/LinearDList.i.synchk"];
+"BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy
+7.45s"; href="../BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.synchk"];
+"PivotBetree/PivotBetreeBlockInterface.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeBlockInterface.i.dfy
+3.7s"; href="../PivotBetree/PivotBetreeBlockInterface.i.synchk"];
+"lib/Buckets/BucketMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketMap.i.dfy
+3.32s"; href="../lib/Buckets/BucketMap.i.synchk"];
+"Impl/GrowImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="GrowImpl.i.dfy
+13.14s"; href="../Impl/GrowImpl.i.synchk"];
+"lib/Lang/LinearMaybe.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearMaybe.s.dfy
+0.52s"; href="../lib/Lang/LinearMaybe.s.synchk"];
+"lib/Marshalling/Util.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="Util.i.dfy
+0.85s"; href="../lib/Marshalling/Util.i.synchk"];
+"Impl/FlushPolicyImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="FlushPolicyImpl.i.dfy
+13.61s"; href="../Impl/FlushPolicyImpl.i.synchk"];
+"ByteBlockCacheSystem/ByteSystem_Refines_ThreeStateVersionedMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ByteSystem_Refines_ThreeStateVersionedMap.i.dfy
+9.47s"; href="../ByteBlockCacheSystem/ByteSystem_Refines_ThreeStateVersionedMap.i.synchk"];
+"PivotBetree/PivotBetreeSpecWFNodes.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeSpecWFNodes.i.dfy
+4.33s"; href="../PivotBetree/PivotBetreeSpecWFNodes.i.synchk"];
+"lib/DataStructures/KMBtree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="KMBtree.i.dfy
+4.19s"; href="../lib/DataStructures/KMBtree.i.synchk"];
+"lib/DataStructures/LinearLru.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearLru.i.dfy
+2.27s"; href="../lib/DataStructures/LinearLru.i.synchk"];
+"Impl/BookkeepingModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BookkeepingModel.i.dfy
+11.77s"; href="../Impl/BookkeepingModel.i.synchk"];
+"lib/DataStructures/LinearUSeq.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearUSeq.i.dfy
+2.2s"; href="../lib/DataStructures/LinearUSeq.i.synchk"];
+"PivotBetree/StatesViewPivotBetree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StatesViewPivotBetree.i.dfy
+5.14s"; href="../PivotBetree/StatesViewPivotBetree.i.synchk"];
+"Betree/BetreeSpec.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeSpec.i.dfy
+3.15s"; href="../Betree/BetreeSpec.i.synchk"];
+"BlockCacheSystem/AsyncSectorDiskModelTypes.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="AsyncSectorDiskModelTypes.i.dfy
+0.38s"; href="../BlockCacheSystem/AsyncSectorDiskModelTypes.i.synchk"];
+"Impl/SuccImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="SuccImpl.i.dfy
+13.33s"; href="../Impl/SuccImpl.i.synchk"];
+"Impl/HandleReadResponseImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="HandleReadResponseImpl.i.dfy
+13.67s"; href="../Impl/HandleReadResponseImpl.i.synchk"];
+"BlockCacheSystem/BlockSystem_Refines_StatesView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockSystem_Refines_StatesView.i.dfy
+5.46s"; href="../BlockCacheSystem/BlockSystem_Refines_StatesView.i.synchk"];
+"Impl/CoordinationImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="CoordinationImpl.i.dfy
+14.98s"; href="../Impl/CoordinationImpl.i.synchk"];
+"ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ByteSystem_Refines_BetreeJournalSystem.i.dfy
+9.53s"; href="../ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.synchk"];
+"ByteBlockCacheSystem/AsyncDiskModel.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="AsyncDiskModel.s.dfy
+0.98s"; href="../ByteBlockCacheSystem/AsyncDiskModel.s.synchk"];
+"Betree/Betree_Refines_Map.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Betree_Refines_Map.i.dfy
+3.33s"; href="../Betree/Betree_Refines_Map.i.synchk"];
+"lib/Base/Multisets.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="Multisets.i.dfy
+1.21s"; href="../lib/Base/Multisets.i.synchk"];
+"MapSpec/Journal.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Journal.i.dfy
+1.15s"; href="../MapSpec/Journal.i.synchk"];
 "lib/Buckets/LKMBPKVOps.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="LKMBPKVOps.i.dfy
-5.66s"; href="../lib/Buckets/LKMBPKVOps.i.synchk"];
-subgraph cluster_Impl {
-    label="Impl"
+5.72s"; href="../lib/Buckets/LKMBPKVOps.i.synchk"];
+"Impl/Mkfs.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Mkfs.i.dfy
+14.75s"; href="../Impl/Mkfs.i.synchk"];
+"lib/Buckets/PackedKVMarshalling.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PackedKVMarshalling.i.dfy
+5.28s"; href="../lib/Buckets/PackedKVMarshalling.i.synchk"];
+"lib/DataStructures/LruModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LruModel.i.dfy
+1.05s"; href="../lib/DataStructures/LruModel.i.synchk"];
+"lib/Lang/System/PackedInts.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="PackedInts.s.dfy
+0.75s"; href="../lib/Lang/System/PackedInts.s.synchk"];
+"lib/Checksums/CRC32C_Lemmas.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32C_Lemmas.i.dfy
+1.83s"; href="../lib/Checksums/CRC32C_Lemmas.i.synchk"];
+"lib/DataStructures/LinearMutableMapBase.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="LinearMutableMapBase.i.dfy
+1.12s"; href="../lib/DataStructures/LinearMutableMapBase.i.synchk"];
+"Impl/SuccModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SuccModel.i.dfy
+11.77s"; href="../Impl/SuccModel.i.synchk"];
+"Impl/DeallocImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="DeallocImpl.i.dfy
+13.03s"; href="../Impl/DeallocImpl.i.synchk"];
+"PivotBetree/PivotBetreeSpec.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeSpec.i.dfy
+4.12s"; href="../PivotBetree/PivotBetreeSpec.i.synchk"];
+"lib/Base/MathAxioms.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MathAxioms.s.dfy
+0.51s"; href="../lib/Base/MathAxioms.s.synchk"];
+"Impl/GrowModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="GrowModel.i.dfy
+11.73s"; href="../Impl/GrowModel.i.synchk"];
+"PivotBetree/PivotBetree_Refines_Map.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetree_Refines_Map.i.dfy
+5.12s"; href="../PivotBetree/PivotBetree_Refines_Map.i.synchk"];
+"lib/Buckets/PackedStringArray.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="PackedStringArray.i.dfy
+3.19s"; href="../lib/Buckets/PackedStringArray.i.synchk"];
+"Impl/AllocationReport.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="AllocationReport.i.dfy
+7.3s"; href="../Impl/AllocationReport.i.synchk"];
+"Betree/BlockInterface.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockInterface.i.dfy
+1.29s"; href="../Betree/BlockInterface.i.synchk"];
+"Betree/Betree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Betree.i.dfy
+3.15s"; href="../Betree/Betree.i.synchk"];
+"Versions/CompositeView_Refines_ThreeStateVersionedMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CompositeView_Refines_ThreeStateVersionedMap.i.dfy
+1.65s"; href="../Versions/CompositeView_Refines_ThreeStateVersionedMap.i.synchk"];
+"lib/Checksums/CRC32C.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32C.s.dfy
+0.76s"; href="../lib/Checksums/CRC32C.s.synchk"];
+"Impl/StateBCImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StateBCImpl.i.dfy
+11.51s"; href="../Impl/StateBCImpl.i.synchk"];
+"PivotBetree/PivotBetree_Refines_Betree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetree_Refines_Betree.i.dfy
+4.93s"; href="../PivotBetree/PivotBetree_Refines_Betree.i.synchk"];
+"lib/Lang/System/F2_X.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="F2_X.s.dfy
+0.71s"; href="../lib/Lang/System/F2_X.s.synchk"];
+"lib/Marshalling/GenericMarshalling.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="GenericMarshalling.i.dfy
+3.69s"; href="../lib/Marshalling/GenericMarshalling.i.synchk"];
+"lib/Checksums/CRC32C_PowDef.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32C_PowDef.i.dfy
+0.74s"; href="../lib/Checksums/CRC32C_PowDef.i.synchk"];
+"MapSpec/MapSpec.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MapSpec.s.dfy
+0.84s"; href="../MapSpec/MapSpec.s.synchk"];
+"Impl/BucketSuccessorLoopImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketSuccessorLoopImpl.i.dfy
+6.05s"; href="../Impl/BucketSuccessorLoopImpl.i.synchk"];
+"lib/Marshalling/Maps.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Maps.i.dfy
+0.64s"; href="../lib/Marshalling/Maps.i.synchk"];
+"Impl/BookkeepingImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BookkeepingImpl.i.dfy
+13.19s"; href="../Impl/BookkeepingImpl.i.synchk"];
+"Impl/MarshallingModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MarshallingModel.i.dfy
+10.68s"; href="../Impl/MarshallingModel.i.synchk"];
+"Impl/DiskOpImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="DiskOpImpl.i.dfy
+7.54s"; href="../Impl/DiskOpImpl.i.synchk"];
+"BlockCacheSystem/BlockSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BlockSystem.i.dfy
+5.43s"; href="../BlockCacheSystem/BlockSystem.i.synchk"];
+"Impl/FlushImpl.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="FlushImpl.i.dfy
+12.91s"; href="../Impl/FlushImpl.i.synchk"];
+"BlockCacheSystem/JournalDisk.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalDisk.i.dfy
+3.9s"; href="../BlockCacheSystem/JournalDisk.i.synchk"];
+"lib/Lang/Inout.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Inout.i.dfy
+0.49s"; href="../lib/Lang/Inout.i.synchk"];
+"Impl/BucketGeneratorModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BucketGeneratorModel.i.dfy
+3.67s"; href="../Impl/BucketGeneratorModel.i.synchk"];
+"lib/Base/KeyType.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="KeyType.s.dfy
+0.66s"; href="../lib/Base/KeyType.s.synchk"];
+"MapSpec/ThreeStateVersioned.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ThreeStateVersioned.s.dfy
+0.88s"; href="../MapSpec/ThreeStateVersioned.s.synchk"];
+"Impl/Bundle.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Bundle.i.dfy
+17.54s"; href="../Impl/Bundle.i.synchk"];
+"lib/DataStructures/BtreeModel.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BtreeModel.i.dfy
+3.45s"; href="../lib/DataStructures/BtreeModel.i.synchk"];
+"BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="BetreeJournalSystem_Refines_CompositeView.i.dfy
+7.37s"; href="../BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.synchk"];
+"lib/DataStructures/MutableBtree.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="MutableBtree.i.dfy
+3.53s"; href="../lib/DataStructures/MutableBtree.i.synchk"];
+"Impl/JournalistMarshallingImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="JournalistMarshallingImpl.i.dfy
+2.42s"; href="../Impl/JournalistMarshallingImpl.i.synchk"];
+"BlockCacheSystem/JournalCache.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalCache.i.dfy
+4.02s"; href="../BlockCacheSystem/JournalCache.i.synchk"];
+"PivotBetree/PivotBetreeSpecRefinement.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="PivotBetreeSpecRefinement.i.dfy
+5.16s"; href="../PivotBetree/PivotBetreeSpecRefinement.i.synchk"];
+"lib/Checksums/CRC32C_Lut.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="CRC32C_Lut.i.dfy
+1.25s"; href="../lib/Checksums/CRC32C_Lut.i.synchk"];
+"Versions/StatesView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="StatesView.i.dfy
+0.9s"; href="../Versions/StatesView.i.synchk"];
+"Versions/JournalView.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="JournalView.i.dfy
+1.37s"; href="../Versions/JournalView.i.synchk"];
+"lib/Base/Option.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="Option.s.dfy
+0.51s"; href="../lib/Base/Option.s.synchk"];
+"Impl/QueryImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="QueryImpl.i.dfy
+13.31s"; href="../Impl/QueryImpl.i.synchk"];
+"MapSpec/TSJMap_Refines_ThreeStateVersionedMap.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="TSJMap_Refines_ThreeStateVersionedMap.i.dfy
+1.5s"; href="../MapSpec/TSJMap_Refines_ThreeStateVersionedMap.i.synchk"];
+"lib/Lang/System/SeqComparison.s.dfy" [style=filled; fillcolor=green; shape=ellipse; label="SeqComparison.s.dfy
+0.59s"; href="../lib/Lang/System/SeqComparison.s.synchk"];
+"Impl/MainDiskIOHandler.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="MainDiskIOHandler.s.dfy
+0.99s"; href="../Impl/MainDiskIOHandler.s.synchk"];
+"ByteBlockCacheSystem/InterpretationDisk.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="InterpretationDisk.i.dfy
+7.48s"; href="../ByteBlockCacheSystem/InterpretationDisk.i.synchk"];
+"ByteBlockCacheSystem/ByteSystem.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="ByteSystem.i.dfy
+9.61s"; href="../ByteBlockCacheSystem/ByteSystem.i.synchk"];
+"Betree/Graph.i.dfy" [style=filled; fillcolor=green; shape=ellipse; label="Graph.i.dfy
+1.06s"; href="../Betree/Graph.i.synchk"];
+"lib/Lang/System/NativeArrays.s.dfy" [style=filled; fillcolor=blue; shape=egg; label="NativeArrays.s.dfy
+0.7s"; href="../lib/Lang/System/NativeArrays.s.synchk"];
+"Impl/InsertImpl.i.dfy" [style=filled; fillcolor=blue; shape=egg; label="InsertImpl.i.dfy
+13.71s"; href="../Impl/InsertImpl.i.synchk"];
+subgraph cluster_PivotBetree {
+    label="PivotBetree"
     style=filled
     color=lightblue
     fontsize=48
-    "Impl/CacheImpl.i.dfy";
-    "Impl/SplitImpl.i.dfy";
-    "Impl/DiskOpModel.i.dfy";
-    "Impl/HandleReadResponseImpl.i.dfy";
-    "Impl/BookkeepingImpl.i.dfy";
-    "Impl/BucketSuccessorLoopModel.i.dfy";
-    "Impl/QueryImpl.i.dfy";
-    "Impl/BucketGeneratorModel.i.dfy";
-    "Impl/BucketSuccessorLoopImpl.i.dfy";
-    "Impl/IndirectionTable.i.dfy";
-    "Impl/FlushImpl.i.dfy";
-    "Impl/FullImpl.i.dfy";
-    "Impl/IOModel.i.dfy";
-    "Impl/MarshallingImpl.i.dfy";
-    "Impl/SuccModel.i.dfy";
-    "Impl/SuccImpl.i.dfy";
-    "Impl/DeallocImpl.i.dfy";
-    "Impl/HandleReadResponseModel.i.dfy";
-    "Impl/BookkeepingModel.i.dfy";
-    "Impl/HandleWriteResponseImpl.i.dfy";
-    "Impl/JournalistMarshallingModel.i.dfy";
-    "Impl/FlushPolicyImpl.i.dfy";
-    "Impl/StateBCImpl.i.dfy";
-    "Impl/JournalistMarshallingImpl.i.dfy";
-    "Impl/GrowModel.i.dfy";
-    "Impl/LeafModel.i.dfy";
-    "Impl/MarshallingModel.i.dfy";
-    "Impl/QueryModel.i.dfy";
-    "Impl/InsertImpl.i.dfy";
-    "Impl/MainDiskIOHandler.s.dfy";
-    "Impl/CommitterImpl.i.dfy";
-    "Impl/BucketGeneratorImpl.i.dfy";
-    "Impl/FlushModel.i.dfy";
-    "Impl/CoordinationImpl.i.dfy";
-    "Impl/BlockAllocatorModel.i.dfy";
-    "Impl/InsertModel.i.dfy";
-    "Impl/AllocationReport.i.dfy";
-    "Impl/LeafImpl.i.dfy";
-    "Impl/IOImpl.i.dfy";
-    "Impl/BlockAllocatorImpl.i.dfy";
-    "Impl/MainHandlers.i.dfy";
-    "Impl/DiskOpImpl.i.dfy";
-    "Impl/Mkfs.i.dfy";
-    "Impl/StateSectorImpl.i.dfy";
-    "Impl/SyncImpl.i.dfy";
-    "Impl/JournalistImpl.i.dfy";
-    "Impl/GrowImpl.i.dfy";
-    "Impl/JournalistParsingImpl.i.dfy";
-    "Impl/Bundle.i.dfy";
-    "Impl/Main.s.dfy";
-    "Impl/NodeImpl.i.dfy";
-    "Impl/FlushPolicyModel.i.dfy";
-    "Impl/SplitModel.i.dfy";
-    "Impl/EvictImpl.i.dfy";
-    "Impl/MkfsModel.i.dfy";
-}
-subgraph cluster_Versions {
-    label="Versions"
-    style=filled
-    color=lightblue
-    fontsize=48
-    "Versions/StatesViewMap.i.dfy";
-    "Versions/JournalView.i.dfy";
-    "Versions/CompositeView_Refines_ThreeStateVersionedMap.i.dfy";
-    "Versions/StatesView.i.dfy";
-    "Versions/VOp.i.dfy";
-    "Versions/CompositeView.i.dfy";
-    "Versions/CompositeView_Refines_TSJMap.i.dfy";
-}
-subgraph cluster_Betree {
-    label="Betree"
-    style=filled
-    color=lightblue
-    fontsize=48
-    "Betree/Transactable.i.dfy";
-    "Betree/Graph.i.dfy";
-    "Betree/Betree.i.dfy";
-    "Betree/BetreeSpec.i.dfy";
-    "Betree/Betree_Refines_Map.i.dfy";
-    "Betree/BlockInterface.i.dfy";
-    "Betree/BetreeInv.i.dfy";
-}
-subgraph cluster_lib_Buckets {
-    label="lib/Buckets"
-    style=filled
-    color=lightblue
-    fontsize=48
-    "lib/Buckets/PackedStringArrayMarshalling.i.dfy";
-    "lib/Buckets/PackedStringArray.i.dfy";
-    "lib/Buckets/BucketImpl.i.dfy";
-    "lib/Buckets/BucketsLib.i.dfy";
-    "lib/Buckets/PackedKV.i.dfy";
-    "lib/Buckets/BucketFlushModel.i.dfy";
-    "lib/Buckets/PackedKVMarshalling.i.dfy";
-    "lib/Buckets/BucketMap.i.dfy";
-    "lib/Buckets/BucketWeights.i.dfy";
-    "lib/Buckets/MapSeqs.i.dfy";
-    "lib/Buckets/BucketIteratorModel.i.dfy";
-    "lib/Buckets/BoundedPivotsLib.i.dfy";
-    "lib/Buckets/LKMBPKVOps.i.dfy";
-}
-subgraph cluster_lib_Lang {
-    label="lib/Lang"
-    style=filled
-    color=lightblue
-    fontsize=48
-    "lib/Lang/LinearMaybe.s.dfy";
-    "lib/Lang/LinearBox.i.dfy";
-    "lib/Lang/NativeTypes.s.dfy";
-    "lib/Lang/LinearSequence.i.dfy";
-    "lib/Lang/Inout.i.dfy";
-    "lib/Lang/LinearSequence.s.dfy";
-    "lib/Lang/LinearBox.s.dfy";
+    "PivotBetree/PivotBetreeGraph.i.dfy";
+    "PivotBetree/Bounds.i.dfy";
+    "PivotBetree/PivotBetree.i.dfy";
+    "PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy";
+    "PivotBetree/PivotBetreeBlockInterface.i.dfy";
+    "PivotBetree/PivotBetreeSpecWFNodes.i.dfy";
+    "PivotBetree/StatesViewPivotBetree.i.dfy";
+    "PivotBetree/PivotBetreeSpec.i.dfy";
+    "PivotBetree/PivotBetree_Refines_Map.i.dfy";
+    "PivotBetree/PivotBetree_Refines_Betree.i.dfy";
+    "PivotBetree/PivotBetreeSpecRefinement.i.dfy";
 }
 subgraph cluster_MapSpec {
     label="MapSpec"
     style=filled
     color=lightblue
     fontsize=48
+    "MapSpec/TSJMap.i.dfy";
     "MapSpec/UI.s.dfy";
     "MapSpec/UIStateMachine.s.dfy";
-    "MapSpec/ThreeStateVersionedMap.s.dfy";
-    "MapSpec/TSJMap_Refines_ThreeStateVersionedMap.i.dfy";
-    "MapSpec/TSJMap.i.dfy";
-    "MapSpec/MapSpec.s.dfy";
-    "MapSpec/Journal.i.dfy";
     "MapSpec/TSJ.i.dfy";
+    "MapSpec/ThreeStateVersionedMap.s.dfy";
+    "MapSpec/Journal.i.dfy";
+    "MapSpec/MapSpec.s.dfy";
     "MapSpec/ThreeStateVersioned.s.dfy";
-}
-subgraph cluster_lib_DataStructures {
-    label="lib/DataStructures"
-    style=filled
-    color=lightblue
-    fontsize=48
-    "lib/DataStructures/BitmapModel.i.dfy";
-    "lib/DataStructures/LinearDList.i.dfy";
-    "lib/DataStructures/LinearMutableMapBase.i.dfy";
-    "lib/DataStructures/LruModel.i.dfy";
-    "lib/DataStructures/LinearLru.i.dfy";
-    "lib/DataStructures/LinearMutableMap.i.dfy";
-    "lib/DataStructures/BtreeModel.i.dfy";
-    "lib/DataStructures/KMBtree.i.dfy";
-    "lib/DataStructures/MutableBtree.i.dfy";
-    "lib/DataStructures/LinearContentMutableMap.i.dfy";
-    "lib/DataStructures/BitmapImpl.i.dfy";
-    "lib/DataStructures/LinearUSeq.i.dfy";
+    "MapSpec/TSJMap_Refines_ThreeStateVersionedMap.i.dfy";
 }
 subgraph cluster_lib_Base {
     label="lib/Base"
@@ -1246,129 +1126,249 @@ subgraph cluster_lib_Base {
     fontsize=48
     "lib/Base/SetBijectivity.i.dfy";
     "lib/Base/PackedIntsLib.i.dfy";
-    "lib/Base/total_order.i.dfy";
-    "lib/Base/Option.s.dfy";
-    "lib/Base/MathAxioms.s.dfy";
-    "lib/Base/Arrays.i.dfy";
-    "lib/Base/Maps.i.dfy";
-    "lib/Base/Message.i.dfy";
-    "lib/Base/DebugAccumulator.i.dfy";
-    "lib/Base/Sets.i.dfy";
-    "lib/Base/mathematics.i.dfy";
-    "lib/Base/Sequences.i.dfy";
-    "lib/Base/KeyType.s.dfy";
-    "lib/Base/total_order_impl.i.dfy";
-    "lib/Base/LinearOption.i.dfy";
     "lib/Base/NativeBenchmarking.s.dfy";
-    "lib/Base/Multisets.i.dfy";
-    "lib/Base/BitsetLemmas.i.dfy";
-    "lib/Base/SequencesLite.s.dfy";
+    "lib/Base/Sequences.i.dfy";
+    "lib/Base/LinearOption.i.dfy";
+    "lib/Base/Arrays.i.dfy";
+    "lib/Base/DebugAccumulator.i.dfy";
+    "lib/Base/total_order_impl.i.dfy";
+    "lib/Base/total_order.i.dfy";
     "lib/Base/MapRemove.s.dfy";
-}
-subgraph cluster_ByteBlockCacheSystem {
-    label="ByteBlockCacheSystem"
-    style=filled
-    color=lightblue
-    fontsize=48
-    "ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.dfy";
-    "ByteBlockCacheSystem/InterpretationDiskContents.i.dfy";
-    "ByteBlockCacheSystem/Marshalling.i.dfy";
-    "ByteBlockCacheSystem/InterpretationDisk.i.dfy";
-    "ByteBlockCacheSystem/ByteSystem_Refines_ThreeStateVersionedMap.i.dfy";
-    "ByteBlockCacheSystem/ByteCache.i.dfy";
-    "ByteBlockCacheSystem/AsyncDiskModel.s.dfy";
-    "ByteBlockCacheSystem/JournalBytes.i.dfy";
-    "ByteBlockCacheSystem/ByteSystem.i.dfy";
-    "ByteBlockCacheSystem/InterpretationDiskOps.i.dfy";
+    "lib/Base/Sets.i.dfy";
+    "lib/Base/Maps.i.dfy";
+    "lib/Base/BitsetLemmas.i.dfy";
+    "lib/Base/Message.i.dfy";
+    "lib/Base/mathematics.i.dfy";
+    "lib/Base/SequencesLite.s.dfy";
+    "lib/Base/Multisets.i.dfy";
+    "lib/Base/MathAxioms.s.dfy";
+    "lib/Base/KeyType.s.dfy";
+    "lib/Base/Option.s.dfy";
 }
 subgraph cluster_BlockCacheSystem {
     label="BlockCacheSystem"
     style=filled
     color=lightblue
     fontsize=48
-    "BlockCacheSystem/BlockSystem_Refines_StatesView.i.dfy";
-    "BlockCacheSystem/BetreeJournalSystem.i.dfy";
-    "BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.dfy";
-    "BlockCacheSystem/JournalDisk.i.dfy";
-    "BlockCacheSystem/BlockDisk.i.dfy";
-    "BlockCacheSystem/BlockCache.i.dfy";
-    "BlockCacheSystem/JournalCache.i.dfy";
-    "BlockCacheSystem/BetreeSystem.i.dfy";
-    "BlockCacheSystem/AsyncSectorDiskModelTypes.i.dfy";
-    "BlockCacheSystem/JournalSystem_Refines_JournalView.i.dfy";
-    "BlockCacheSystem/BlockSystem.i.dfy";
-    "BlockCacheSystem/JournalRange.i.dfy";
-    "BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy";
-    "BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.dfy";
-    "BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy";
-    "BlockCacheSystem/BlockJournalCache.i.dfy";
-    "BlockCacheSystem/BetreeCache.i.dfy";
-    "BlockCacheSystem/DiskLayout.i.dfy";
     "BlockCacheSystem/JournalInterval.i.dfy";
+    "BlockCacheSystem/BlockCache.i.dfy";
+    "BlockCacheSystem/DiskLayout.i.dfy";
+    "BlockCacheSystem/BetreeSystem_Refines_StatesViewMap.i.dfy";
+    "BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy";
+    "BlockCacheSystem/BlockJournalCache.i.dfy";
+    "BlockCacheSystem/BlockDisk.i.dfy";
+    "BlockCacheSystem/JournalRange.i.dfy";
+    "BlockCacheSystem/BetreeJournalSystem.i.dfy";
     "BlockCacheSystem/SectorType.i.dfy";
+    "BlockCacheSystem/JournalSystem_Refines_JournalView.i.dfy";
+    "BlockCacheSystem/BetreeSystem.i.dfy";
+    "BlockCacheSystem/BetreeCache.i.dfy";
     "BlockCacheSystem/BlockJournalDisk.i.dfy";
     "BlockCacheSystem/JournalSystem.i.dfy";
+    "BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy";
+    "BlockCacheSystem/AsyncSectorDiskModelTypes.i.dfy";
+    "BlockCacheSystem/BlockSystem_Refines_StatesView.i.dfy";
+    "BlockCacheSystem/BlockSystem.i.dfy";
+    "BlockCacheSystem/JournalDisk.i.dfy";
+    "BlockCacheSystem/BetreeJournalSystem_Refines_CompositeView.i.dfy";
+    "BlockCacheSystem/JournalCache.i.dfy";
 }
-subgraph cluster_lib_Checksums {
-    label="lib/Checksums"
+subgraph cluster_Betree {
+    label="Betree"
     style=filled
     color=lightblue
     fontsize=48
-    "lib/Checksums/CRC32C_Lemmas.i.dfy";
-    "lib/Checksums/F2_X_Lemmas.i.dfy";
-    "lib/Checksums/BitLemmas.i.dfy";
-    "lib/Checksums/CRC32C_PowDef.i.dfy";
-    "lib/Checksums/CRC32C.s.dfy";
-    "lib/Checksums/CRC32C_Lut.i.dfy";
-    "lib/Checksums/CRC32CArrayImpl.i.dfy";
-    "lib/Checksums/CRC32CImpl.i.dfy";
+    "Betree/Transactable.i.dfy";
+    "Betree/BetreeInv.i.dfy";
+    "Betree/BetreeSpec.i.dfy";
+    "Betree/Betree_Refines_Map.i.dfy";
+    "Betree/BlockInterface.i.dfy";
+    "Betree/Betree.i.dfy";
+    "Betree/Graph.i.dfy";
 }
-subgraph cluster_lib_Math {
-    label="lib/Math"
+subgraph cluster_lib_Buckets {
+    label="lib/Buckets"
     style=filled
     color=lightblue
     fontsize=48
-    "lib/Math/Nonlinear.i.dfy";
-    "lib/Math/Math.i.dfy";
-    "lib/Math/ModLemmas.i.dfy";
+    "lib/Buckets/BucketIteratorModel.i.dfy";
+    "lib/Buckets/BucketsLib.i.dfy";
+    "lib/Buckets/PackedStringArrayMarshalling.i.dfy";
+    "lib/Buckets/BoundedPivotsLib.i.dfy";
+    "lib/Buckets/PackedKV.i.dfy";
+    "lib/Buckets/BucketWeights.i.dfy";
+    "lib/Buckets/MapSeqs.i.dfy";
+    "lib/Buckets/BucketFlushModel.i.dfy";
+    "lib/Buckets/BucketImpl.i.dfy";
+    "lib/Buckets/BucketMap.i.dfy";
+    "lib/Buckets/LKMBPKVOps.i.dfy";
+    "lib/Buckets/PackedKVMarshalling.i.dfy";
+    "lib/Buckets/PackedStringArray.i.dfy";
 }
 subgraph cluster_lib_Lang_System {
     label="lib/Lang/System"
     style=filled
     color=lightblue
     fontsize=48
-    "lib/Lang/System/NativeArrays.s.dfy";
     "lib/Lang/System/Arithmetic.s.dfy";
-    "lib/Lang/System/F2_X.s.dfy";
-    "lib/Lang/System/SeqComparison.s.dfy";
     "lib/Lang/System/Bits.s.dfy";
     "lib/Lang/System/PackedInts.s.dfy";
+    "lib/Lang/System/F2_X.s.dfy";
+    "lib/Lang/System/SeqComparison.s.dfy";
+    "lib/Lang/System/NativeArrays.s.dfy";
+}
+subgraph cluster_lib_Math {
+    label="lib/Math"
+    style=filled
+    color=lightblue
+    fontsize=48
+    "lib/Math/Math.i.dfy";
+    "lib/Math/ModLemmas.i.dfy";
+    "lib/Math/Nonlinear.i.dfy";
+}
+subgraph cluster_lib_Checksums {
+    label="lib/Checksums"
+    style=filled
+    color=lightblue
+    fontsize=48
+    "lib/Checksums/F2_X_Lemmas.i.dfy";
+    "lib/Checksums/CRC32CArrayImpl.i.dfy";
+    "lib/Checksums/BitLemmas.i.dfy";
+    "lib/Checksums/CRC32CImpl.i.dfy";
+    "lib/Checksums/CRC32C_Lemmas.i.dfy";
+    "lib/Checksums/CRC32C.s.dfy";
+    "lib/Checksums/CRC32C_PowDef.i.dfy";
+    "lib/Checksums/CRC32C_Lut.i.dfy";
+}
+subgraph cluster_ByteBlockCacheSystem {
+    label="ByteBlockCacheSystem"
+    style=filled
+    color=lightblue
+    fontsize=48
+    "ByteBlockCacheSystem/InterpretationDiskContents.i.dfy";
+    "ByteBlockCacheSystem/JournalBytes.i.dfy";
+    "ByteBlockCacheSystem/InterpretationDiskOps.i.dfy";
+    "ByteBlockCacheSystem/Marshalling.i.dfy";
+    "ByteBlockCacheSystem/ByteCache.i.dfy";
+    "ByteBlockCacheSystem/ByteSystem_Refines_ThreeStateVersionedMap.i.dfy";
+    "ByteBlockCacheSystem/ByteSystem_Refines_BetreeJournalSystem.i.dfy";
+    "ByteBlockCacheSystem/AsyncDiskModel.s.dfy";
+    "ByteBlockCacheSystem/InterpretationDisk.i.dfy";
+    "ByteBlockCacheSystem/ByteSystem.i.dfy";
 }
 subgraph cluster_lib_Marshalling {
     label="lib/Marshalling"
     style=filled
     color=lightblue
     fontsize=48
-    "lib/Marshalling/Maps.i.dfy";
     "lib/Marshalling/Seqs.i.dfy";
-    "lib/Marshalling/GenericMarshalling.i.dfy";
     "lib/Marshalling/Util.i.dfy";
+    "lib/Marshalling/GenericMarshalling.i.dfy";
+    "lib/Marshalling/Maps.i.dfy";
 }
-subgraph cluster_PivotBetree {
-    label="PivotBetree"
+subgraph cluster_lib_Lang {
+    label="lib/Lang"
     style=filled
     color=lightblue
     fontsize=48
-    "PivotBetree/PivotBetree_Refines_Map.i.dfy";
-    "PivotBetree/PivotBetree.i.dfy";
-    "PivotBetree/PivotBetreeSpec.i.dfy";
-    "PivotBetree/PivotBetreeSpecRefinement.i.dfy";
-    "PivotBetree/StatesViewPivotBetree.i.dfy";
-    "PivotBetree/PivotBetree_Refines_Betree.i.dfy";
-    "PivotBetree/PivotBetreeSpecWFNodes.i.dfy";
-    "PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy";
-    "PivotBetree/PivotBetreeGraph.i.dfy";
-    "PivotBetree/Bounds.i.dfy";
-    "PivotBetree/PivotBetreeBlockInterface.i.dfy";
+    "lib/Lang/NativeTypes.s.dfy";
+    "lib/Lang/LinearSequence.i.dfy";
+    "lib/Lang/LinearSequence.s.dfy";
+    "lib/Lang/LinearBox.s.dfy";
+    "lib/Lang/LinearBox.i.dfy";
+    "lib/Lang/LinearMaybe.s.dfy";
+    "lib/Lang/Inout.i.dfy";
+}
+subgraph cluster_Impl {
+    label="Impl"
+    style=filled
+    color=lightblue
+    fontsize=48
+    "Impl/JournalistImpl.i.dfy";
+    "Impl/IndirectionTable.i.dfy";
+    "Impl/BlockAllocatorModel.i.dfy";
+    "Impl/FlushModel.i.dfy";
+    "Impl/HandleReadResponseModel.i.dfy";
+    "Impl/NodeImpl.i.dfy";
+    "Impl/EvictImpl.i.dfy";
+    "Impl/QueryModel.i.dfy";
+    "Impl/SplitModel.i.dfy";
+    "Impl/FlushPolicyModel.i.dfy";
+    "Impl/JournalistParsingImpl.i.dfy";
+    "Impl/BucketSuccessorLoopModel.i.dfy";
+    "Impl/SyncImpl.i.dfy";
+    "Impl/SplitImpl.i.dfy";
+    "Impl/LeafImpl.i.dfy";
+    "Impl/LeafModel.i.dfy";
+    "Impl/IOModel.i.dfy";
+    "Impl/StateSectorImpl.i.dfy";
+    "Impl/MainHandlers.i.dfy";
+    "Impl/MarshallingImpl.i.dfy";
+    "Impl/CacheImpl.i.dfy";
+    "Impl/CommitterImpl.i.dfy";
+    "Impl/InsertModel.i.dfy";
+    "Impl/Main.s.dfy";
+    "Impl/HandleWriteResponseImpl.i.dfy";
+    "Impl/MkfsModel.i.dfy";
+    "Impl/FullImpl.i.dfy";
+    "Impl/BucketGeneratorImpl.i.dfy";
+    "Impl/IOImpl.i.dfy";
+    "Impl/JournalistMarshallingModel.i.dfy";
+    "Impl/DiskOpModel.i.dfy";
+    "Impl/BlockAllocatorImpl.i.dfy";
+    "Impl/GrowImpl.i.dfy";
+    "Impl/FlushPolicyImpl.i.dfy";
+    "Impl/BookkeepingModel.i.dfy";
+    "Impl/SuccImpl.i.dfy";
+    "Impl/HandleReadResponseImpl.i.dfy";
+    "Impl/CoordinationImpl.i.dfy";
+    "Impl/Mkfs.i.dfy";
+    "Impl/SuccModel.i.dfy";
+    "Impl/DeallocImpl.i.dfy";
+    "Impl/GrowModel.i.dfy";
+    "Impl/AllocationReport.i.dfy";
+    "Impl/StateBCImpl.i.dfy";
+    "Impl/BucketSuccessorLoopImpl.i.dfy";
+    "Impl/BookkeepingImpl.i.dfy";
+    "Impl/MarshallingModel.i.dfy";
+    "Impl/DiskOpImpl.i.dfy";
+    "Impl/FlushImpl.i.dfy";
+    "Impl/BucketGeneratorModel.i.dfy";
+    "Impl/Bundle.i.dfy";
+    "Impl/JournalistMarshallingImpl.i.dfy";
+    "Impl/QueryImpl.i.dfy";
+    "Impl/MainDiskIOHandler.s.dfy";
+    "Impl/InsertImpl.i.dfy";
+}
+subgraph cluster_Versions {
+    label="Versions"
+    style=filled
+    color=lightblue
+    fontsize=48
+    "Versions/CompositeView_Refines_TSJMap.i.dfy";
+    "Versions/VOp.i.dfy";
+    "Versions/StatesViewMap.i.dfy";
+    "Versions/CompositeView.i.dfy";
+    "Versions/CompositeView_Refines_ThreeStateVersionedMap.i.dfy";
+    "Versions/StatesView.i.dfy";
+    "Versions/JournalView.i.dfy";
+}
+subgraph cluster_lib_DataStructures {
+    label="lib/DataStructures"
+    style=filled
+    color=lightblue
+    fontsize=48
+    "lib/DataStructures/LinearContentMutableMap.i.dfy";
+    "lib/DataStructures/BitmapModel.i.dfy";
+    "lib/DataStructures/BitmapImpl.i.dfy";
+    "lib/DataStructures/LinearMutableMap.i.dfy";
+    "lib/DataStructures/LinearDList.i.dfy";
+    "lib/DataStructures/KMBtree.i.dfy";
+    "lib/DataStructures/LinearLru.i.dfy";
+    "lib/DataStructures/LinearUSeq.i.dfy";
+    "lib/DataStructures/LruModel.i.dfy";
+    "lib/DataStructures/LinearMutableMapBase.i.dfy";
+    "lib/DataStructures/BtreeModel.i.dfy";
+    "lib/DataStructures/MutableBtree.i.dfy";
 }
 }

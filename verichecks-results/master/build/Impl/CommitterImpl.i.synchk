@@ -7,5 +7,5 @@
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(55,13): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1784,12): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
-14.11user 0.22system 0:14.49elapsed 98%CPU (0avgtext+0avgdata 353216maxresident)k
-0inputs+0outputs (0major+81083minor)pagefaults 0swaps
+13.62user 0.21system 0:14.01elapsed 98%CPU (0avgtext+0avgdata 355424maxresident)k
+0inputs+0outputs (0major+80784minor)pagefaults 0swaps

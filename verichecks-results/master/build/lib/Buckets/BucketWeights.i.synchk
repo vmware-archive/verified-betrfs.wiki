@@ -1,4 +1,4 @@
 /home/runner/work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-3.76user 0.09system 0:03.94elapsed 97%CPU (0avgtext+0avgdata 149392maxresident)k
-0inputs+0outputs (0major+27927minor)pagefaults 0swaps
+3.77user 0.07system 0:03.93elapsed 97%CPU (0avgtext+0avgdata 145420maxresident)k
+0inputs+0outputs (0major+27967minor)pagefaults 0swaps

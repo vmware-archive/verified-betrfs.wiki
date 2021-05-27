@@ -1,3 +1,3 @@
 /home/runner/work/verified-betrfs/verified-betrfs/BlockCacheSystem/../MapSpec/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-1.34user 0.03system 0:01.39elapsed 99%CPU (0avgtext+0avgdata 94344maxresident)k
-0inputs+0outputs (0major+15104minor)pagefaults 0swaps
+1.30user 0.05system 0:01.39elapsed 97%CPU (0avgtext+0avgdata 91884maxresident)k
+0inputs+0outputs (0major+15152minor)pagefaults 0swaps

@@ -3,5 +3,5 @@
 /home/runner/work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/../BlockCacheSystem/JournalSystem.i.dfy(288,4): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
-9.69user 0.17system 0:09.96elapsed 99%CPU (0avgtext+0avgdata 278120maxresident)k
-0inputs+0outputs (0major+63483minor)pagefaults 0swaps
+9.47user 0.20system 0:09.80elapsed 98%CPU (0avgtext+0avgdata 277848maxresident)k
+0inputs+0outputs (0major+63455minor)pagefaults 0swaps

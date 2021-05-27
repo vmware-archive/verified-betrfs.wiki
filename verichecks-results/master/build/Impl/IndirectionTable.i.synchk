@@ -7,5 +7,5 @@
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/../ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
 /home/runner/work/verified-betrfs/verified-betrfs/Impl/../ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
-8.63user 0.19system 0:09.04elapsed 97%CPU (0avgtext+0avgdata 245460maxresident)k
-0inputs+0outputs (0major+54560minor)pagefaults 0swaps
+8.58user 0.20system 0:09.01elapsed 97%CPU (0avgtext+0avgdata 248016maxresident)k
+0inputs+0outputs (0major+56101minor)pagefaults 0swaps
