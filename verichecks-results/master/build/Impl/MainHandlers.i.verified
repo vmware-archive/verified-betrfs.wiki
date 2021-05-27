@@ -1,24 +1,25 @@
 Overall: Fail
 
 Files failing with verification error
+	./Betree/Graph.i.dfy
 	./lib/DataStructures/KMBtree.i.dfy
 	./lib/DataStructures/MutableBtree.i.dfy
 
 Files failing with exceeded rlimit
-	./Impl/FlushPolicyModel.i.dfy
+	./Impl/FlushPolicyImpl.i.dfy
 	./Impl/IndirectionTable.i.dfy
-	./lib/DataStructures/LinearDList.i.dfy
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
 
-Total build time: 16350 seconds
+Total build time: 17789 seconds
 
 Slowest files:
-	3324.11	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
-	1444.18	./ByteBlockCacheSystem/ByteSystem.i.dfy
-	1378.54	./Versions/CompositeView_Refines_TSJMap.i.dfy
-	838.71	./BlockCacheSystem/BlockSystem.i.dfy
-	362.65	./Impl/IndirectionTable.i.dfy
-	323.41	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	244.34	./Impl/CommitterImpl.i.dfy
-	234.35	./Betree/BetreeInv.i.dfy
-	231.28	./lib/Base/BitsetLemmas.i.dfy
-	229.91	./BlockCacheSystem/JournalSystem.i.dfy
+	3504.28	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1688.16	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	1547.85	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	892.49	./BlockCacheSystem/BlockSystem.i.dfy
+	831.42	./Impl/MarshallingImpl.i.dfy
+	366.69	./Impl/IndirectionTable.i.dfy
+	332.39	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	245.71	./Impl/CommitterImpl.i.dfy
+	244.83	./Betree/BetreeInv.i.dfy
+	236.94	./lib/Base/BitsetLemmas.i.dfy

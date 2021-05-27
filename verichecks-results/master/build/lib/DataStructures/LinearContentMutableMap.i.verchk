@@ -1,9 +1,18 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification out of resource (Impl$$LinearContentMutableMap.__default.Probe)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Probe)
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
 Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Remove)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Get)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
 
-Dafny program verifier finished with 47 verified, 0 errors, 1 inconclusive, 1 out of resource
+Dafny program verifier finished with 44 verified, 0 errors, 5 inconclusives
 Command exited with non-zero status 4
-69.57user 0.85system 0:28.28elapsed 249%CPU (0avgtext+0avgdata 348724maxresident)k
-0inputs+0outputs (0major+169724minor)pagefaults 0swaps
+73.22user 0.86system 0:28.96elapsed 255%CPU (0avgtext+0avgdata 353712maxresident)k
+0inputs+0outputs (0major+172470minor)pagefaults 0swaps

@@ -1,6 +1,8 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertModel.i.dfy(64,8): Verification out of resource (Impl$$InsertModel.__default.InsertKeyValueCorrect)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 2 verified, 0 errors, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertModel.i.dfy(64,8): Verification inconclusive (Impl$$InsertModel.__default.InsertKeyValueCorrect)
+
+Dafny program verifier finished with 2 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-69.55user 1.29system 0:55.31elapsed 128%CPU (0avgtext+0avgdata 1083116maxresident)k
-0inputs+0outputs (0major+394658minor)pagefaults 0swaps
+61.47user 1.26system 0:46.30elapsed 135%CPU (0avgtext+0avgdata 1096240maxresident)k
+0inputs+0outputs (0major+396293minor)pagefaults 0swaps

@@ -7,10 +7,12 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(55,13): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1784,12): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IOImpl.i.dfy(423,9): Verification out of resource (Impl$$IOImpl.__default.PageInNodeResp)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IOImpl.i.dfy(423,9): Verification inconclusive (Impl$$IOImpl.__default.PageInNodeResp)
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IOImpl.i.dfy(507,9): Verification out of resource (Impl$$IOImpl.__default.writeNodeResponse)
 
-Dafny program verifier finished with 27 verified, 0 errors, 2 out of resource
+Dafny program verifier finished with 27 verified, 0 errors, 1 inconclusive, 1 out of resource
 Command exited with non-zero status 4
-162.45user 3.09system 1:10.63elapsed 234%CPU (0avgtext+0avgdata 2062188maxresident)k
-0inputs+0outputs (0major+702734minor)pagefaults 0swaps
+164.81user 3.42system 1:08.52elapsed 245%CPU (0avgtext+0avgdata 2186160maxresident)k
+0inputs+0outputs (0major+783300minor)pagefaults 0swaps

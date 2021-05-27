@@ -3,6 +3,6 @@ Overall: Success
 Total build time: 12 seconds
 
 Slowest files:
-	6.36	./PivotBetree/Bounds.i.dfy
-	3.41	./lib/Lang/NativeTypes.s.dfy
-	3.13	./lib/Base/KeyType.s.dfy
+	6.44	./PivotBetree/Bounds.i.dfy
+	3.31	./lib/Lang/NativeTypes.s.dfy
+	2.99	./lib/Base/KeyType.s.dfy

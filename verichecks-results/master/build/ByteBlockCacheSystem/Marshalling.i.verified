@@ -1,15 +1,18 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 1862 seconds
+Files failing with verification error
+	./Betree/Graph.i.dfy
+
+Total build time: 1911 seconds
 
 Slowest files:
-	196.56	./lib/Base/total_order.i.dfy
-	162.91	./lib/Buckets/PackedKV.i.dfy
-	113.96	./lib/Buckets/BucketFlushModel.i.dfy
-	110.05	./BlockCacheSystem/BlockCache.i.dfy
-	96.32	./lib/Buckets/PackedStringArray.i.dfy
-	81.4	./ByteBlockCacheSystem/Marshalling.i.dfy
-	79.15	./BlockCacheSystem/JournalCache.i.dfy
-	77.78	./Betree/Graph.i.dfy
-	75.5	./lib/Base/total_order_impl.i.dfy
-	72.49	./lib/Marshalling/GenericMarshalling.i.dfy
+	200.33	./lib/Base/total_order.i.dfy
+	165.66	./lib/Buckets/PackedKV.i.dfy
+	116.89	./lib/Buckets/BucketFlushModel.i.dfy
+	114.22	./BlockCacheSystem/BlockCache.i.dfy
+	100.29	./lib/Buckets/PackedStringArray.i.dfy
+	85.68	./Betree/Graph.i.dfy
+	82.41	./ByteBlockCacheSystem/Marshalling.i.dfy
+	79.77	./BlockCacheSystem/JournalCache.i.dfy
+	76.42	./lib/Base/total_order_impl.i.dfy
+	75.19	./lib/Marshalling/GenericMarshalling.i.dfy
