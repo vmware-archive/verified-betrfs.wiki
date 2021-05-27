@@ -1,0 +1,7 @@
+Overall: Success
+
+Total build time: 1 seconds
+
+Slowest files:
+	0.68	./lib/Base/KeyType.s.dfy
+	0.57	./lib/Lang/NativeTypes.s.dfy

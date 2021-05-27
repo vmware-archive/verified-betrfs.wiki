@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 117 seconds
+
+Slowest files:
+	6.94	./ByteBlockCacheSystem/Marshalling.i.dfy
+	5.26	./lib/Buckets/PackedKVMarshalling.i.dfy
+	4.81	./BlockCacheSystem/BlockCache.i.dfy
+	4.52	./lib/Buckets/BucketFlushModel.i.dfy
+	4.25	./lib/Buckets/PackedKV.i.dfy
+	4.2	./PivotBetree/PivotBetreeSpec.i.dfy
+	4.09	./lib/Buckets/PackedStringArrayMarshalling.i.dfy
+	4.03	./BlockCacheSystem/JournalCache.i.dfy
+	3.94	./BlockCacheSystem/JournalDisk.i.dfy
+	3.88	./lib/Marshalling/GenericMarshalling.i.dfy

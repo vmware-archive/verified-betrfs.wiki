@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 541 seconds
+
+Slowest files:
+	13.7	./Impl/FlushPolicyImpl.i.dfy
+	13.4	./Impl/BookkeepingImpl.i.dfy
+	13.38	./Impl/SplitImpl.i.dfy
+	13.3	./Impl/SyncImpl.i.dfy
+	13.23	./Impl/DeallocImpl.i.dfy
+	13.23	./Impl/LeafImpl.i.dfy
+	13.23	./Impl/EvictImpl.i.dfy
+	13.11	./Impl/GrowImpl.i.dfy
+	13.07	./Impl/FlushImpl.i.dfy
+	12.7	./Impl/IOImpl.i.dfy

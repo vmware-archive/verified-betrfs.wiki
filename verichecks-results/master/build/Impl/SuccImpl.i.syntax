@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 409 seconds
+
+Slowest files:
+	13.4	./Impl/BookkeepingImpl.i.dfy
+	13.38	./Impl/SuccImpl.i.dfy
+	12.7	./Impl/IOImpl.i.dfy
+	12.31	./Impl/SuccModel.i.dfy
+	12.24	./Impl/MarshallingImpl.i.dfy
+	11.84	./Impl/IOModel.i.dfy
+	11.77	./Impl/BookkeepingModel.i.dfy
+	11.51	./Impl/StateBCImpl.i.dfy
+	10.8	./Impl/MarshallingModel.i.dfy
+	10.61	./Impl/StateSectorImpl.i.dfy

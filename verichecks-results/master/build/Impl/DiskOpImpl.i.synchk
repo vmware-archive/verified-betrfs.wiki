@@ -1,0 +1,6 @@
+/home/runner/work/verified-betrfs/verified-betrfs/Impl/../BlockCacheSystem/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+/home/runner/work/verified-betrfs/verified-betrfs/Impl/../BlockCacheSystem/../PivotBetree/../lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+/home/runner/work/verified-betrfs/verified-betrfs/Impl/../ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
+/home/runner/work/verified-betrfs/verified-betrfs/Impl/../ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
+7.61user 0.16system 0:07.85elapsed 99%CPU (0avgtext+0avgdata 229128maxresident)k
+0inputs+0outputs (0major+51793minor)pagefaults 0swaps

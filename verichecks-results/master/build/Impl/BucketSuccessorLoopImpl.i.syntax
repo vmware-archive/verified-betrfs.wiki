@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 98 seconds
+
+Slowest files:
+	6.07	./Impl/BucketSuccessorLoopImpl.i.dfy
+	5.97	./Impl/BucketGeneratorImpl.i.dfy
+	5.84	./lib/Buckets/BucketImpl.i.dfy
+	5.66	./lib/Buckets/LKMBPKVOps.i.dfy
+	4.52	./lib/Buckets/BucketFlushModel.i.dfy
+	4.25	./lib/Buckets/PackedKV.i.dfy
+	4.19	./lib/DataStructures/KMBtree.i.dfy
+	3.76	./lib/Buckets/BucketWeights.i.dfy
+	3.71	./Impl/BucketGeneratorModel.i.dfy
+	3.6	./Impl/BucketSuccessorLoopModel.i.dfy

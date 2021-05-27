@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 933 seconds
+
+Slowest files:
+	17.65	./Impl/Bundle.i.dfy
+	17.61	./Impl/MainHandlers.i.dfy
+	15.09	./Impl/CoordinationImpl.i.dfy
+	14.89	./Impl/Mkfs.i.dfy
+	14.11	./Impl/CommitterImpl.i.dfy
+	14.01	./Impl/HandleWriteResponseImpl.i.dfy
+	13.75	./Impl/InsertImpl.i.dfy
+	13.74	./Impl/FullImpl.i.dfy
+	13.7	./Impl/FlushPolicyImpl.i.dfy
+	13.69	./Impl/HandleReadResponseImpl.i.dfy

@@ -1,0 +1,6 @@
+/home/runner/work/verified-betrfs/verified-betrfs/lib/DataStructures/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+/home/runner/work/verified-betrfs/verified-betrfs/lib/DataStructures/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+/home/runner/work/verified-betrfs/verified-betrfs/lib/DataStructures/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+/home/runner/work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(111,28): Warning: /!\ No terms found to trigger on.
+2.01user 0.06system 0:02.03elapsed 102%CPU (0avgtext+0avgdata 105112maxresident)k
+0inputs+0outputs (0major+18318minor)pagefaults 0swaps
