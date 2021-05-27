@@ -1,15 +1,9 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Probe)
-Prover error: Invalid PING response from the prover: unsat
-
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification out of resource (Impl$$LinearContentMutableMap.__default.Probe)
 Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Get)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
 
-Dafny program verifier finished with 45 verified, 0 errors, 4 inconclusives
+Dafny program verifier finished with 47 verified, 0 errors, 1 inconclusive, 1 out of resource
 Command exited with non-zero status 4
-68.65user 0.84system 0:28.55elapsed 243%CPU (0avgtext+0avgdata 351052maxresident)k
-0inputs+0outputs (0major+171411minor)pagefaults 0swaps
+71.01user 0.84system 0:28.68elapsed 250%CPU (0avgtext+0avgdata 353708maxresident)k
+0inputs+0outputs (0major+172423minor)pagefaults 0swaps

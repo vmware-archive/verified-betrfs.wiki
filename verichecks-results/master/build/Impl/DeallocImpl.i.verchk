@@ -1,6 +1,8 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/DeallocImpl.i.dfy(29,9): Verification out of resource (Impl$$DeallocImpl.__default.Dealloc)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 3 verified, 0 errors, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/DeallocImpl.i.dfy(29,9): Verification inconclusive (Impl$$DeallocImpl.__default.Dealloc)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-68.71user 1.57system 0:52.14elapsed 134%CPU (0avgtext+0avgdata 1297616maxresident)k
-0inputs+0outputs (0major+466126minor)pagefaults 0swaps
+71.44user 1.57system 0:54.82elapsed 133%CPU (0avgtext+0avgdata 1296032maxresident)k
+0inputs+0outputs (0major+468041minor)pagefaults 0swaps

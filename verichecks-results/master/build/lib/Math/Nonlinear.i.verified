@@ -3,4 +3,4 @@ Overall: Success
 Total build time: 4 seconds
 
 Slowest files:
-	4.06	./lib/Math/Nonlinear.i.dfy
+	4.0	./lib/Math/Nonlinear.i.dfy

@@ -2,5 +2,5 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Marshalling/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
 
 Dafny program verifier finished with 136 verified, 0 errors
-71.27user 1.26system 0:24.67elapsed 294%CPU (0avgtext+0avgdata 443516maxresident)k
-0inputs+0outputs (0major+152657minor)pagefaults 0swaps
+72.61user 1.43system 0:27.02elapsed 274%CPU (0avgtext+0avgdata 442284maxresident)k
+0inputs+0outputs (0major+147497minor)pagefaults 0swaps

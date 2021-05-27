@@ -9,8 +9,8 @@
 	
 	Dafny program verifier finished with 125 verified, 1 error
 	Command exited with non-zero status 4
-	100.79user 2.28system 0:41.23elapsed 249%CPU (0avgtext+0avgdata 674148maxresident)k
-	0inputs+0outputs (0major+314370minor)pagefaults 0swaps
+	100.79user 2.31system 0:40.70elapsed 253%CPU (0avgtext+0avgdata 709828maxresident)k
+	0inputs+0outputs (0major+292236minor)pagefaults 0swaps
 
 ./lib/DataStructures/MutableBtree.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(390,38): Error: A precondition for this call might not hold.
@@ -21,6 +21,6 @@
 	
 	Dafny program verifier finished with 54 verified, 1 error
 	Command exited with non-zero status 4
-	51.98user 1.04system 0:23.39elapsed 226%CPU (0avgtext+0avgdata 505796maxresident)k
-	0inputs+0outputs (0major+167167minor)pagefaults 0swaps
+	49.38user 1.20system 0:21.27elapsed 237%CPU (0avgtext+0avgdata 506028maxresident)k
+	0inputs+0outputs (0major+184174minor)pagefaults 0swaps
 

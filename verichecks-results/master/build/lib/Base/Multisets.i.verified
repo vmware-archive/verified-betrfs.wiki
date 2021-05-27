@@ -1,13 +1,13 @@
 Overall: Success
 
-Total build time: 92 seconds
+Total build time: 91 seconds
 
 Slowest files:
-	54.84	./lib/Base/Sequences.i.dfy
-	17.57	./lib/Base/Multisets.i.dfy
-	9.8	./lib/Base/Maps.i.dfy
-	3.37	./lib/Lang/NativeTypes.s.dfy
-	2.37	./lib/Base/mathematics.i.dfy
-	1.73	./lib/Base/Option.s.dfy
-	1.57	./lib/Base/MapRemove.s.dfy
-	1.54	./lib/Base/SequencesLite.s.dfy
+	52.97	./lib/Base/Sequences.i.dfy
+	17.98	./lib/Base/Multisets.i.dfy
+	9.72	./lib/Base/Maps.i.dfy
+	3.32	./lib/Lang/NativeTypes.s.dfy
+	2.31	./lib/Base/mathematics.i.dfy
+	1.69	./lib/Base/Option.s.dfy
+	1.61	./lib/Base/MapRemove.s.dfy
+	1.5	./lib/Base/SequencesLite.s.dfy

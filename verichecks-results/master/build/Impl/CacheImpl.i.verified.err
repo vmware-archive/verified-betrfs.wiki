@@ -9,8 +9,8 @@
 	
 	Dafny program verifier finished with 125 verified, 1 error
 	Command exited with non-zero status 4
-	100.79user 2.28system 0:41.23elapsed 249%CPU (0avgtext+0avgdata 674148maxresident)k
-	0inputs+0outputs (0major+314370minor)pagefaults 0swaps
+	100.79user 2.31system 0:40.70elapsed 253%CPU (0avgtext+0avgdata 709828maxresident)k
+	0inputs+0outputs (0major+292236minor)pagefaults 0swaps
 
 ./lib/DataStructures/MutableBtree.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(390,38): Error: A precondition for this call might not hold.
@@ -21,23 +21,6 @@
 	
 	Dafny program verifier finished with 54 verified, 1 error
 	Command exited with non-zero status 4
-	51.98user 1.04system 0:23.39elapsed 226%CPU (0avgtext+0avgdata 505796maxresident)k
-	0inputs+0outputs (0major+167167minor)pagefaults 0swaps
-
-./lib/DataStructures/LinearContentMutableMap.i.dfy
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Probe)
-	Prover error: Invalid PING response from the prover: unsat
-	
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Get)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
-	
-	Dafny program verifier finished with 45 verified, 0 errors, 4 inconclusives
-	Command exited with non-zero status 4
-	68.65user 0.84system 0:28.55elapsed 243%CPU (0avgtext+0avgdata 351052maxresident)k
-	0inputs+0outputs (0major+171411minor)pagefaults 0swaps
+	49.38user 1.20system 0:21.27elapsed 237%CPU (0avgtext+0avgdata 506028maxresident)k
+	0inputs+0outputs (0major+184174minor)pagefaults 0swaps
 

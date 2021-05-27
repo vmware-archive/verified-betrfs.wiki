@@ -1,4 +1,4 @@
 
 Dafny program verifier finished with 35 verified, 0 errors
-26.23user 0.60system 0:15.71elapsed 170%CPU (0avgtext+0avgdata 330196maxresident)k
-0inputs+0outputs (0major+134719minor)pagefaults 0swaps
+27.96user 0.73system 0:18.98elapsed 151%CPU (0avgtext+0avgdata 321732maxresident)k
+0inputs+0outputs (0major+130342minor)pagefaults 0swaps

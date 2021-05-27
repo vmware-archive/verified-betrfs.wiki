@@ -4,16 +4,16 @@ Files failing with verification error
 	./lib/DataStructures/KMBtree.i.dfy
 	./lib/DataStructures/MutableBtree.i.dfy
 
-Total build time: 1434 seconds
+Total build time: 1425 seconds
 
 Slowest files:
-	195.23	./lib/Base/total_order.i.dfy
-	163.44	./lib/Buckets/PackedKV.i.dfy
-	135.02	./lib/DataStructures/BtreeModel.i.dfy
-	114.95	./lib/Buckets/BucketFlushModel.i.dfy
+	196.91	./lib/Base/total_order.i.dfy
+	160.55	./lib/Buckets/PackedKV.i.dfy
+	130.65	./lib/DataStructures/BtreeModel.i.dfy
+	118.63	./lib/Buckets/BucketFlushModel.i.dfy
 	100.79	./lib/DataStructures/KMBtree.i.dfy
-	100.09	./lib/Buckets/PackedStringArray.i.dfy
-	78.18	./lib/Buckets/LKMBPKVOps.i.dfy
-	71.29	./lib/Base/total_order_impl.i.dfy
-	71.12	./lib/Buckets/BucketWeights.i.dfy
-	69.03	./lib/Buckets/BucketsLib.i.dfy
+	98.55	./lib/Buckets/PackedStringArray.i.dfy
+	79.52	./lib/Buckets/LKMBPKVOps.i.dfy
+	74.99	./lib/Base/total_order_impl.i.dfy
+	69.49	./lib/Buckets/BucketWeights.i.dfy
+	68.12	./lib/Buckets/BucketsLib.i.dfy

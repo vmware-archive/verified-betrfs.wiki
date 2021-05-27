@@ -6,18 +6,17 @@ Files failing with verification error
 
 Files failing with exceeded rlimit
 	./Impl/IndirectionTable.i.dfy
-	./lib/DataStructures/LinearContentMutableMap.i.dfy
 
-Total build time: 6718 seconds
+Total build time: 5861 seconds
 
 Slowest files:
-	1025.29	./Impl/MarshallingImpl.i.dfy
-	360.82	./Impl/IndirectionTable.i.dfy
-	326.81	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	236.07	./Betree/BetreeInv.i.dfy
-	232.88	./lib/Base/BitsetLemmas.i.dfy
-	213.04	./Impl/BookkeepingModel.i.dfy
-	195.23	./lib/Base/total_order.i.dfy
-	168.1	./Impl/IOImpl.i.dfy
-	163.44	./lib/Buckets/PackedKV.i.dfy
-	146.73	./Impl/CacheImpl.i.dfy
+	362.33	./Impl/IndirectionTable.i.dfy
+	322.69	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	233.83	./Betree/BetreeInv.i.dfy
+	229.77	./lib/Base/BitsetLemmas.i.dfy
+	211.19	./Impl/BookkeepingModel.i.dfy
+	200.33	./Impl/MarshallingImpl.i.dfy
+	196.91	./lib/Base/total_order.i.dfy
+	161.15	./Impl/IOImpl.i.dfy
+	160.55	./lib/Buckets/PackedKV.i.dfy
+	144.6	./Impl/CacheImpl.i.dfy

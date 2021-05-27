@@ -4,5 +4,5 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
 
 Dafny program verifier finished with 29 verified, 0 errors
-81.41user 1.85system 0:34.86elapsed 238%CPU (0avgtext+0avgdata 1174864maxresident)k
-0inputs+0outputs (0major+397084minor)pagefaults 0swaps
+81.44user 1.69system 0:35.79elapsed 232%CPU (0avgtext+0avgdata 1177104maxresident)k
+0inputs+0outputs (0major+401851minor)pagefaults 0swaps
