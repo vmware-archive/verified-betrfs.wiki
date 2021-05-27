@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 63 seconds
+
+Slowest files:
+	5.61	./lib/Buckets/PackedKVMarshalling.i.dfy
+	4.49	./lib/Buckets/PackedStringArrayMarshalling.i.dfy
+	4.49	./lib/Buckets/PackedKV.i.dfy
+	4.21	./lib/Buckets/BucketFlushModel.i.dfy
+	3.72	./lib/Marshalling/GenericMarshalling.i.dfy
+	3.58	./lib/Buckets/BucketWeights.i.dfy
+	3.57	./lib/Buckets/BucketsLib.i.dfy
+	3.54	./lib/Buckets/PackedStringArray.i.dfy
+	3.3	./lib/Buckets/BucketMap.i.dfy
+	3.08	./lib/Buckets/MapSeqs.i.dfy

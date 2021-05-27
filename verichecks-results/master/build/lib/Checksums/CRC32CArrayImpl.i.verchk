@@ -1,0 +1,6 @@
+/home/rob/projects/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification out of resource (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+
+Dafny program verifier finished with 11 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+16.76user 0.14system 0:16.27elapsed 103%CPU (0avgtext+0avgdata 166500maxresident)k
+0inputs+0outputs (0major+55529minor)pagefaults 0swaps

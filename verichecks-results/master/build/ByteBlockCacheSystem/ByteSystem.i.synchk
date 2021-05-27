@@ -1,0 +1,7 @@
+/home/rob/projects/verified-betrfs/ByteBlockCacheSystem/../BlockCacheSystem/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/ByteBlockCacheSystem/../BlockCacheSystem/../PivotBetree/../lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/ByteBlockCacheSystem/../BlockCacheSystem/JournalSystem.i.dfy(288,4): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/ByteBlockCacheSystem/../lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
+11.56user 0.18system 0:11.13elapsed 105%CPU (0avgtext+0avgdata 269612maxresident)k
+0inputs+0outputs (0major+60972minor)pagefaults 0swaps

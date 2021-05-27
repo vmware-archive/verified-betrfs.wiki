@@ -1,0 +1,6 @@
+/home/rob/projects/verified-betrfs/lib/DataStructures/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/lib/DataStructures/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(149,28): Warning: /!\ No terms found to trigger on.
+1.98user 0.05system 0:02.01elapsed 100%CPU (0avgtext+0avgdata 91956maxresident)k
+0inputs+0outputs (0major+15826minor)pagefaults 0swaps

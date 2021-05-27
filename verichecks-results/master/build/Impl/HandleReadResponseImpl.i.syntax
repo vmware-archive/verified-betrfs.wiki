@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 439 seconds
+
+Slowest files:
+	16.0	./Impl/HandleReadResponseModel.i.dfy
+	15.54	./Impl/HandleReadResponseImpl.i.dfy
+	15.32	./Impl/CommitterImpl.i.dfy
+	13.47	./Impl/MarshallingImpl.i.dfy
+	13.44	./Impl/IOImpl.i.dfy
+	13.18	./Impl/FullImpl.i.dfy
+	12.98	./Impl/IOModel.i.dfy
+	11.61	./Impl/MarshallingModel.i.dfy
+	11.45	./Impl/StateSectorImpl.i.dfy
+	11.23	./Impl/StateBCImpl.i.dfy

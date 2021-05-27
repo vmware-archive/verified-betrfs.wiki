@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 464 seconds
+
+Slowest files:
+	17.22	./Impl/Mkfs.i.dfy
+	13.47	./Impl/MarshallingImpl.i.dfy
+	11.61	./Impl/MarshallingModel.i.dfy
+	11.56	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	11.45	./Impl/StateSectorImpl.i.dfy
+	11.18	./Impl/MkfsModel.i.dfy
+	9.58	./ByteBlockCacheSystem/InterpretationDiskContents.i.dfy
+	9.26	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	8.8	./ByteBlockCacheSystem/ByteCache.i.dfy
+	8.8	./Impl/CacheImpl.i.dfy

@@ -1,0 +1,4 @@
+/home/rob/projects/verified-betrfs/PivotBetree/../Betree/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/PivotBetree/../lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+4.15user 0.07system 0:03.92elapsed 108%CPU (0avgtext+0avgdata 131540maxresident)k
+0inputs+0outputs (0major+26120minor)pagefaults 0swaps

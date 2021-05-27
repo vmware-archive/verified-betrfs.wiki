@@ -1,0 +1,76 @@
+Overall: Fail
+
+Files failing with type error
+	./Impl/AllocationReport.i.dfy
+	./Impl/BookkeepingImpl.i.dfy
+	./Impl/BookkeepingModel.i.dfy
+	./Impl/BucketGeneratorImpl.i.dfy
+	./Impl/BucketSuccessorLoopImpl.i.dfy
+	./Impl/CacheImpl.i.dfy
+	./Impl/CommitterImpl.i.dfy
+	./Impl/CoordinationImpl.i.dfy
+	./Impl/DeallocImpl.i.dfy
+	./Impl/EvictImpl.i.dfy
+	./Impl/FlushImpl.i.dfy
+	./Impl/FlushModel.i.dfy
+	./Impl/FlushPolicyImpl.i.dfy
+	./Impl/FlushPolicyModel.i.dfy
+	./Impl/FullImpl.i.dfy
+	./Impl/GrowImpl.i.dfy
+	./Impl/GrowModel.i.dfy
+	./Impl/HandleReadResponseImpl.i.dfy
+	./Impl/HandleReadResponseModel.i.dfy
+	./Impl/HandleWriteResponseImpl.i.dfy
+	./Impl/IOImpl.i.dfy
+	./Impl/IOModel.i.dfy
+	./Impl/IndirectionTable.i.dfy
+	./Impl/InsertImpl.i.dfy
+	./Impl/InsertModel.i.dfy
+	./Impl/LeafImpl.i.dfy
+	./Impl/LeafModel.i.dfy
+	./Impl/MainHandlers.i.dfy
+	./Impl/MarshallingImpl.i.dfy
+	./Impl/MarshallingModel.i.dfy
+	./Impl/Mkfs.i.dfy
+	./Impl/NodeImpl.i.dfy
+	./Impl/QueryImpl.i.dfy
+	./Impl/QueryModel.i.dfy
+	./Impl/SplitImpl.i.dfy
+	./Impl/SplitModel.i.dfy
+	./Impl/StateBCImpl.i.dfy
+	./Impl/StateSectorImpl.i.dfy
+	./Impl/SuccImpl.i.dfy
+	./Impl/SuccModel.i.dfy
+	./Impl/SyncImpl.i.dfy
+	./lib/Buckets/BucketImpl.i.dfy
+	./lib/Buckets/LKMBPKVOps.i.dfy
+	./lib/DataStructures/KMBtree.i.dfy
+	./lib/DataStructures/MutableBtree.i.dfy
+	./lib/Lang/LinearBox.i.dfy
+
+Files failing with verification error
+	./BlockCacheSystem/JournalInterval.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/BlockInterface.i.dfy
+	./BlockCacheSystem/BetreeCache.i.dfy
+	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
+	./lib/DataStructures/LinearMutableMap.i.dfy
+
+Total build time: 10054 seconds
+
+Slowest files:
+	2279.09	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1659.92	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	1024.38	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	658.27	./BlockCacheSystem/BlockSystem.i.dfy
+	261.59	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	201.01	./Betree/BetreeInv.i.dfy
+	187.85	./BlockCacheSystem/JournalSystem.i.dfy
+	179.93	./lib/Base/BitsetLemmas.i.dfy
+	146.08	./lib/Base/total_order.i.dfy
+	133.18	./lib/Buckets/PackedKV.i.dfy

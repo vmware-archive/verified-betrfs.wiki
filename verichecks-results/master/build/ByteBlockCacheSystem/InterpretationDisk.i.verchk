@@ -1,0 +1,6 @@
+/home/rob/projects/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+
+Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+2279.09user 9.19system 37:53.08elapsed 100%CPU (0avgtext+0avgdata 4749768maxresident)k
+0inputs+0outputs (0major+440278minor)pagefaults 0swaps

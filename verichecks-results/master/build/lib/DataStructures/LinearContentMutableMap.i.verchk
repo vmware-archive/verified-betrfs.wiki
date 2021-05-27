@@ -1,0 +1,25 @@
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification out of resource (Impl$$LinearContentMutableMap.__default.Probe)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(675,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Insert)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(675,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Insert)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Remove)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Remove)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Get)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
+
+Dafny program verifier finished with 41 verified, 0 errors, 7 inconclusives, 1 out of resource
+Command exited with non-zero status 4
+55.35user 0.45system 0:53.90elapsed 103%CPU (0avgtext+0avgdata 239352maxresident)k
+0inputs+0outputs (0major+84370minor)pagefaults 0swaps

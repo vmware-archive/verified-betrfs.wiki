@@ -1,0 +1,39 @@
+Overall: Fail
+
+Files failing with type error
+	./Impl/BucketGeneratorImpl.i.dfy
+	./Impl/CacheImpl.i.dfy
+	./Impl/IndirectionTable.i.dfy
+	./Impl/NodeImpl.i.dfy
+	./Impl/StateBCImpl.i.dfy
+	./Impl/StateSectorImpl.i.dfy
+	./lib/Buckets/BucketImpl.i.dfy
+	./lib/Buckets/LKMBPKVOps.i.dfy
+	./lib/DataStructures/KMBtree.i.dfy
+	./lib/DataStructures/MutableBtree.i.dfy
+	./lib/Lang/LinearBox.i.dfy
+
+Files failing with verification error
+	./BlockCacheSystem/JournalInterval.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/BlockInterface.i.dfy
+	./BlockCacheSystem/BetreeCache.i.dfy
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
+	./lib/DataStructures/LinearMutableMap.i.dfy
+
+Total build time: 2797 seconds
+
+Slowest files:
+	261.59	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	201.01	./Betree/BetreeInv.i.dfy
+	179.93	./lib/Base/BitsetLemmas.i.dfy
+	146.08	./lib/Base/total_order.i.dfy
+	133.18	./lib/Buckets/PackedKV.i.dfy
+	106.31	./lib/DataStructures/BtreeModel.i.dfy
+	100.67	./lib/Buckets/BucketFlushModel.i.dfy
+	88.59	./BlockCacheSystem/BlockCache.i.dfy
+	77.63	./lib/Buckets/PackedStringArray.i.dfy
+	65.15	./lib/DataStructures/LinearMutableMap.i.dfy

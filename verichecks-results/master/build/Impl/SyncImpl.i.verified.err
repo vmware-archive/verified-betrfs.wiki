@@ -1,0 +1,687 @@
+./Impl/DeallocImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/NodeImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(15,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(31,9): Error: not resolving module 'MarshallingModel' because there were errors in resolving its import 'IndirectionTable'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(19,9): Error: not resolving module 'MarshallingImpl' because there were errors in resolving its import 'SSI'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(16,16): Error: not resolving module 'StateBCImpl' because there were errors in resolving its import 'StateSectorImpl'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(28,9): Error: not resolving module 'IOModel' because there were errors in resolving its import 'IMM'
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(19,16): Error: not resolving module 'IOImpl' because there were errors in resolving its import 'CacheImpl'
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/BookkeepingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingModel.i.dfy(8,9): Error: not resolving module 'BookkeepingModel' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/DeallocImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy(8,16): Error: not resolving module 'BookkeepingImpl' because there were errors in resolving its import 'IOImpl'
+	/home/rob/projects/verified-betrfs/Impl/DeallocImpl.i.dfy(8,16): Error: not resolving module 'DeallocImpl' because there were errors in resolving its import 'IOImpl'
+	25 resolution/type errors detected in DeallocImpl.i.dfy
+	Command exited with non-zero status 2
+	12.16user 0.18system 0:11.66elapsed 105%CPU (0avgtext+0avgdata 311480maxresident)k
+	0inputs+0outputs (0major+71868minor)pagefaults 0swaps
+
+./Impl/BookkeepingModel.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(11,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(31,9): Error: not resolving module 'MarshallingModel' because there were errors in resolving its import 'IndirectionTable'
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(7,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(16,16): Error: not resolving module 'StateBCImpl' because there were errors in resolving its import 'StateSectorImpl'
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingModel.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(28,9): Error: not resolving module 'IOModel' because there were errors in resolving its import 'IMM'
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingModel.i.dfy(8,9): Error: not resolving module 'BookkeepingModel' because there were errors in resolving its import 'IT'
+	17 resolution/type errors detected in BookkeepingModel.i.dfy
+	Command exited with non-zero status 2
+	11.12user 0.15system 0:10.71elapsed 105%CPU (0avgtext+0avgdata 288848maxresident)k
+	0inputs+0outputs (0major+65818minor)pagefaults 0swaps
+
+./Impl/BookkeepingImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/NodeImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(15,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(31,9): Error: not resolving module 'MarshallingModel' because there were errors in resolving its import 'IndirectionTable'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(19,9): Error: not resolving module 'MarshallingImpl' because there were errors in resolving its import 'SSI'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(16,16): Error: not resolving module 'StateBCImpl' because there were errors in resolving its import 'StateSectorImpl'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(28,9): Error: not resolving module 'IOModel' because there were errors in resolving its import 'IMM'
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(19,16): Error: not resolving module 'IOImpl' because there were errors in resolving its import 'CacheImpl'
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/BookkeepingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingModel.i.dfy(8,9): Error: not resolving module 'BookkeepingModel' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy(8,16): Error: not resolving module 'BookkeepingImpl' because there were errors in resolving its import 'IOImpl'
+	23 resolution/type errors detected in BookkeepingImpl.i.dfy
+	Command exited with non-zero status 2
+	12.60user 0.18system 0:12.11elapsed 105%CPU (0avgtext+0avgdata 312008maxresident)k
+	0inputs+0outputs (0major+71139minor)pagefaults 0swaps
+
+./lib/Buckets/PackedKV.i.dfy
+	/home/rob/projects/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(724,11): Verification out of resource (Impl$$DynamicPkv.DynamicPkv.AppendPkv)
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(845,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToOneChild)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1091,9): Verification inconclusive (Impl$$DynamicPkv.__default.MergeToChildrenIter)
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1204,9): Verification inconclusive (CheckWellformed$$DynamicPkv.__default.computePivotIndexes)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1204,9): Verification inconclusive (Impl$$DynamicPkv.__default.computePivotIndexes)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1227,9): Verification inconclusive (CheckWellformed$$DynamicPkv.__default.MergeToChildren)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1227,9): Verification inconclusive (Impl$$DynamicPkv.__default.MergeToChildren)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1272,9): Verification inconclusive (CheckWellformed$$DynamicPkv.__default.PartialFlush)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1272,9): Verification inconclusive (Impl$$DynamicPkv.__default.PartialFlush)
+	
+	Dafny program verifier finished with 81 verified, 0 errors, 7 inconclusives, 2 out of resource
+	Command exited with non-zero status 4
+	133.18user 1.09system 2:08.38elapsed 104%CPU (0avgtext+0avgdata 580628maxresident)k
+	0inputs+0outputs (0major+154717minor)pagefaults 0swaps
+
+./lib/Buckets/LKMBPKVOps.i.dfy
+	/home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/MutableBtree.i.dfy(7,8): Error: the included file /home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	4 resolution/type errors detected in LKMBPKVOps.i.dfy
+	Command exited with non-zero status 2
+	5.94user 0.09system 0:05.75elapsed 104%CPU (0avgtext+0avgdata 174148maxresident)k
+	0inputs+0outputs (0major+36633minor)pagefaults 0swaps
+
+./lib/Buckets/BucketImpl.i.dfy
+	/home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/MutableBtree.i.dfy(7,8): Error: the included file /home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	4 resolution/type errors detected in BucketImpl.i.dfy
+	Command exited with non-zero status 2
+	6.08user 0.10system 0:05.87elapsed 105%CPU (0avgtext+0avgdata 178276maxresident)k
+	0inputs+0outputs (0major+37825minor)pagefaults 0swaps
+
+./Impl/IndirectionTable.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(11,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	5 resolution/type errors detected in IndirectionTable.i.dfy
+	Command exited with non-zero status 2
+	8.65user 0.11system 0:08.19elapsed 107%CPU (0avgtext+0avgdata 226100maxresident)k
+	0inputs+0outputs (0major+50182minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(588,8): Verification inconclusive (Impl$$Sequences.__default.CardinalityOfSetsOfSequenceIndices)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(606,21): Verification inconclusive (CheckWellformed$$Sequences.__default.seqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(617,8): Verification inconclusive (CheckWellformed$$Sequences.__default.SeqMaxCorrespondence)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(617,8): Verification inconclusive (Impl$$Sequences.__default.SeqMaxCorrespondence)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(632,8): Verification inconclusive (CheckWellformed$$Sequences.__default.SubseqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(632,8): Verification inconclusive (Impl$$Sequences.__default.SubseqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(640,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(640,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(647,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__slice__suffix)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(647,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__slice__suffix)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(654,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__array__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(654,8): Verification inconclusive (Impl$$Sequences.__default.lemma__array__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(661,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__extensionality)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(661,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__extensionality)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(668,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(668,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(676,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__array__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(676,8): Verification inconclusive (Impl$$Sequences.__default.lemma__array__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(684,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__extensionality__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(684,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__extensionality__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(692,21): Verification inconclusive (CheckWellformed$$Sequences.__default.fill)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(700,8): Verification inconclusive (CheckWellformed$$Sequences.__default.sum__slice__second)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(700,8): Verification inconclusive (Impl$$Sequences.__default.sum__slice__second)
+	
+	Dafny program verifier finished with 74 verified, 0 errors, 24 inconclusives
+	Command exited with non-zero status 4
+	42.32user 0.46system 0:40.91elapsed 104%CPU (0avgtext+0avgdata 232264maxresident)k
+	0inputs+0outputs (0major+87035minor)pagefaults 0swaps
+
+./Impl/NodeImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/NodeImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	4 resolution/type errors detected in NodeImpl.i.dfy
+	Command exited with non-zero status 2
+	7.20user 0.15system 0:06.86elapsed 107%CPU (0avgtext+0avgdata 210188maxresident)k
+	0inputs+0outputs (0major+45412minor)pagefaults 0swaps
+
+./lib/DataStructures/KMBtree.i.dfy
+	/home/rob/projects/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(7,8): Error: the included file /home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	4 resolution/type errors detected in KMBtree.i.dfy
+	Command exited with non-zero status 2
+	3.89user 0.06system 0:03.70elapsed 106%CPU (0avgtext+0avgdata 141352maxresident)k
+	0inputs+0outputs (0major+28344minor)pagefaults 0swaps
+
+./lib/DataStructures/MutableBtree.i.dfy
+	/home/rob/projects/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(7,8): Error: the included file /home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/DataStructures/../Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	4 resolution/type errors detected in MutableBtree.i.dfy
+	Command exited with non-zero status 2
+	3.21user 0.05system 0:03.08elapsed 105%CPU (0avgtext+0avgdata 131912maxresident)k
+	0inputs+0outputs (0major+25902minor)pagefaults 0swaps
+
+./Impl/IOModel.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(11,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(31,9): Error: not resolving module 'MarshallingModel' because there were errors in resolving its import 'IndirectionTable'
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(7,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(16,16): Error: not resolving module 'StateBCImpl' because there were errors in resolving its import 'StateSectorImpl'
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(28,9): Error: not resolving module 'IOModel' because there were errors in resolving its import 'IMM'
+	15 resolution/type errors detected in IOModel.i.dfy
+	Command exited with non-zero status 2
+	11.94user 0.16system 0:11.44elapsed 105%CPU (0avgtext+0avgdata 294556maxresident)k
+	0inputs+0outputs (0major+67153minor)pagefaults 0swaps
+
+./Betree/BlockInterface.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(209,8): Verification inconclusive (Impl$$BlockInterface.__default.TransactionPreservesInv)
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(226,8): Verification inconclusive (Impl$$BlockInterface.__default.GCPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(234,8): Verification inconclusive (Impl$$BlockInterface.__default.NextStepPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(248,8): Verification inconclusive (Impl$$BlockInterface.__default.NextPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(257,8): Verification inconclusive (Impl$$BlockInterface.__default.InitImpliesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](45,12): Verification inconclusive (CheckWellformed$$BlockInterface.__default.IsStatePath)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](53,8): Verification inconclusive (Impl$$BlockInterface.__default.Transaction0Steps)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](69,8): Verification inconclusive (Impl$$BlockInterface.__default.Transaction1Steps)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](88,8): Verification inconclusive (Impl$$BlockInterface.__default.Transaction2Steps)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](109,8): Verification inconclusive (Impl$$BlockInterface.__default.Transaction3Steps)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](161,8): Verification inconclusive (Impl$$BlockInterface.__default.SplitTransaction)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](179,8): Verification inconclusive (Impl$$BlockInterface.__default.JoinTransactions)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](192,8): Verification inconclusive (Impl$$BlockInterface.__default.MakeTransaction1)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](202,8): Verification inconclusive (Impl$$BlockInterface.__default.MakeTransaction2)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](213,8): Verification inconclusive (Impl$$BlockInterface.__default.MakeTransaction3)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](225,8): Verification inconclusive (CheckWellformed$$BlockInterface.__default.GetPenultimateState)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](225,8): Verification inconclusive (Impl$$BlockInterface.__default.GetPenultimateState)
+	
+	Dafny program verifier finished with 23 verified, 0 errors, 17 inconclusives
+	Command exited with non-zero status 4
+	42.61user 0.28system 0:41.74elapsed 102%CPU (0avgtext+0avgdata 283504maxresident)k
+	0inputs+0outputs (0major+60626minor)pagefaults 0swaps
+
+./Impl/StateSectorImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/NodeImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	7 resolution/type errors detected in StateSectorImpl.i.dfy
+	Command exited with non-zero status 2
+	10.41user 0.18system 0:10.07elapsed 105%CPU (0avgtext+0avgdata 269284maxresident)k
+	0inputs+0outputs (0major+60719minor)pagefaults 0swaps
+
+./Impl/StateBCImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(11,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(7,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(16,16): Error: not resolving module 'StateBCImpl' because there were errors in resolving its import 'StateSectorImpl'
+	11 resolution/type errors detected in StateBCImpl.i.dfy
+	Command exited with non-zero status 2
+	11.22user 0.20system 0:10.81elapsed 105%CPU (0avgtext+0avgdata 290568maxresident)k
+	0inputs+0outputs (0major+66083minor)pagefaults 0swaps
+
+./Impl/MarshallingModel.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(11,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(31,9): Error: not resolving module 'MarshallingModel' because there were errors in resolving its import 'IndirectionTable'
+	9 resolution/type errors detected in MarshallingModel.i.dfy
+	Command exited with non-zero status 2
+	10.17user 0.15system 0:09.65elapsed 106%CPU (0avgtext+0avgdata 272856maxresident)k
+	0inputs+0outputs (0major+61576minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearContentMutableMap.i.dfy
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification out of resource (Impl$$LinearContentMutableMap.__default.Probe)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(675,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Insert)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(675,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Insert)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Remove)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Remove)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Get)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
+	
+	Dafny program verifier finished with 41 verified, 0 errors, 7 inconclusives, 1 out of resource
+	Command exited with non-zero status 4
+	55.35user 0.45system 0:53.90elapsed 103%CPU (0avgtext+0avgdata 239352maxresident)k
+	0inputs+0outputs (0major+84370minor)pagefaults 0swaps
+
+./Impl/CacheImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	5 resolution/type errors detected in CacheImpl.i.dfy
+	Command exited with non-zero status 2
+	7.68user 0.11system 0:07.44elapsed 104%CPU (0avgtext+0avgdata 221300maxresident)k
+	0inputs+0outputs (0major+48635minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearMutableMap.i.dfy
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(135,9): Verification out of resource (Impl$$LinearMutableMap.__default.Probe)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(623,9): Verification inconclusive (Impl$$LinearMutableMap.__default.Realloc)
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(731,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.InsertAndGetOld)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(731,9): Verification inconclusive (Impl$$LinearMutableMap.__default.InsertAndGetOld)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(759,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.Insert)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(759,9): Verification inconclusive (Impl$$LinearMutableMap.__default.Insert)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(770,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.RemoveAndGet)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(770,9): Verification inconclusive (Impl$$LinearMutableMap.__default.RemoveAndGet)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(802,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.Remove)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(802,9): Verification inconclusive (Impl$$LinearMutableMap.__default.Remove)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(813,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.Get)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(813,9): Verification inconclusive (Impl$$LinearMutableMap.__default.Get)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(850,12): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.NextExplainedByI)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(865,12): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.ValidI)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(870,12): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.KeyExplainedByPassedIndex)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(877,12): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.EachReturnedKeyExplainedByPassedIndex)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(885,12): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.WFIter)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(908,12): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.WFSimpleIter)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(927,18): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.indexOutput)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(941,18): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.SimpleIterOutput)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(951,8): Verification inconclusive (Impl$$LinearMutableMap.__default.LemmaWFIterImpliesILt)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(957,8): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.LemmaWFSimpleIterImpliesEntry)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(957,8): Verification inconclusive (Impl$$LinearMutableMap.__default.LemmaWFSimpleIterImpliesEntry)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(968,8): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.LemmaIterNextNotInS)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(968,8): Verification inconclusive (Impl$$LinearMutableMap.__default.LemmaIterNextNotInS)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(987,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.iterToNext)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(987,9): Verification inconclusive (Impl$$LinearMutableMap.__default.iterToNext)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1019,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.simpleIterToNext)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1019,9): Verification inconclusive (Impl$$LinearMutableMap.__default.simpleIterToNext)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1053,9): Verification inconclusive (Impl$$LinearMutableMap.__default.IterStart)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1066,9): Verification inconclusive (Impl$$LinearMutableMap.__default.SimpleIterStart)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1080,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.IterInc)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1080,9): Verification inconclusive (Impl$$LinearMutableMap.__default.IterInc)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1102,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.SimpleIterInc)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1102,9): Verification inconclusive (Impl$$LinearMutableMap.__default.SimpleIterInc)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1124,8): Verification inconclusive (Impl$$LinearMutableMap.__default.LemmaIterIndexLtCount)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1134,9): Verification inconclusive (Impl$$LinearMutableMap.__default.MaxKey)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1151,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.UpdateByIter)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1151,9): Verification inconclusive (Impl$$LinearMutableMap.__default.UpdateByIter)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1186,11): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.setUpTo)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1193,8): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.setUpToEachKeyExplainedByPassedIndex)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1193,8): Verification inconclusive (Impl$$LinearMutableMap.__default.setUpToEachKeyExplainedByPassedIndex)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1206,8): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.setUpToLeContents)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1206,8): Verification inconclusive (Impl$$LinearMutableMap.__default.setUpToLeContents)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1222,9): Verification inconclusive (CheckWellformed$$LinearMutableMap.__default.FindSimpleIter)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1222,9): Verification inconclusive (Impl$$LinearMutableMap.__default.FindSimpleIter)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(1254,9): Verification inconclusive (Impl$$LinearMutableMap.__default.Clone)
+	
+	Dafny program verifier finished with 35 verified, 0 errors, 46 inconclusives, 1 out of resource
+	Command exited with non-zero status 4
+	65.15user 0.52system 1:02.72elapsed 104%CPU (0avgtext+0avgdata 287788maxresident)k
+	0inputs+0outputs (2major+85044minor)pagefaults 0swaps
+
+./Impl/IOImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/NodeImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(15,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(31,9): Error: not resolving module 'MarshallingModel' because there were errors in resolving its import 'IndirectionTable'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(19,9): Error: not resolving module 'MarshallingImpl' because there were errors in resolving its import 'SSI'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(16,16): Error: not resolving module 'StateBCImpl' because there were errors in resolving its import 'StateSectorImpl'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(28,9): Error: not resolving module 'IOModel' because there were errors in resolving its import 'IMM'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(19,16): Error: not resolving module 'IOImpl' because there were errors in resolving its import 'CacheImpl'
+	19 resolution/type errors detected in IOImpl.i.dfy
+	Command exited with non-zero status 2
+	12.60user 0.19system 0:12.10elapsed 105%CPU (0avgtext+0avgdata 307352maxresident)k
+	0inputs+0outputs (0major+69666minor)pagefaults 0swaps
+
+./Impl/BucketGeneratorImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/../lib/Buckets/../DataStructures/MutableBtree.i.dfy(7,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Buckets/../DataStructures/../Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	4 resolution/type errors detected in BucketGeneratorImpl.i.dfy
+	Command exited with non-zero status 2
+	6.08user 0.12system 0:05.94elapsed 104%CPU (0avgtext+0avgdata 181752maxresident)k
+	0inputs+0outputs (0major+38389minor)pagefaults 0swaps
+
+./BlockCacheSystem/BetreeCache.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(85,8): Verification inconclusive (Impl$$BetreeCache.__default.BetreeMoveStepPreservesInv)
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(102,8): Verification inconclusive (Impl$$BetreeCache.__default.BlockCacheMoveStepPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(110,8): Verification inconclusive (Impl$$BetreeCache.__default.NextStepPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(121,8): Verification inconclusive (Impl$$BetreeCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 7 verified, 0 errors, 4 inconclusives
+	Command exited with non-zero status 4
+	34.74user 0.37system 0:33.55elapsed 104%CPU (0avgtext+0avgdata 484164maxresident)k
+	0inputs+0outputs (0major+108002minor)pagefaults 0swaps
+
+./Impl/SyncImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/NodeImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(15,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(31,9): Error: not resolving module 'MarshallingModel' because there were errors in resolving its import 'IndirectionTable'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(19,9): Error: not resolving module 'MarshallingImpl' because there were errors in resolving its import 'SSI'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateBCImpl.i.dfy(16,16): Error: not resolving module 'StateBCImpl' because there were errors in resolving its import 'StateSectorImpl'
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(9,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IOModel.i.dfy(28,9): Error: not resolving module 'IOModel' because there were errors in resolving its import 'IMM'
+	/home/rob/projects/verified-betrfs/Impl/SyncImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IOImpl.i.dfy(19,16): Error: not resolving module 'IOImpl' because there were errors in resolving its import 'CacheImpl'
+	/home/rob/projects/verified-betrfs/Impl/SyncImpl.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/BookkeepingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingModel.i.dfy(8,9): Error: not resolving module 'BookkeepingModel' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/DeallocImpl.i.dfy(4,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/BookkeepingImpl.i.dfy(8,16): Error: not resolving module 'BookkeepingImpl' because there were errors in resolving its import 'IOImpl'
+	/home/rob/projects/verified-betrfs/Impl/SyncImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/DeallocImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/DeallocImpl.i.dfy(8,16): Error: not resolving module 'DeallocImpl' because there were errors in resolving its import 'IOImpl'
+	/home/rob/projects/verified-betrfs/Impl/SyncImpl.i.dfy(15,16): Error: not resolving module 'SyncImpl' because there were errors in resolving its import 'IOImpl'
+	27 resolution/type errors detected in SyncImpl.i.dfy
+	Command exited with non-zero status 2
+	12.13user 0.20system 0:11.67elapsed 105%CPU (0avgtext+0avgdata 312468maxresident)k
+	0inputs+0outputs (0major+71530minor)pagefaults 0swaps
+
+./lib/Lang/LinearBox.i.dfy
+	/home/rob/projects/verified-betrfs/lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	3 resolution/type errors detected in LinearBox.i.dfy
+	Command exited with non-zero status 2
+	0.67user 0.02system 0:00.71elapsed 97%CPU (0avgtext+0avgdata 66480maxresident)k
+	0inputs+0outputs (0major+9257minor)pagefaults 0swaps
+
+./Impl/MarshallingImpl.i.dfy
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(6,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(17,13): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(45,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearBox.i.dfy(55,18): Error: type parameter (A) passed to type SwapAffine must support nonempty (got maybe<A>) (perhaps try declaring type parameter 'maybe' on line 7 as 'maybe(00)', which says it can only be instantiated with a nonempty type)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/IndirectionTable.i.dfy(32,16): Error: not resolving module 'IndirectionTable' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(5,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/StateSectorImpl.i.dfy(11,9): Error: not resolving module 'StateSectorImpl' because there were errors in resolving its import 'IT'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(16,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/CacheImpl.i.dfy(40,16): Error: not resolving module 'CacheImpl' because there were errors in resolving its import 'LinearBox'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(15,8): Error: the included file /home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy contains error(s)
+	/home/rob/projects/verified-betrfs/Impl/MarshallingModel.i.dfy(31,9): Error: not resolving module 'MarshallingModel' because there were errors in resolving its import 'IndirectionTable'
+	/home/rob/projects/verified-betrfs/Impl/MarshallingImpl.i.dfy(19,9): Error: not resolving module 'MarshallingImpl' because there were errors in resolving its import 'SSI'
+	13 resolution/type errors detected in MarshallingImpl.i.dfy
+	Command exited with non-zero status 2
+	11.47user 0.19system 0:10.99elapsed 106%CPU (0avgtext+0avgdata 300240maxresident)k
+	0inputs+0outputs (0major+68832minor)pagefaults 0swaps
+
+./BlockCacheSystem/JournalInterval.i.dfy
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/JournalInterval.i.dfy(543,25): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon9_Then
+	    (0,0): anon3
+	    (0,0): anon10_Then
+	    (0,0): anon11_Then
+	    (0,0): anon6
+	
+	Dafny program verifier finished with 42 verified, 1 error
+	Command exited with non-zero status 4
+	17.96user 0.27system 0:16.80elapsed 108%CPU (0avgtext+0avgdata 191624maxresident)k
+	0inputs+0outputs (0major+46214minor)pagefaults 0swaps
+

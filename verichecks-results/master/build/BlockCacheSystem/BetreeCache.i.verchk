@@ -1,0 +1,15 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(85,8): Verification inconclusive (Impl$$BetreeCache.__default.BetreeMoveStepPreservesInv)
+/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(102,8): Verification inconclusive (Impl$$BetreeCache.__default.BlockCacheMoveStepPreservesInv)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(110,8): Verification inconclusive (Impl$$BetreeCache.__default.NextStepPreservesInv)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(121,8): Verification inconclusive (Impl$$BetreeCache.__default.NextPreservesInv)
+
+Dafny program verifier finished with 7 verified, 0 errors, 4 inconclusives
+Command exited with non-zero status 4
+34.74user 0.37system 0:33.55elapsed 104%CPU (0avgtext+0avgdata 484164maxresident)k
+0inputs+0outputs (0major+108002minor)pagefaults 0swaps

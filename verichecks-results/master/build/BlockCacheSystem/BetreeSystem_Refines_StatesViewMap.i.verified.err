@@ -1,0 +1,178 @@
+./lib/Base/Sequences.i.dfy
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(588,8): Verification inconclusive (Impl$$Sequences.__default.CardinalityOfSetsOfSequenceIndices)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(606,21): Verification inconclusive (CheckWellformed$$Sequences.__default.seqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(617,8): Verification inconclusive (CheckWellformed$$Sequences.__default.SeqMaxCorrespondence)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(617,8): Verification inconclusive (Impl$$Sequences.__default.SeqMaxCorrespondence)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(632,8): Verification inconclusive (CheckWellformed$$Sequences.__default.SubseqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(632,8): Verification inconclusive (Impl$$Sequences.__default.SubseqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(640,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(640,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(647,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__slice__suffix)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(647,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__slice__suffix)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(654,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__array__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(654,8): Verification inconclusive (Impl$$Sequences.__default.lemma__array__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(661,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__extensionality)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(661,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__extensionality)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(668,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(668,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(676,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__array__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(676,8): Verification inconclusive (Impl$$Sequences.__default.lemma__array__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(684,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__extensionality__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(684,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__extensionality__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(692,21): Verification inconclusive (CheckWellformed$$Sequences.__default.fill)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(700,8): Verification inconclusive (CheckWellformed$$Sequences.__default.sum__slice__second)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(700,8): Verification inconclusive (Impl$$Sequences.__default.sum__slice__second)
+	
+	Dafny program verifier finished with 74 verified, 0 errors, 24 inconclusives
+	Command exited with non-zero status 4
+	42.32user 0.46system 0:40.91elapsed 104%CPU (0avgtext+0avgdata 232264maxresident)k
+	0inputs+0outputs (0major+87035minor)pagefaults 0swaps
+
+./BlockCacheSystem/BetreeCache.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(85,8): Verification inconclusive (Impl$$BetreeCache.__default.BetreeMoveStepPreservesInv)
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(102,8): Verification inconclusive (Impl$$BetreeCache.__default.BlockCacheMoveStepPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(110,8): Verification inconclusive (Impl$$BetreeCache.__default.NextStepPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(121,8): Verification inconclusive (Impl$$BetreeCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 7 verified, 0 errors, 4 inconclusives
+	Command exited with non-zero status 4
+	34.74user 0.37system 0:33.55elapsed 104%CPU (0avgtext+0avgdata 484164maxresident)k
+	0inputs+0outputs (0major+108002minor)pagefaults 0swaps
+
+./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(75,8): Verification inconclusive (Impl$$BetreeSystem__Refines__StatesViewPivotBetree.__default.BlockCacheMoveStepRefines)
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(156,8): Verification inconclusive (CheckWellformed$$BetreeSystem__Refines__StatesViewPivotBetree.__default.CrashStepRefines)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(156,8): Verification inconclusive (Impl$$BetreeSystem__Refines__StatesViewPivotBetree.__default.CrashStepRefines)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(166,8): Verification inconclusive (CheckWellformed$$BetreeSystem__Refines__StatesViewPivotBetree.__default.NextStepRefines)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(166,8): Verification inconclusive (Impl$$BetreeSystem__Refines__StatesViewPivotBetree.__default.NextStepRefines)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(184,8): Verification inconclusive (CheckWellformed$$BetreeSystem__Refines__StatesViewPivotBetree.__default.RefinesNext)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(184,8): Verification inconclusive (Impl$$BetreeSystem__Refines__StatesViewPivotBetree.__default.RefinesNext)
+	
+	Dafny program verifier finished with 6 verified, 0 errors, 7 inconclusives
+	Command exited with non-zero status 4
+	49.96user 0.56system 0:48.65elapsed 103%CPU (0avgtext+0avgdata 616420maxresident)k
+	0inputs+0outputs (0major+127987minor)pagefaults 0swaps
+
+./Betree/BlockInterface.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(209,8): Verification inconclusive (Impl$$BlockInterface.__default.TransactionPreservesInv)
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(226,8): Verification inconclusive (Impl$$BlockInterface.__default.GCPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(234,8): Verification inconclusive (Impl$$BlockInterface.__default.NextStepPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(248,8): Verification inconclusive (Impl$$BlockInterface.__default.NextPreservesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/BlockInterface.i.dfy(257,8): Verification inconclusive (Impl$$BlockInterface.__default.InitImpliesInv)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](45,12): Verification inconclusive (CheckWellformed$$BlockInterface.__default.IsStatePath)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](53,8): Verification inconclusive (Impl$$BlockInterface.__default.Transaction0Steps)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](69,8): Verification inconclusive (Impl$$BlockInterface.__default.Transaction1Steps)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](88,8): Verification inconclusive (Impl$$BlockInterface.__default.Transaction2Steps)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](109,8): Verification inconclusive (Impl$$BlockInterface.__default.Transaction3Steps)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](161,8): Verification inconclusive (Impl$$BlockInterface.__default.SplitTransaction)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](179,8): Verification inconclusive (Impl$$BlockInterface.__default.JoinTransactions)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](192,8): Verification inconclusive (Impl$$BlockInterface.__default.MakeTransaction1)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](202,8): Verification inconclusive (Impl$$BlockInterface.__default.MakeTransaction2)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](213,8): Verification inconclusive (Impl$$BlockInterface.__default.MakeTransaction3)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](225,8): Verification inconclusive (CheckWellformed$$BlockInterface.__default.GetPenultimateState)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/Betree/../Betree/Transactable.i.dfy[BlockInterface](225,8): Verification inconclusive (Impl$$BlockInterface.__default.GetPenultimateState)
+	
+	Dafny program verifier finished with 23 verified, 0 errors, 17 inconclusives
+	Command exited with non-zero status 4
+	42.61user 0.28system 0:41.74elapsed 102%CPU (0avgtext+0avgdata 283504maxresident)k
+	0inputs+0outputs (0major+60626minor)pagefaults 0swaps
+

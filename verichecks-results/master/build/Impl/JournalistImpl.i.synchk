@@ -1,0 +1,4 @@
+/home/rob/projects/verified-betrfs/Impl/../ByteBlockCacheSystem/../BlockCacheSystem/../MapSpec/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+/home/rob/projects/verified-betrfs/Impl/../lib/Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+3.38user 0.06system 0:03.25elapsed 105%CPU (0avgtext+0avgdata 115252maxresident)k
+0inputs+0outputs (0major+21809minor)pagefaults 0swaps

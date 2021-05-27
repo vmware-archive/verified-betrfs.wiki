@@ -1,0 +1,60 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(66,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.CrashRefines)
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(76,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.FreezeRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(76,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.FreezeRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(86,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.StatesInternalRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(86,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.StatesInternalRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(96,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.JournalInternalRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(96,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.JournalInternalRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(117,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.SendFrozenLocRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(117,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.SendFrozenLocRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(127,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.CleanUpRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(127,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.CleanUpRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(137,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.PushSyncRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(137,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.PushSyncRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(147,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.PopSyncRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(147,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.PopSyncRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(157,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.RefinesNextStep)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(157,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.RefinesNextStep)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(177,8): Verification inconclusive (CheckWellformed$$CompositeView__Refines__TSJMap.__default.RefinesNext)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/rob/projects/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(177,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.RefinesNext)
+
+Dafny program verifier finished with 8 verified, 0 errors, 19 inconclusives
+Command exited with non-zero status 4
+1659.92user 0.78system 27:38.77elapsed 100%CPU (0avgtext+0avgdata 1812876maxresident)k
+0inputs+0outputs (0major+145870minor)pagefaults 0swaps

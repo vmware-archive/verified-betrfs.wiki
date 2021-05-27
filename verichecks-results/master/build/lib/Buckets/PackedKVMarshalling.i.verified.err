@@ -1,0 +1,111 @@
+./lib/Base/Sequences.i.dfy
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(588,8): Verification inconclusive (Impl$$Sequences.__default.CardinalityOfSetsOfSequenceIndices)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(606,21): Verification inconclusive (CheckWellformed$$Sequences.__default.seqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(617,8): Verification inconclusive (CheckWellformed$$Sequences.__default.SeqMaxCorrespondence)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(617,8): Verification inconclusive (Impl$$Sequences.__default.SeqMaxCorrespondence)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(632,8): Verification inconclusive (CheckWellformed$$Sequences.__default.SubseqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(632,8): Verification inconclusive (Impl$$Sequences.__default.SubseqMax)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(640,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(640,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(647,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__slice__suffix)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(647,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__slice__suffix)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(654,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__array__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(654,8): Verification inconclusive (Impl$$Sequences.__default.lemma__array__suffix__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(661,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__extensionality)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(661,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__extensionality)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(668,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(668,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(676,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__array__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(676,8): Verification inconclusive (Impl$$Sequences.__default.lemma__array__slice__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(684,8): Verification inconclusive (CheckWellformed$$Sequences.__default.lemma__seq__extensionality__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(684,8): Verification inconclusive (Impl$$Sequences.__default.lemma__seq__extensionality__slice)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(692,21): Verification inconclusive (CheckWellformed$$Sequences.__default.fill)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(700,8): Verification inconclusive (CheckWellformed$$Sequences.__default.sum__slice__second)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Base/Sequences.i.dfy(700,8): Verification inconclusive (Impl$$Sequences.__default.sum__slice__second)
+	
+	Dafny program verifier finished with 74 verified, 0 errors, 24 inconclusives
+	Command exited with non-zero status 4
+	42.32user 0.46system 0:40.91elapsed 104%CPU (0avgtext+0avgdata 232264maxresident)k
+	0inputs+0outputs (0major+87035minor)pagefaults 0swaps
+
+./lib/Buckets/PackedKV.i.dfy
+	/home/rob/projects/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(724,11): Verification out of resource (Impl$$DynamicPkv.DynamicPkv.AppendPkv)
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(845,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToOneChild)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1091,9): Verification inconclusive (Impl$$DynamicPkv.__default.MergeToChildrenIter)
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1204,9): Verification inconclusive (CheckWellformed$$DynamicPkv.__default.computePivotIndexes)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1204,9): Verification inconclusive (Impl$$DynamicPkv.__default.computePivotIndexes)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1227,9): Verification inconclusive (CheckWellformed$$DynamicPkv.__default.MergeToChildren)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1227,9): Verification inconclusive (Impl$$DynamicPkv.__default.MergeToChildren)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1272,9): Verification inconclusive (CheckWellformed$$DynamicPkv.__default.PartialFlush)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/rob/projects/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1272,9): Verification inconclusive (Impl$$DynamicPkv.__default.PartialFlush)
+	
+	Dafny program verifier finished with 81 verified, 0 errors, 7 inconclusives, 2 out of resource
+	Command exited with non-zero status 4
+	133.18user 1.09system 2:08.38elapsed 104%CPU (0avgtext+0avgdata 580628maxresident)k
+	0inputs+0outputs (0major+154717minor)pagefaults 0swaps
+

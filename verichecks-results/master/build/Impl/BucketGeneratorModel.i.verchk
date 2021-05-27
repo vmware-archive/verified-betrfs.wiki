@@ -1,0 +1,7 @@
+/home/rob/projects/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(279,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenPopIsRemove)
+/home/rob/projects/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(377,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenComposeIsCompose)
+
+Dafny program verifier finished with 28 verified, 0 errors, 2 out of resource
+Command exited with non-zero status 4
+62.05user 0.37system 1:00.27elapsed 103%CPU (0avgtext+0avgdata 333108maxresident)k
+0inputs+0outputs (0major+80900minor)pagefaults 0swaps
