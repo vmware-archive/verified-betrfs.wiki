@@ -1,6 +1,8 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/QueryImpl.i.dfy(47,9): Verification out of resource (Impl$$QueryImpl.__default.queryIterate)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 3 verified, 0 errors, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/QueryImpl.i.dfy(47,9): Verification inconclusive (Impl$$QueryImpl.__default.queryIterate)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-70.54user 1.58system 0:52.16elapsed 138%CPU (0avgtext+0avgdata 1306540maxresident)k
-0inputs+0outputs (0major+480991minor)pagefaults 0swaps
+60.67user 1.58system 0:42.38elapsed 146%CPU (0avgtext+0avgdata 1309080maxresident)k
+0inputs+0outputs (0major+479886minor)pagefaults 0swaps

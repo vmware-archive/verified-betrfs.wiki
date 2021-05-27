@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 1047 seconds
+Total build time: 1029 seconds
 
 Slowest files:
-	200.33	./lib/Base/total_order.i.dfy
-	165.66	./lib/Buckets/PackedKV.i.dfy
-	116.89	./lib/Buckets/BucketFlushModel.i.dfy
-	100.29	./lib/Buckets/PackedStringArray.i.dfy
-	76.42	./lib/Base/total_order_impl.i.dfy
-	72.35	./lib/Buckets/BucketWeights.i.dfy
-	69.93	./lib/Buckets/BucketsLib.i.dfy
-	55.13	./lib/Base/Sequences.i.dfy
-	37.13	./lib/Buckets/BoundedPivotsLib.i.dfy
-	34.07	./lib/Buckets/MapSeqs.i.dfy
+	195.23	./lib/Base/total_order.i.dfy
+	163.44	./lib/Buckets/PackedKV.i.dfy
+	114.95	./lib/Buckets/BucketFlushModel.i.dfy
+	100.09	./lib/Buckets/PackedStringArray.i.dfy
+	71.29	./lib/Base/total_order_impl.i.dfy
+	71.12	./lib/Buckets/BucketWeights.i.dfy
+	69.03	./lib/Buckets/BucketsLib.i.dfy
+	54.84	./lib/Base/Sequences.i.dfy
+	38.02	./lib/Buckets/BoundedPivotsLib.i.dfy
+	31.74	./lib/Buckets/MapSeqs.i.dfy

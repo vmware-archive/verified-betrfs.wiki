@@ -1,15 +1,3 @@
-./lib/DataStructures/MutableBtree.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(390,38): Error: A precondition for this call might not hold.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy(669,13): Related location: This is the precondition that might not hold.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy(664,7): Related location
-	Execution trace:
-	    (0,0): anon0
-	
-	Dafny program verifier finished with 54 verified, 1 error
-	Command exited with non-zero status 4
-	51.32user 1.22system 0:23.08elapsed 227%CPU (0avgtext+0avgdata 511692maxresident)k
-	0inputs+0outputs (0major+200629minor)pagefaults 0swaps
-
 ./lib/DataStructures/KMBtree.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](377,2): Error: A postcondition might not hold on this return path.
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](371,18): Related location: This is the postcondition that might not hold.
@@ -21,20 +9,26 @@
 	
 	Dafny program verifier finished with 125 verified, 1 error
 	Command exited with non-zero status 4
-	102.12user 2.56system 0:40.44elapsed 258%CPU (0avgtext+0avgdata 707648maxresident)k
-	0inputs+0outputs (0major+382448minor)pagefaults 0swaps
+	100.79user 2.28system 0:41.23elapsed 249%CPU (0avgtext+0avgdata 674148maxresident)k
+	0inputs+0outputs (0major+314370minor)pagefaults 0swaps
+
+./lib/DataStructures/MutableBtree.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(390,38): Error: A precondition for this call might not hold.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy(669,13): Related location: This is the precondition that might not hold.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy(664,7): Related location
+	Execution trace:
+	    (0,0): anon0
+	
+	Dafny program verifier finished with 54 verified, 1 error
+	Command exited with non-zero status 4
+	51.98user 1.04system 0:23.39elapsed 226%CPU (0avgtext+0avgdata 505796maxresident)k
+	0inputs+0outputs (0major+167167minor)pagefaults 0swaps
 
 ./Impl/IndirectionTable.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(938,49): Verification out of resource (Impl$$IndirectionTable.IndirectionTable.UpdateAndRemoveLoc)
 	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(938,49): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.UpdateAndRemoveLoc)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1287,17): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.LemmaPredecessorSetRestrictedPartialAdd1Self)
-	Prover error: Invalid PING response from the prover: unsat
-	
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1310,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.ComputeRefCountsInnerLoop)
-	Prover error: Invalid PING response from the prover: unknown
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1496,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.ComputeRefUpperBound)
 	Prover error: Invalid PING response from the prover: unsat
 	
 	Prover error: Invalid PING response from the prover: unsat
@@ -50,12 +44,13 @@
 	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 	
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1613,43): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.IndirectionTableToVal)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1818,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.InitLocBitmap)
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2027,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.FindDeallocable)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2070,24): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.FindRefWithNoLoc)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2120,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.GetRefUpperBound)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(63,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.Locs)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(78,21): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredCounts)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(95,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredecessorSetRestrictedPartial)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2061,27): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.GetSize)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2070,24): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.FindRefWithNoLoc)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2120,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.GetRefUpperBound)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(73,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.Graph)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(90,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredecessorSetRestricted)
 	Prover error: Invalid PING response from the prover: unsat
 	
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(107,12): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.GraphClosedRestrictedPartial)
@@ -64,45 +59,10 @@
 	
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(132,18): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.MaxSizeUint64)
 	
-	Dafny program verifier finished with 99 verified, 0 errors, 14 inconclusives
+	Dafny program verifier finished with 100 verified, 0 errors, 12 inconclusives, 1 out of resource
 	Command exited with non-zero status 4
-	366.69user 5.70system 1:59.22elapsed 312%CPU (0avgtext+0avgdata 1542920maxresident)k
-	0inputs+0outputs (0major+885851minor)pagefaults 0swaps
-
-./Betree/Graph.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(141,11): Error: A postcondition might not hold on this return path.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(148,12): Related location: This is the postcondition that might not hold.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(92,4): Related location
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(59,4): Related location
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(59,64): Related location
-	Execution trace:
-	    (0,0): anon0
-	    (0,0): anon14_Else
-	    (0,0): anon15_Then
-	    (0,0): anon16_Then
-	    (0,0): anon6
-	    (0,0): anon17_Then
-	    (0,0): anon9
-	    (0,0): anon13
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(141,11): Error: A postcondition might not hold on this return path.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(148,12): Related location: This is the postcondition that might not hold.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(92,68): Related location
-	Execution trace:
-	    (0,0): anon0
-	    (0,0): anon14_Else
-	    (0,0): anon15_Then
-	    (0,0): anon16_Then
-	    (0,0): anon6
-	    (0,0): anon17_Else
-	    (0,0): anon9
-	    (0,0): anon13
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
-	
-	Dafny program verifier finished with 16 verified, 2 errors, 2 out of resource
-	Command exited with non-zero status 4
-	85.68user 0.75system 1:10.86elapsed 121%CPU (0avgtext+0avgdata 233888maxresident)k
-	0inputs+0outputs (0major+178924minor)pagefaults 0swaps
+	360.82user 5.23system 1:55.38elapsed 317%CPU (0avgtext+0avgdata 1562884maxresident)k
+	0inputs+0outputs (0major+812252minor)pagefaults 0swaps
 
 ./lib/DataStructures/LinearContentMutableMap.i.dfy
 	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
@@ -110,17 +70,14 @@
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Probe)
 	Prover error: Invalid PING response from the prover: unsat
 	
-	Prover error: Invalid PING response from the prover: unsat
-	
 	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 	
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Remove)
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Get)
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
 	
-	Dafny program verifier finished with 44 verified, 0 errors, 5 inconclusives
+	Dafny program verifier finished with 45 verified, 0 errors, 4 inconclusives
 	Command exited with non-zero status 4
-	73.22user 0.86system 0:28.96elapsed 255%CPU (0avgtext+0avgdata 353712maxresident)k
-	0inputs+0outputs (0major+172470minor)pagefaults 0swaps
+	68.65user 0.84system 0:28.55elapsed 243%CPU (0avgtext+0avgdata 351052maxresident)k
+	0inputs+0outputs (0major+171411minor)pagefaults 0swaps
 

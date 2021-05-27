@@ -1,18 +1,15 @@
-Overall: Fail
+Overall: Success
 
-Files failing with verification error
-	./Betree/Graph.i.dfy
-
-Total build time: 3187 seconds
+Total build time: 3104 seconds
 
 Slowest files:
-	892.49	./BlockCacheSystem/BlockSystem.i.dfy
-	332.39	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	244.83	./Betree/BetreeInv.i.dfy
-	200.33	./lib/Base/total_order.i.dfy
-	116.89	./lib/Buckets/BucketFlushModel.i.dfy
-	114.22	./BlockCacheSystem/BlockCache.i.dfy
-	85.68	./Betree/Graph.i.dfy
-	78.84	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
-	77.87	./PivotBetree/PivotBetree.i.dfy
-	76.42	./lib/Base/total_order_impl.i.dfy
+	857.2	./BlockCacheSystem/BlockSystem.i.dfy
+	326.81	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	236.07	./Betree/BetreeInv.i.dfy
+	195.23	./lib/Base/total_order.i.dfy
+	114.95	./lib/Buckets/BucketFlushModel.i.dfy
+	112.21	./BlockCacheSystem/BlockCache.i.dfy
+	79.94	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	79.77	./Betree/Graph.i.dfy
+	76.22	./PivotBetree/PivotBetree.i.dfy
+	71.29	./lib/Base/total_order_impl.i.dfy

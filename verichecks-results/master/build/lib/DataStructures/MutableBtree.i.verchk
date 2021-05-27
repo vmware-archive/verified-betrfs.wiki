@@ -6,5 +6,5 @@ Execution trace:
 
 Dafny program verifier finished with 54 verified, 1 error
 Command exited with non-zero status 4
-51.32user 1.22system 0:23.08elapsed 227%CPU (0avgtext+0avgdata 511692maxresident)k
-0inputs+0outputs (0major+200629minor)pagefaults 0swaps
+51.98user 1.04system 0:23.39elapsed 226%CPU (0avgtext+0avgdata 505796maxresident)k
+0inputs+0outputs (0major+167167minor)pagefaults 0swaps

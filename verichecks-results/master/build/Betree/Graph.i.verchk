@@ -1,33 +1,7 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(141,11): Error: A postcondition might not hold on this return path.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(148,12): Related location: This is the postcondition that might not hold.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(92,4): Related location
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(59,4): Related location
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(59,64): Related location
-Execution trace:
-    (0,0): anon0
-    (0,0): anon14_Else
-    (0,0): anon15_Then
-    (0,0): anon16_Then
-    (0,0): anon6
-    (0,0): anon17_Then
-    (0,0): anon9
-    (0,0): anon13
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(141,11): Error: A postcondition might not hold on this return path.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(148,12): Related location: This is the postcondition that might not hold.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(92,68): Related location
-Execution trace:
-    (0,0): anon0
-    (0,0): anon14_Else
-    (0,0): anon15_Then
-    (0,0): anon16_Then
-    (0,0): anon6
-    (0,0): anon17_Else
-    (0,0): anon9
-    (0,0): anon13
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
 
-Dafny program verifier finished with 16 verified, 2 errors, 2 out of resource
+Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
 Command exited with non-zero status 4
-85.68user 0.75system 1:10.86elapsed 121%CPU (0avgtext+0avgdata 233888maxresident)k
-0inputs+0outputs (0major+178924minor)pagefaults 0swaps
+79.77user 0.70system 1:09.64elapsed 115%CPU (0avgtext+0avgdata 233808maxresident)k
+0inputs+0outputs (0major+175621minor)pagefaults 0swaps

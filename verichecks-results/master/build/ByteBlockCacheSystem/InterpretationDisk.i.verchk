@@ -2,5 +2,5 @@
 
 Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
 Command exited with non-zero status 4
-3504.28user 42.74system 15:51.00elapsed 372%CPU (0avgtext+0avgdata 4692524maxresident)k
-0inputs+0outputs (0major+16331688minor)pagefaults 0swaps
+3421.07user 42.74system 15:30.00elapsed 372%CPU (0avgtext+0avgdata 4693464maxresident)k
+0inputs+0outputs (0major+16406336minor)pagefaults 0swaps

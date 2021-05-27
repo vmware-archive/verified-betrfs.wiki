@@ -1,23 +1,22 @@
 Overall: Fail
 
 Files failing with verification error
-	./Betree/Graph.i.dfy
 	./lib/DataStructures/KMBtree.i.dfy
 	./lib/DataStructures/MutableBtree.i.dfy
 
 Files failing with exceeded rlimit
 	./lib/DataStructures/LinearContentMutableMap.i.dfy
 
-Total build time: 3117 seconds
+Total build time: 3066 seconds
 
 Slowest files:
-	332.39	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	244.83	./Betree/BetreeInv.i.dfy
-	200.33	./lib/Base/total_order.i.dfy
-	165.66	./lib/Buckets/PackedKV.i.dfy
-	145.54	./Impl/CacheImpl.i.dfy
-	135.0	./lib/DataStructures/BtreeModel.i.dfy
-	121.39	./lib/Buckets/BucketImpl.i.dfy
-	116.89	./lib/Buckets/BucketFlushModel.i.dfy
-	102.12	./lib/DataStructures/KMBtree.i.dfy
-	100.29	./lib/Buckets/PackedStringArray.i.dfy
+	326.81	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	236.07	./Betree/BetreeInv.i.dfy
+	195.23	./lib/Base/total_order.i.dfy
+	163.44	./lib/Buckets/PackedKV.i.dfy
+	146.73	./Impl/CacheImpl.i.dfy
+	135.02	./lib/DataStructures/BtreeModel.i.dfy
+	122.18	./lib/Buckets/BucketImpl.i.dfy
+	114.95	./lib/Buckets/BucketFlushModel.i.dfy
+	100.79	./lib/DataStructures/KMBtree.i.dfy
+	100.09	./lib/Buckets/PackedStringArray.i.dfy

@@ -1,14 +1,11 @@
-Overall: Fail
+Overall: Success
 
-Files failing with verification error
-	./Betree/Graph.i.dfy
-
-Total build time: 149 seconds
+Total build time: 143 seconds
 
 Slowest files:
-	85.68	./Betree/Graph.i.dfy
-	55.13	./lib/Base/Sequences.i.dfy
-	3.31	./lib/Lang/NativeTypes.s.dfy
+	79.77	./Betree/Graph.i.dfy
+	54.84	./lib/Base/Sequences.i.dfy
+	3.37	./lib/Lang/NativeTypes.s.dfy
 	2.37	./lib/Base/mathematics.i.dfy
-	1.78	./lib/Base/Option.s.dfy
+	1.73	./lib/Base/Option.s.dfy
 	1.54	./lib/Base/SequencesLite.s.dfy

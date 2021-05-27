@@ -4,5 +4,5 @@ Prover error: Unexpected prover response (getting info about 'unknown' response)
 
 Dafny program verifier finished with 14 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-100.02user 2.15system 0:58.22elapsed 175%CPU (0avgtext+0avgdata 1685348maxresident)k
-0inputs+0outputs (0major+586225minor)pagefaults 0swaps
+97.53user 2.14system 0:57.10elapsed 174%CPU (0avgtext+0avgdata 1690372maxresident)k
+0inputs+0outputs (0major+599367minor)pagefaults 0swaps
