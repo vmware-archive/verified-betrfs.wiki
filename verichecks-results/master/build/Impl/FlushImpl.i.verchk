@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(36,9): Verification inconclusive (Impl$$FlushImpl.__default.doFlush)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+73.16user 1.84system 0:55.09elapsed 136%CPU (0avgtext+0avgdata 1301896maxresident)k
+0inputs+0outputs (0major+479022minor)pagefaults 0swaps

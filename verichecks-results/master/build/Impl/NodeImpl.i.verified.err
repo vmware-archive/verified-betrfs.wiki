@@ -1,0 +1,26 @@
+./lib/DataStructures/MutableBtree.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(390,38): Error: A precondition for this call might not hold.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy(669,13): Related location: This is the precondition that might not hold.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy(664,7): Related location
+	Execution trace:
+	    (0,0): anon0
+	
+	Dafny program verifier finished with 54 verified, 1 error
+	Command exited with non-zero status 4
+	50.21user 1.05system 0:22.16elapsed 231%CPU (0avgtext+0avgdata 518596maxresident)k
+	0inputs+0outputs (0major+175806minor)pagefaults 0swaps
+
+./lib/DataStructures/KMBtree.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](377,2): Error: A postcondition might not hold on this return path.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](371,18): Related location: This is the postcondition that might not hold.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy[KMBtreeModel](664,7): Related location
+	Execution trace:
+	    (0,0): anon0
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](393,48): anon12_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy[LKMBtree](396,5): anon17_Else
+	
+	Dafny program verifier finished with 125 verified, 1 error
+	Command exited with non-zero status 4
+	101.93user 2.29system 0:41.14elapsed 253%CPU (0avgtext+0avgdata 715180maxresident)k
+	0inputs+0outputs (0major+283482minor)pagefaults 0swaps
+

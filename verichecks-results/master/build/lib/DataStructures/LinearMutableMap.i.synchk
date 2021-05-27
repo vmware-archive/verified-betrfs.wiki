@@ -1,6 +1,0 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(111,28): Warning: /!\ No terms found to trigger on.
-1.81user 0.07system 0:01.84elapsed 102%CPU (0avgtext+0avgdata 99360maxresident)k
-0inputs+0outputs (0major+18407minor)pagefaults 0swaps

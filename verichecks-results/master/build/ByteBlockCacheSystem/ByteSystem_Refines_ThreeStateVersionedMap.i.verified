@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 11191 seconds
+
+Slowest files:
+	3435.34	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1509.39	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	1458.21	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	856.56	./BlockCacheSystem/BlockSystem.i.dfy
+	323.15	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	233.48	./Betree/BetreeInv.i.dfy
+	228.98	./BlockCacheSystem/JournalSystem.i.dfy
+	196.51	./lib/Base/total_order.i.dfy
+	164.77	./lib/Buckets/PackedKV.i.dfy
+	113.34	./lib/Buckets/BucketFlushModel.i.dfy

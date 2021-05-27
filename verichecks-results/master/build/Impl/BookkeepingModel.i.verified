@@ -1,0 +1,23 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/DataStructures/KMBtree.i.dfy
+	./lib/DataStructures/MutableBtree.i.dfy
+
+Files failing with exceeded rlimit
+	./Impl/IndirectionTable.i.dfy
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
+
+Total build time: 5151 seconds
+
+Slowest files:
+	364.76	./Impl/IndirectionTable.i.dfy
+	323.15	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	233.48	./Betree/BetreeInv.i.dfy
+	231.05	./lib/Base/BitsetLemmas.i.dfy
+	216.26	./Impl/BookkeepingModel.i.dfy
+	196.51	./lib/Base/total_order.i.dfy
+	164.77	./lib/Buckets/PackedKV.i.dfy
+	144.1	./Impl/CacheImpl.i.dfy
+	132.55	./lib/DataStructures/BtreeModel.i.dfy
+	123.11	./lib/Buckets/BucketImpl.i.dfy
