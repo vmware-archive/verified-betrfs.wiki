@@ -1,8 +1,0 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SplitModel.i.dfy(269,8): Verification inconclusive (Impl$$SplitModel.__default.doSplitCorrect)
-
-Dafny program verifier finished with 14 verified, 0 errors, 1 inconclusive
-Command exited with non-zero status 4
-98.34user 2.33system 0:56.93elapsed 176%CPU (0avgtext+0avgdata 1690432maxresident)k
-0inputs+0outputs (0major+605423minor)pagefaults 0swaps

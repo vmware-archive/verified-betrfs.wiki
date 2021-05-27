@@ -1,8 +1,0 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BlockInterface.i.dfy(209,8): Verification inconclusive (Impl$$BlockInterface.__default.TransactionPreservesInv)
-
-Dafny program verifier finished with 39 verified, 0 errors, 1 inconclusive
-Command exited with non-zero status 4
-54.20user 0.87system 0:43.28elapsed 127%CPU (0avgtext+0avgdata 282788maxresident)k
-0inputs+0outputs (0major+187285minor)pagefaults 0swaps
