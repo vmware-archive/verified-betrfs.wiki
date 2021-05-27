@@ -1,6 +1,0 @@
-/home/rob/projects/verified-betrfs/lib/Marshalling/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-/home/rob/projects/verified-betrfs/lib/Marshalling/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-
-Dafny program verifier finished with 136 verified, 0 errors
-55.92user 0.52system 0:53.07elapsed 106%CPU (0avgtext+0avgdata 367692maxresident)k
-0inputs+0outputs (0major+95093minor)pagefaults 0swaps

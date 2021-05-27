@@ -1,6 +1,0 @@
-/home/rob/projects/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-/home/rob/projects/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-
-Dafny program verifier finished with 52 verified, 0 errors
-100.67user 0.71system 1:38.14elapsed 103%CPU (0avgtext+0avgdata 421600maxresident)k
-0inputs+0outputs (0major+100712minor)pagefaults 0swaps

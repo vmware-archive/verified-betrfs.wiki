@@ -1,7 +1,0 @@
-/home/rob/projects/verified-betrfs/Impl/../PivotBetree/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-/home/rob/projects/verified-betrfs/Impl/../lib/Buckets/../DataStructures/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
-/home/rob/projects/verified-betrfs/Impl/../lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-/home/rob/projects/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
-/home/rob/projects/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
-7.95user 0.10system 0:07.55elapsed 106%CPU (0avgtext+0avgdata 211732maxresident)k
-0inputs+0outputs (0major+46398minor)pagefaults 0swaps

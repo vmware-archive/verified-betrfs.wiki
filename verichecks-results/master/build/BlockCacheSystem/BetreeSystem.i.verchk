@@ -1,6 +1,0 @@
-/home/rob/projects/verified-betrfs/BlockCacheSystem/BetreeSystem.i.dfy(149,8): Verification out of resource (Impl$$BetreeSystem.__default.BlockCacheMoveStepPreservesInv)
-
-Dafny program verifier finished with 16 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-53.20user 0.61system 0:51.58elapsed 104%CPU (0avgtext+0avgdata 656152maxresident)k
-0inputs+0outputs (0major+127009minor)pagefaults 0swaps

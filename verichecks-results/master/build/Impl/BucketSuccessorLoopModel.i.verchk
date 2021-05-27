@@ -1,6 +1,0 @@
-/home/rob/projects/verified-betrfs/Impl/BucketSuccessorLoopModel.i.dfy(96,8): Verification out of resource (Impl$$BucketSuccessorLoopModel.__default.ProcessGeneratorResult)
-
-Dafny program verifier finished with 8 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-27.07user 0.33system 0:26.21elapsed 104%CPU (0avgtext+0avgdata 327428maxresident)k
-0inputs+0outputs (0major+74288minor)pagefaults 0swaps

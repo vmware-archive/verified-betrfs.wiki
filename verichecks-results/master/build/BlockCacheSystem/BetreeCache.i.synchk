@@ -1,4 +1,0 @@
-/home/rob/projects/verified-betrfs/BlockCacheSystem/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-/home/rob/projects/verified-betrfs/BlockCacheSystem/../PivotBetree/../lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-5.84user 0.10system 0:05.62elapsed 105%CPU (0avgtext+0avgdata 173328maxresident)k
-0inputs+0outputs (0major+36367minor)pagefaults 0swaps
