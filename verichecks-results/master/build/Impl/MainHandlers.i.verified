@@ -1,7 +1,6 @@
 Overall: Fail
 
 Files failing with verification error
-	./BlockCacheSystem/JournalInterval.i.dfy
 	./lib/DataStructures/LinearContentMutableMap.i.dfy
 
 Files failing with exceeded rlimit
@@ -22,6 +21,7 @@ Files failing with exceeded rlimit
 	./Impl/GrowImpl.i.dfy
 	./Impl/GrowModel.i.dfy
 	./Impl/IOImpl.i.dfy
+	./Impl/IndirectionTable.i.dfy
 	./Impl/InsertModel.i.dfy
 	./Impl/QueryImpl.i.dfy
 	./Impl/SplitModel.i.dfy
@@ -34,20 +34,19 @@ Files failing with exceeded rlimit
 	./lib/Buckets/PackedKV.i.dfy
 	./lib/Buckets/PackedStringArray.i.dfy
 	./lib/Checksums/CRC32CArrayImpl.i.dfy
-	./lib/Checksums/CRC32CImpl.i.dfy
 	./lib/DataStructures/LinearDList.i.dfy
 	./lib/DataStructures/LinearMutableMap.i.dfy
 
-Total build time: 16797 seconds
+Total build time: 17217 seconds
 
 Slowest files:
-	3389.09	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
-	1525.69	./Versions/CompositeView_Refines_TSJMap.i.dfy
-	1463.05	./ByteBlockCacheSystem/ByteSystem.i.dfy
-	850.9	./BlockCacheSystem/BlockSystem.i.dfy
-	364.17	./Impl/IndirectionTable.i.dfy
-	325.34	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	245.88	./Impl/CommitterImpl.i.dfy
-	232.93	./Betree/BetreeInv.i.dfy
-	231.03	./BlockCacheSystem/JournalSystem.i.dfy
-	229.99	./lib/Base/BitsetLemmas.i.dfy
+	3433.17	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1757.59	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	1518.75	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	884.63	./BlockCacheSystem/BlockSystem.i.dfy
+	367.19	./Impl/IndirectionTable.i.dfy
+	332.72	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	246.23	./Impl/CommitterImpl.i.dfy
+	236.29	./Betree/BetreeInv.i.dfy
+	235.06	./lib/Base/BitsetLemmas.i.dfy
+	233.67	./BlockCacheSystem/JournalSystem.i.dfy

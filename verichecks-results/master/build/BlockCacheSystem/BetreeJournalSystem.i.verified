@@ -1,8 +1,5 @@
 Overall: Fail
 
-Files failing with verification error
-	./BlockCacheSystem/JournalInterval.i.dfy
-
 Files failing with exceeded rlimit
 	./Betree/BetreeInv.i.dfy
 	./Betree/BlockInterface.i.dfy
@@ -14,16 +11,16 @@ Files failing with exceeded rlimit
 	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
 	./lib/Base/Sequences.i.dfy
 
-Total build time: 3814 seconds
+Total build time: 3869 seconds
 
 Slowest files:
-	850.9	./BlockCacheSystem/BlockSystem.i.dfy
-	325.34	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	232.93	./Betree/BetreeInv.i.dfy
-	231.03	./BlockCacheSystem/JournalSystem.i.dfy
-	198.94	./lib/Base/total_order.i.dfy
-	114.95	./lib/Buckets/BucketFlushModel.i.dfy
-	114.42	./BlockCacheSystem/BlockCache.i.dfy
-	79.82	./BlockCacheSystem/JournalCache.i.dfy
-	79.11	./Betree/Graph.i.dfy
-	78.7	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	884.63	./BlockCacheSystem/BlockSystem.i.dfy
+	332.72	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	236.29	./Betree/BetreeInv.i.dfy
+	233.67	./BlockCacheSystem/JournalSystem.i.dfy
+	200.94	./lib/Base/total_order.i.dfy
+	114.3	./lib/Buckets/BucketFlushModel.i.dfy
+	113.88	./BlockCacheSystem/BlockCache.i.dfy
+	80.23	./BlockCacheSystem/JournalCache.i.dfy
+	79.73	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	79.2	./Betree/Graph.i.dfy

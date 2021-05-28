@@ -1,36 +1,35 @@
 verification error:
-  BlockCacheSystem/JournalInterval.i.dfy
   lib/DataStructures/LinearContentMutableMap.i.dfy
 exceeded rlimit:
-  Impl/GrowModel.i.dfy
-  Impl/SyncImpl.i.dfy
-  BlockCacheSystem/BetreeSystem.i.dfy
-  Impl/QueryImpl.i.dfy
-  Betree/BetreeInv.i.dfy
-  Versions/CompositeView_Refines_TSJMap.i.dfy
-  Betree/Graph.i.dfy
-  lib/Buckets/LKMBPKVOps.i.dfy
-  Impl/IOImpl.i.dfy
-  lib/Checksums/CRC32CImpl.i.dfy
-  Impl/FlushPolicyModel.i.dfy
+  Impl/GrowImpl.i.dfy
   lib/DataStructures/LinearMutableMap.i.dfy
-  BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
-  PivotBetree/PivotBetreeSpecRefinement.i.dfy
-  Betree/BlockInterface.i.dfy
-  Impl/DeallocImpl.i.dfy
-  lib/DataStructures/LinearDList.i.dfy
-  BlockCacheSystem/BetreeCache.i.dfy
-  lib/Checksums/CRC32CArrayImpl.i.dfy
   Impl/EvictImpl.i.dfy
-  lib/Buckets/PackedStringArray.i.dfy
-  ByteBlockCacheSystem/InterpretationDisk.i.dfy
+  Impl/IndirectionTable.i.dfy
+  Betree/Graph.i.dfy
+  Impl/GrowModel.i.dfy
   Impl/FlushImpl.i.dfy
-  Impl/SplitModel.i.dfy
-  BlockCacheSystem/BlockJournalCache.i.dfy
+  PivotBetree/PivotBetreeSpecRefinement.i.dfy
+  BlockCacheSystem/BetreeCache.i.dfy
+  Impl/FlushModel.i.dfy
+  Impl/QueryImpl.i.dfy
+  Impl/SyncImpl.i.dfy
+  lib/DataStructures/LinearDList.i.dfy
+  PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
+  lib/Buckets/PackedStringArray.i.dfy
+  Versions/CompositeView_Refines_TSJMap.i.dfy
+  Impl/DeallocImpl.i.dfy
+  lib/Base/Sequences.i.dfy
   lib/Buckets/PackedKV.i.dfy
   Impl/BucketGeneratorModel.i.dfy
-  Impl/GrowImpl.i.dfy
-  lib/Base/Sequences.i.dfy
-  Impl/FlushModel.i.dfy
-  PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
   Impl/InsertModel.i.dfy
+  Betree/BlockInterface.i.dfy
+  lib/Checksums/CRC32CArrayImpl.i.dfy
+  BlockCacheSystem/BetreeSystem.i.dfy
+  BlockCacheSystem/BlockJournalCache.i.dfy
+  lib/Buckets/LKMBPKVOps.i.dfy
+  Betree/BetreeInv.i.dfy
+  BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+  Impl/IOImpl.i.dfy
+  Impl/SplitModel.i.dfy
+  Impl/FlushPolicyModel.i.dfy

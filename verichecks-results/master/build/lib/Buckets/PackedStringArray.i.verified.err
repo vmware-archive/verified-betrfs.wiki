@@ -1,13 +1,3 @@
-./lib/Buckets/PackedStringArray.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedStringArray.i.dfy(523,9): Verification out of resource (Impl$$PackedStringArray.__default.BinarySearchIndexOfFirstKeyGtePivot)
-	
-	Dafny program verifier finished with 94 verified, 0 errors, 1 out of resource
-	Command exited with non-zero status 4
-	97.28user 1.83system 0:33.37elapsed 296%CPU (0avgtext+0avgdata 512832maxresident)k
-	0inputs+0outputs (0major+325858minor)pagefaults 0swaps
-
 ./lib/Base/Sequences.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
@@ -17,6 +7,16 @@
 	
 	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	54.87user 0.94system 0:34.80elapsed 160%CPU (0avgtext+0avgdata 229284maxresident)k
-	0inputs+0outputs (0major+136689minor)pagefaults 0swaps
+	55.51user 0.99system 0:34.96elapsed 161%CPU (0avgtext+0avgdata 228072maxresident)k
+	0inputs+0outputs (0major+139949minor)pagefaults 0swaps
+
+./lib/Buckets/PackedStringArray.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedStringArray.i.dfy(523,9): Verification out of resource (Impl$$PackedStringArray.__default.BinarySearchIndexOfFirstKeyGtePivot)
+	
+	Dafny program verifier finished with 94 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	96.39user 1.89system 0:33.50elapsed 293%CPU (0avgtext+0avgdata 506340maxresident)k
+	0inputs+0outputs (0major+290019minor)pagefaults 0swaps
 

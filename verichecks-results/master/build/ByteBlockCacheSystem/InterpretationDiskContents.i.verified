@@ -1,8 +1,5 @@
 Overall: Fail
 
-Files failing with verification error
-	./BlockCacheSystem/JournalInterval.i.dfy
-
 Files failing with exceeded rlimit
 	./Betree/BlockInterface.i.dfy
 	./Betree/Graph.i.dfy
@@ -10,16 +7,16 @@ Files failing with exceeded rlimit
 	./lib/Buckets/PackedKV.i.dfy
 	./lib/Buckets/PackedStringArray.i.dfy
 
-Total build time: 2088 seconds
+Total build time: 2098 seconds
 
 Slowest files:
-	198.94	./lib/Base/total_order.i.dfy
-	164.37	./lib/Buckets/PackedKV.i.dfy
-	114.95	./lib/Buckets/BucketFlushModel.i.dfy
-	114.42	./BlockCacheSystem/BlockCache.i.dfy
-	97.28	./lib/Buckets/PackedStringArray.i.dfy
-	93.95	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
-	82.51	./ByteBlockCacheSystem/Marshalling.i.dfy
-	79.82	./BlockCacheSystem/JournalCache.i.dfy
-	79.11	./Betree/Graph.i.dfy
-	75.89	./lib/Base/total_order_impl.i.dfy
+	200.94	./lib/Base/total_order.i.dfy
+	166.85	./lib/Buckets/PackedKV.i.dfy
+	114.3	./lib/Buckets/BucketFlushModel.i.dfy
+	113.88	./BlockCacheSystem/BlockCache.i.dfy
+	96.39	./lib/Buckets/PackedStringArray.i.dfy
+	95.01	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
+	81.87	./ByteBlockCacheSystem/Marshalling.i.dfy
+	80.23	./BlockCacheSystem/JournalCache.i.dfy
+	79.2	./Betree/Graph.i.dfy
+	75.97	./lib/Base/total_order_impl.i.dfy

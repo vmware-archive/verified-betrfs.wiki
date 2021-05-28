@@ -4,8 +4,8 @@
 	
 	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
 	Command exited with non-zero status 4
-	79.11user 0.65system 1:09.26elapsed 115%CPU (0avgtext+0avgdata 233816maxresident)k
-	0inputs+0outputs (0major+174456minor)pagefaults 0swaps
+	79.20user 0.80system 1:09.29elapsed 115%CPU (0avgtext+0avgdata 233896maxresident)k
+	0inputs+0outputs (0major+174122minor)pagefaults 0swaps
 
 ./lib/Base/Sequences.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
@@ -16,6 +16,6 @@
 	
 	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	54.87user 0.94system 0:34.80elapsed 160%CPU (0avgtext+0avgdata 229284maxresident)k
-	0inputs+0outputs (0major+136689minor)pagefaults 0swaps
+	55.51user 0.99system 0:34.96elapsed 161%CPU (0avgtext+0avgdata 228072maxresident)k
+	0inputs+0outputs (0major+139949minor)pagefaults 0swaps
 

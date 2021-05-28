@@ -7,19 +7,8 @@
 	
 	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	54.87user 0.94system 0:34.80elapsed 160%CPU (0avgtext+0avgdata 229284maxresident)k
-	0inputs+0outputs (0major+136689minor)pagefaults 0swaps
-
-./lib/DataStructures/LinearDList.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(241,48): Verification out of resource (Impl$$DList.DList.InsertAfter)
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(279,48): Verification inconclusive (Impl$$DList.DList.InsertBefore)
-	
-	Dafny program verifier finished with 21 verified, 0 errors, 1 inconclusive, 1 out of resource
-	Command exited with non-zero status 4
-	28.19user 0.47system 0:12.78elapsed 224%CPU (0avgtext+0avgdata 212532maxresident)k
-	0inputs+0outputs (0major+87302minor)pagefaults 0swaps
+	55.51user 0.99system 0:34.96elapsed 161%CPU (0avgtext+0avgdata 228072maxresident)k
+	0inputs+0outputs (0major+139949minor)pagefaults 0swaps
 
 ./lib/DataStructures/LinearMutableMap.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(135,9): Verification out of resource (Impl$$LinearMutableMap.__default.Probe)
@@ -29,6 +18,15 @@
 	
 	Dafny program verifier finished with 80 verified, 0 errors, 1 inconclusive, 1 out of resource
 	Command exited with non-zero status 4
-	85.39user 1.22system 0:28.67elapsed 302%CPU (0avgtext+0avgdata 402260maxresident)k
-	0inputs+0outputs (0major+179781minor)pagefaults 0swaps
+	88.20user 1.44system 0:29.67elapsed 302%CPU (0avgtext+0avgdata 409540maxresident)k
+	0inputs+0outputs (0major+177625minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearDList.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(241,48): Verification out of resource (Impl$$DList.DList.InsertAfter)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(279,48): Verification out of resource (Impl$$DList.DList.InsertBefore)
+	
+	Dafny program verifier finished with 21 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	28.32user 0.43system 0:12.63elapsed 227%CPU (0avgtext+0avgdata 214428maxresident)k
+	0inputs+0outputs (0major+88357minor)pagefaults 0swaps
 

@@ -3,18 +3,17 @@ Overall: Fail
 Files failing with exceeded rlimit
 	./lib/Base/Sequences.i.dfy
 	./lib/Checksums/CRC32CArrayImpl.i.dfy
-	./lib/Checksums/CRC32CImpl.i.dfy
 
-Total build time: 466 seconds
+Total build time: 470 seconds
 
 Slowest files:
-	54.87	./lib/Base/Sequences.i.dfy
-	42.7	./Impl/JournalistImpl.i.dfy
-	41.94	./Impl/JournalistMarshallingModel.i.dfy
-	27.84	./lib/Checksums/CRC32C_Lemmas.i.dfy
-	25.97	./lib/Checksums/F2_X_Lemmas.i.dfy
-	22.72	./lib/Checksums/CRC32CArrayImpl.i.dfy
-	21.87	./lib/Checksums/CRC32CImpl.i.dfy
-	17.14	./lib/Lang/LinearSequence.i.dfy
-	16.88	./Impl/JournalistMarshallingImpl.i.dfy
-	15.73	./BlockCacheSystem/JournalRange.i.dfy
+	55.51	./lib/Base/Sequences.i.dfy
+	43.92	./Impl/JournalistImpl.i.dfy
+	42.17	./Impl/JournalistMarshallingModel.i.dfy
+	28.0	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.91	./lib/Checksums/F2_X_Lemmas.i.dfy
+	21.66	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	21.28	./lib/Checksums/CRC32CImpl.i.dfy
+	17.34	./lib/Lang/LinearSequence.i.dfy
+	16.69	./Impl/JournalistMarshallingImpl.i.dfy
+	16.33	./BlockCacheSystem/JournalRange.i.dfy
