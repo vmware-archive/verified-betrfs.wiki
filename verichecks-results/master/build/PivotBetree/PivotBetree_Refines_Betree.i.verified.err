@@ -1,0 +1,47 @@
+./Betree/BlockInterface.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BlockInterface.i.dfy(209,8): Verification inconclusive (Impl$$BlockInterface.__default.TransactionPreservesInv)
+	
+	Dafny program verifier finished with 39 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	54.75user 0.87system 0:44.02elapsed 126%CPU (0avgtext+0avgdata 302544maxresident)k
+	0inputs+0outputs (0major+199674minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1065,8): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitChildrenConsistent)
+	
+	Dafny program verifier finished with 105 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	326.48user 4.76system 2:08.25elapsed 258%CPU (0avgtext+0avgdata 1110536maxresident)k
+	0inputs+0outputs (0major+1117482minor)pagefaults 0swaps
+
+./Betree/BetreeInv.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(380,8): Verification out of resource (Impl$$BetreeInv.__default.RedirectPreservesAcyclic)
+	
+	Dafny program verifier finished with 66 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	229.62user 2.27system 1:16.35elapsed 303%CPU (0avgtext+0avgdata 585612maxresident)k
+	0inputs+0outputs (0major+562423minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	79.99user 0.64system 1:09.80elapsed 115%CPU (0avgtext+0avgdata 233868maxresident)k
+	0inputs+0outputs (0major+172795minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	54.50user 0.93system 0:34.22elapsed 161%CPU (0avgtext+0avgdata 228748maxresident)k
+	0inputs+0outputs (0major+140589minor)pagefaults 0swaps
+

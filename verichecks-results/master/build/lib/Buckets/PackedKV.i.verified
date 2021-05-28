@@ -1,15 +1,20 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 1026 seconds
+Files failing with exceeded rlimit
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 1028 seconds
 
 Slowest files:
-	197.17	./lib/Base/total_order.i.dfy
-	165.01	./lib/Buckets/PackedKV.i.dfy
-	111.84	./lib/Buckets/BucketFlushModel.i.dfy
-	96.4	./lib/Buckets/PackedStringArray.i.dfy
-	74.76	./lib/Base/total_order_impl.i.dfy
-	70.97	./lib/Buckets/BucketWeights.i.dfy
-	67.91	./lib/Buckets/BucketsLib.i.dfy
-	53.58	./lib/Base/Sequences.i.dfy
-	37.38	./lib/Buckets/BoundedPivotsLib.i.dfy
-	33.91	./lib/Buckets/MapSeqs.i.dfy
+	197.55	./lib/Base/total_order.i.dfy
+	164.02	./lib/Buckets/PackedKV.i.dfy
+	112.79	./lib/Buckets/BucketFlushModel.i.dfy
+	96.04	./lib/Buckets/PackedStringArray.i.dfy
+	75.26	./lib/Base/total_order_impl.i.dfy
+	71.2	./lib/Buckets/BucketWeights.i.dfy
+	68.44	./lib/Buckets/BucketsLib.i.dfy
+	54.5	./lib/Base/Sequences.i.dfy
+	37.36	./lib/Buckets/BoundedPivotsLib.i.dfy
+	34.6	./lib/Buckets/MapSeqs.i.dfy

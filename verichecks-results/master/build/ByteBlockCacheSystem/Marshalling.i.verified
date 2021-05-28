@@ -1,15 +1,22 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 1867 seconds
+Files failing with exceeded rlimit
+	./Betree/BlockInterface.i.dfy
+	./Betree/Graph.i.dfy
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 1878 seconds
 
 Slowest files:
-	197.17	./lib/Base/total_order.i.dfy
-	165.01	./lib/Buckets/PackedKV.i.dfy
-	112.17	./BlockCacheSystem/BlockCache.i.dfy
-	111.84	./lib/Buckets/BucketFlushModel.i.dfy
-	96.4	./lib/Buckets/PackedStringArray.i.dfy
-	80.37	./ByteBlockCacheSystem/Marshalling.i.dfy
-	78.43	./BlockCacheSystem/JournalCache.i.dfy
-	77.81	./Betree/Graph.i.dfy
-	74.76	./lib/Base/total_order_impl.i.dfy
-	73.04	./lib/Marshalling/GenericMarshalling.i.dfy
+	197.55	./lib/Base/total_order.i.dfy
+	164.02	./lib/Buckets/PackedKV.i.dfy
+	113.11	./BlockCacheSystem/BlockCache.i.dfy
+	112.79	./lib/Buckets/BucketFlushModel.i.dfy
+	96.04	./lib/Buckets/PackedStringArray.i.dfy
+	79.99	./Betree/Graph.i.dfy
+	79.45	./BlockCacheSystem/JournalCache.i.dfy
+	78.78	./ByteBlockCacheSystem/Marshalling.i.dfy
+	75.26	./lib/Base/total_order_impl.i.dfy
+	73.43	./lib/Marshalling/GenericMarshalling.i.dfy

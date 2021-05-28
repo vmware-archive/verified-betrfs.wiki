@@ -1,12 +1,12 @@
 Overall: Success
 
-Total build time: 20 seconds
+Total build time: 19 seconds
 
 Slowest files:
-	8.01	./MapSpec/MapSpec.s.dfy
-	3.34	./lib/Lang/NativeTypes.s.dfy
-	3.08	./lib/Base/KeyType.s.dfy
-	1.84	./lib/Lang/System/SeqComparison.s.dfy
-	1.7	./lib/Base/Option.s.dfy
-	1.33	./MapSpec/UIStateMachine.s.dfy
-	0.93	./MapSpec/UI.s.dfy
+	7.81	./MapSpec/MapSpec.s.dfy
+	3.38	./lib/Lang/NativeTypes.s.dfy
+	2.88	./lib/Base/KeyType.s.dfy
+	1.77	./lib/Lang/System/SeqComparison.s.dfy
+	1.64	./lib/Base/Option.s.dfy
+	1.37	./MapSpec/UIStateMachine.s.dfy
+	0.87	./MapSpec/UI.s.dfy

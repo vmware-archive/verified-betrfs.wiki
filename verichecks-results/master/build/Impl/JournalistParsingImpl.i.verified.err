@@ -1,0 +1,20 @@
+./lib/Checksums/CRC32CImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CImpl.i.dfy(100,4): Verification out of resource (Impl$$CRC32__C__Impl.__default.compute__crc32__main)
+	
+	Dafny program verifier finished with 10 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	22.14user 0.34system 0:19.72elapsed 114%CPU (0avgtext+0avgdata 203860maxresident)k
+	0inputs+0outputs (0major+83001minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	54.50user 0.93system 0:34.22elapsed 161%CPU (0avgtext+0avgdata 228748maxresident)k
+	0inputs+0outputs (0major+140589minor)pagefaults 0swaps
+

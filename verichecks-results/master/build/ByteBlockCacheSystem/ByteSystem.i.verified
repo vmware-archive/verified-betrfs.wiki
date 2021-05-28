@@ -1,15 +1,30 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 9261 seconds
+Files failing with exceeded rlimit
+	./Betree/BetreeInv.i.dfy
+	./Betree/BlockInterface.i.dfy
+	./Betree/Graph.i.dfy
+	./BlockCacheSystem/BetreeCache.i.dfy
+	./BlockCacheSystem/BetreeSystem.i.dfy
+	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 9370 seconds
 
 Slowest files:
-	3339.54	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
-	1374.86	./ByteBlockCacheSystem/ByteSystem.i.dfy
-	842.12	./BlockCacheSystem/BlockSystem.i.dfy
-	321.37	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	231.05	./BlockCacheSystem/JournalSystem.i.dfy
-	227.03	./Betree/BetreeInv.i.dfy
-	197.17	./lib/Base/total_order.i.dfy
-	165.01	./lib/Buckets/PackedKV.i.dfy
-	112.17	./BlockCacheSystem/BlockCache.i.dfy
-	111.84	./lib/Buckets/BucketFlushModel.i.dfy
+	3368.58	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1419.54	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	857.48	./BlockCacheSystem/BlockSystem.i.dfy
+	326.48	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	230.66	./BlockCacheSystem/JournalSystem.i.dfy
+	229.62	./Betree/BetreeInv.i.dfy
+	197.55	./lib/Base/total_order.i.dfy
+	164.02	./lib/Buckets/PackedKV.i.dfy
+	113.11	./BlockCacheSystem/BlockCache.i.dfy
+	112.79	./lib/Buckets/BucketFlushModel.i.dfy

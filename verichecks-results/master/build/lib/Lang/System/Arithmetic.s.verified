@@ -1,7 +1,7 @@
 Overall: Success
 
-Total build time: 4 seconds
+Total build time: 5 seconds
 
 Slowest files:
-	3.34	./lib/Lang/NativeTypes.s.dfy
-	1.58	./lib/Lang/System/Arithmetic.s.dfy
+	3.38	./lib/Lang/NativeTypes.s.dfy
+	1.83	./lib/Lang/System/Arithmetic.s.dfy
