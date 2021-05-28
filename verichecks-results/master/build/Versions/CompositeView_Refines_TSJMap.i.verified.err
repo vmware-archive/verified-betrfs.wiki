@@ -7,8 +7,8 @@
 	
 	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	54.50user 0.93system 0:34.22elapsed 161%CPU (0avgtext+0avgdata 228748maxresident)k
-	0inputs+0outputs (0major+140589minor)pagefaults 0swaps
+	54.87user 0.94system 0:34.80elapsed 160%CPU (0avgtext+0avgdata 229284maxresident)k
+	0inputs+0outputs (0major+136689minor)pagefaults 0swaps
 
 ./Versions/CompositeView_Refines_TSJMap.i.dfy
 	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
@@ -17,6 +17,6 @@
 	
 	Dafny program verifier finished with 26 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	1490.01user 2.59system 25:00.97elapsed 99%CPU (0avgtext+0avgdata 1803732maxresident)k
-	0inputs+0outputs (0major+599270minor)pagefaults 0swaps
+	1525.69user 2.66system 25:34.98elapsed 99%CPU (0avgtext+0avgdata 1803700maxresident)k
+	0inputs+0outputs (0major+600851minor)pagefaults 0swaps
 

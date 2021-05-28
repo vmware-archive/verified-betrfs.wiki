@@ -7,16 +7,16 @@ Files failing with exceeded rlimit
 	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
 	./lib/Base/Sequences.i.dfy
 
-Total build time: 1803 seconds
+Total build time: 1807 seconds
 
 Slowest files:
-	326.48	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	229.62	./Betree/BetreeInv.i.dfy
-	197.55	./lib/Base/total_order.i.dfy
-	112.79	./lib/Buckets/BucketFlushModel.i.dfy
-	80.49	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
-	79.99	./Betree/Graph.i.dfy
-	77.56	./PivotBetree/PivotBetree.i.dfy
-	75.26	./lib/Base/total_order_impl.i.dfy
-	71.2	./lib/Buckets/BucketWeights.i.dfy
-	69.05	./PivotBetree/PivotBetreeSpec.i.dfy
+	325.34	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	232.93	./Betree/BetreeInv.i.dfy
+	198.94	./lib/Base/total_order.i.dfy
+	114.95	./lib/Buckets/BucketFlushModel.i.dfy
+	79.11	./Betree/Graph.i.dfy
+	78.7	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	77.03	./PivotBetree/PivotBetree.i.dfy
+	75.89	./lib/Base/total_order_impl.i.dfy
+	71.02	./lib/Buckets/BucketWeights.i.dfy
+	68.89	./lib/Buckets/BucketsLib.i.dfy

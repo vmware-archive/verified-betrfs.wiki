@@ -1,11 +1,17 @@
-./Betree/Graph.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+./BlockCacheSystem/JournalInterval.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/JournalInterval.i.dfy(543,25): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon9_Then
+	    (0,0): anon3
+	    (0,0): anon10_Then
+	    (0,0): anon11_Then
+	    (0,0): anon6
 	
-	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Dafny program verifier finished with 42 verified, 1 error
 	Command exited with non-zero status 4
-	79.99user 0.64system 1:09.80elapsed 115%CPU (0avgtext+0avgdata 233868maxresident)k
-	0inputs+0outputs (0major+172795minor)pagefaults 0swaps
+	21.80user 0.59system 0:08.51elapsed 262%CPU (0avgtext+0avgdata 344384maxresident)k
+	0inputs+0outputs (0major+120858minor)pagefaults 0swaps
 
 ./lib/Base/Sequences.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
@@ -16,6 +22,15 @@
 	
 	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	54.50user 0.93system 0:34.22elapsed 161%CPU (0avgtext+0avgdata 228748maxresident)k
-	0inputs+0outputs (0major+140589minor)pagefaults 0swaps
+	54.87user 0.94system 0:34.80elapsed 160%CPU (0avgtext+0avgdata 229284maxresident)k
+	0inputs+0outputs (0major+136689minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	79.11user 0.65system 1:09.26elapsed 115%CPU (0avgtext+0avgdata 233816maxresident)k
+	0inputs+0outputs (0major+174456minor)pagefaults 0swaps
 

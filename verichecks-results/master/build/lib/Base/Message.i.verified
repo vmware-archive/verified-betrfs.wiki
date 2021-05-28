@@ -6,12 +6,12 @@ Files failing with exceeded rlimit
 Total build time: 87 seconds
 
 Slowest files:
-	54.5	./lib/Base/Sequences.i.dfy
-	12.62	./lib/Base/Message.i.dfy
-	5.58	./lib/Lang/LinearSequence.s.dfy
-	3.38	./lib/Lang/NativeTypes.s.dfy
-	2.88	./lib/Base/KeyType.s.dfy
-	2.58	./lib/Lang/LinearMaybe.s.dfy
-	2.45	./lib/Base/mathematics.i.dfy
-	1.64	./lib/Base/Option.s.dfy
-	1.52	./lib/Base/SequencesLite.s.dfy
+	54.87	./lib/Base/Sequences.i.dfy
+	13.1	./lib/Base/Message.i.dfy
+	5.36	./lib/Lang/LinearSequence.s.dfy
+	3.32	./lib/Lang/NativeTypes.s.dfy
+	3.22	./lib/Base/KeyType.s.dfy
+	2.57	./lib/Lang/LinearMaybe.s.dfy
+	2.3	./lib/Base/mathematics.i.dfy
+	1.7	./lib/Base/Option.s.dfy
+	1.51	./lib/Base/SequencesLite.s.dfy

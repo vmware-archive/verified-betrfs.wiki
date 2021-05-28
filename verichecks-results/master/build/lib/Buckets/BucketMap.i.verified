@@ -3,16 +3,16 @@ Overall: Fail
 Files failing with exceeded rlimit
 	./lib/Base/Sequences.i.dfy
 
-Total build time: 452 seconds
+Total build time: 456 seconds
 
 Slowest files:
-	197.55	./lib/Base/total_order.i.dfy
-	75.26	./lib/Base/total_order_impl.i.dfy
-	54.5	./lib/Base/Sequences.i.dfy
-	37.36	./lib/Buckets/BoundedPivotsLib.i.dfy
-	26.55	./lib/Buckets/BucketMap.i.dfy
-	12.62	./lib/Base/Message.i.dfy
-	9.37	./lib/Base/Maps.i.dfy
-	7.81	./MapSpec/MapSpec.s.dfy
-	5.58	./lib/Lang/LinearSequence.s.dfy
-	3.38	./lib/Lang/NativeTypes.s.dfy
+	198.94	./lib/Base/total_order.i.dfy
+	75.89	./lib/Base/total_order_impl.i.dfy
+	54.87	./lib/Base/Sequences.i.dfy
+	39.3	./lib/Buckets/BoundedPivotsLib.i.dfy
+	25.76	./lib/Buckets/BucketMap.i.dfy
+	13.1	./lib/Base/Message.i.dfy
+	9.47	./lib/Base/Maps.i.dfy
+	8.12	./MapSpec/MapSpec.s.dfy
+	5.36	./lib/Lang/LinearSequence.s.dfy
+	3.32	./lib/Lang/NativeTypes.s.dfy

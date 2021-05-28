@@ -5,16 +5,16 @@ Files failing with exceeded rlimit
 	./lib/DataStructures/LinearDList.i.dfy
 	./lib/DataStructures/LinearMutableMap.i.dfy
 
-Total build time: 277 seconds
+Total build time: 278 seconds
 
 Slowest files:
-	85.25	./lib/DataStructures/LinearMutableMap.i.dfy
-	54.5	./lib/Base/Sequences.i.dfy
-	29.46	./lib/DataStructures/LinearMutableMapBase.i.dfy
-	28.03	./lib/DataStructures/LinearDList.i.dfy
-	16.95	./lib/Lang/LinearSequence.i.dfy
-	14.66	./lib/DataStructures/LinearLru.i.dfy
-	9.37	./lib/Base/Maps.i.dfy
-	8.68	./lib/DataStructures/LruModel.i.dfy
-	5.58	./lib/Lang/LinearSequence.s.dfy
-	3.47	./lib/Base/SetBijectivity.i.dfy
+	85.39	./lib/DataStructures/LinearMutableMap.i.dfy
+	54.87	./lib/Base/Sequences.i.dfy
+	29.72	./lib/DataStructures/LinearMutableMapBase.i.dfy
+	28.19	./lib/DataStructures/LinearDList.i.dfy
+	17.14	./lib/Lang/LinearSequence.i.dfy
+	14.83	./lib/DataStructures/LinearLru.i.dfy
+	9.47	./lib/Base/Maps.i.dfy
+	9.11	./lib/DataStructures/LruModel.i.dfy
+	5.36	./lib/Lang/LinearSequence.s.dfy
+	3.43	./lib/Base/SetBijectivity.i.dfy

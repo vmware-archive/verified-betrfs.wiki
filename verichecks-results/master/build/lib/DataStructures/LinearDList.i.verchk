@@ -1,7 +1,9 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(241,48): Verification out of resource (Impl$$DList.DList.InsertAfter)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(279,48): Verification out of resource (Impl$$DList.DList.InsertBefore)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 21 verified, 0 errors, 2 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(279,48): Verification inconclusive (Impl$$DList.DList.InsertBefore)
+
+Dafny program verifier finished with 21 verified, 0 errors, 1 inconclusive, 1 out of resource
 Command exited with non-zero status 4
-28.03user 0.48system 0:13.15elapsed 216%CPU (0avgtext+0avgdata 207136maxresident)k
-0inputs+0outputs (0major+87069minor)pagefaults 0swaps
+28.19user 0.47system 0:12.78elapsed 224%CPU (0avgtext+0avgdata 212532maxresident)k
+0inputs+0outputs (0major+87302minor)pagefaults 0swaps
