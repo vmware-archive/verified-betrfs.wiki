@@ -1,10 +1,8 @@
 ./Impl/IndirectionTable.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(938,49): Verification out of resource (Impl$$IndirectionTable.IndirectionTable.UpdateAndRemoveLoc)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(938,24): Verification out of resource (Impl$$IndirectionTable.IndirectionTable.UpdateAndRemoveLoc)
 	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 	
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1310,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.ComputeRefCountsInnerLoop)
-	Prover error: Invalid PING response from the prover: unsat
-	
 	Prover error: Invalid PING response from the prover: unsat
 	
 	Prover error: Invalid PING response from the prover: unsat
@@ -24,17 +22,16 @@
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2027,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.FindDeallocable)
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2070,24): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.FindRefWithNoLoc)
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2120,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.GetRefUpperBound)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2120,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.GetRefUpperBound)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(68,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.MapGraph)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(85,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredecessorSet)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(100,12): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.GraphClosedRestricted)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(63,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.Locs)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(78,21): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredCounts)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(95,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredecessorSetRestrictedPartial)
 	Prover error: Invalid PING response from the prover: unsat
 	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(120,12): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.ValidPredCounts)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(127,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.MaxSize)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(107,12): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.GraphClosedRestrictedPartial)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(115,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.IsRoot)
 	
-	Dafny program verifier finished with 100 verified, 0 errors, 12 inconclusives, 1 out of resource
+	Dafny program verifier finished with 101 verified, 0 errors, 11 inconclusives, 1 out of resource
 	Command exited with non-zero status 4
-	365.05user 5.60system 1:59.00elapsed 311%CPU (0avgtext+0avgdata 1508416maxresident)k
-	0inputs+0outputs (0major+846072minor)pagefaults 0swaps
+	363.06user 5.41system 1:58.73elapsed 310%CPU (0avgtext+0avgdata 1529940maxresident)k
+	0inputs+0outputs (0major+967306minor)pagefaults 0swaps
 

@@ -1,10 +1,4 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/MutableBtree.i.dfy(390,38): Error: A precondition for this call might not hold.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy(669,13): Related location: This is the precondition that might not hold.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/BtreeModel.i.dfy(664,7): Related location
-Execution trace:
-    (0,0): anon0
 
-Dafny program verifier finished with 54 verified, 1 error
-Command exited with non-zero status 4
-50.73user 1.17system 0:22.45elapsed 231%CPU (0avgtext+0avgdata 500292maxresident)k
-0inputs+0outputs (0major+170361minor)pagefaults 0swaps
+Dafny program verifier finished with 55 verified, 0 errors
+47.81user 0.97system 0:19.39elapsed 251%CPU (0avgtext+0avgdata 524856maxresident)k
+0inputs+0outputs (0major+176372minor)pagefaults 0swaps

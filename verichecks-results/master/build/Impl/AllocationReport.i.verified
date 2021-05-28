@@ -1,19 +1,15 @@
-Overall: Fail
+Overall: Success
 
-Files failing with verification error
-	./lib/DataStructures/KMBtree.i.dfy
-	./lib/DataStructures/MutableBtree.i.dfy
-
-Total build time: 2760 seconds
+Total build time: 2679 seconds
 
 Slowest files:
-	331.97	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	241.01	./Betree/BetreeInv.i.dfy
-	199.59	./lib/Base/total_order.i.dfy
-	163.3	./lib/Buckets/PackedKV.i.dfy
-	135.98	./lib/DataStructures/BtreeModel.i.dfy
-	126.97	./lib/Buckets/BucketFlushModel.i.dfy
-	121.87	./lib/Buckets/BucketImpl.i.dfy
-	102.12	./lib/DataStructures/KMBtree.i.dfy
-	99.81	./lib/Buckets/PackedStringArray.i.dfy
-	81.05	./lib/Buckets/LKMBPKVOps.i.dfy
+	321.37	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	227.03	./Betree/BetreeInv.i.dfy
+	197.17	./lib/Base/total_order.i.dfy
+	165.01	./lib/Buckets/PackedKV.i.dfy
+	127.57	./lib/DataStructures/BtreeModel.i.dfy
+	122.01	./lib/Buckets/BucketImpl.i.dfy
+	111.84	./lib/Buckets/BucketFlushModel.i.dfy
+	97.81	./lib/DataStructures/KMBtree.i.dfy
+	96.4	./lib/Buckets/PackedStringArray.i.dfy
+	78.93	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy

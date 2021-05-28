@@ -1,23 +1,21 @@
 Overall: Fail
 
 Files failing with verification error
-	./lib/DataStructures/KMBtree.i.dfy
-	./lib/DataStructures/MutableBtree.i.dfy
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
 
 Files failing with exceeded rlimit
 	./Impl/IndirectionTable.i.dfy
-	./lib/DataStructures/LinearContentMutableMap.i.dfy
 
-Total build time: 12469 seconds
+Total build time: 11622 seconds
 
 Slowest files:
-	3482.17	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
-	1426.29	./ByteBlockCacheSystem/ByteSystem.i.dfy
-	873.68	./BlockCacheSystem/BlockSystem.i.dfy
-	816.55	./Impl/MarshallingImpl.i.dfy
-	365.05	./Impl/IndirectionTable.i.dfy
-	331.97	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	241.01	./Betree/BetreeInv.i.dfy
-	232.53	./lib/Base/BitsetLemmas.i.dfy
-	232.14	./BlockCacheSystem/JournalSystem.i.dfy
-	199.59	./lib/Base/total_order.i.dfy
+	3339.54	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1374.86	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	842.12	./BlockCacheSystem/BlockSystem.i.dfy
+	363.06	./Impl/IndirectionTable.i.dfy
+	321.37	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	231.05	./BlockCacheSystem/JournalSystem.i.dfy
+	230.89	./lib/Base/BitsetLemmas.i.dfy
+	227.03	./Betree/BetreeInv.i.dfy
+	198.08	./Impl/MarshallingImpl.i.dfy
+	197.17	./lib/Base/total_order.i.dfy

@@ -1,23 +1,21 @@
 Overall: Fail
 
 Files failing with verification error
-	./lib/DataStructures/KMBtree.i.dfy
-	./lib/DataStructures/MutableBtree.i.dfy
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
 
 Files failing with exceeded rlimit
 	./Impl/IndirectionTable.i.dfy
-	./lib/DataStructures/LinearContentMutableMap.i.dfy
 
-Total build time: 6612 seconds
+Total build time: 5992 seconds
 
 Slowest files:
-	816.55	./Impl/MarshallingImpl.i.dfy
-	365.05	./Impl/IndirectionTable.i.dfy
-	331.97	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	241.37	./Impl/CommitterImpl.i.dfy
-	241.01	./Betree/BetreeInv.i.dfy
-	232.53	./lib/Base/BitsetLemmas.i.dfy
-	199.59	./lib/Base/total_order.i.dfy
-	163.67	./Impl/IOImpl.i.dfy
-	163.3	./lib/Buckets/PackedKV.i.dfy
-	145.8	./Impl/CacheImpl.i.dfy
+	363.06	./Impl/IndirectionTable.i.dfy
+	321.37	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	242.23	./Impl/CommitterImpl.i.dfy
+	230.89	./lib/Base/BitsetLemmas.i.dfy
+	227.03	./Betree/BetreeInv.i.dfy
+	198.08	./Impl/MarshallingImpl.i.dfy
+	197.17	./lib/Base/total_order.i.dfy
+	175.06	./lib/DataStructures/LinearContentMutableMap.i.dfy
+	166.4	./Impl/IOImpl.i.dfy
+	165.01	./lib/Buckets/PackedKV.i.dfy

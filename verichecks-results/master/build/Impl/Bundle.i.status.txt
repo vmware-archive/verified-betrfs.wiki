@@ -1,7 +1,4 @@
 verification error:
-  lib/DataStructures/MutableBtree.i.dfy
-  lib/DataStructures/KMBtree.i.dfy
-exceeded rlimit:
-  Impl/FlushPolicyImpl.i.dfy
   lib/DataStructures/LinearContentMutableMap.i.dfy
+exceeded rlimit:
   Impl/IndirectionTable.i.dfy

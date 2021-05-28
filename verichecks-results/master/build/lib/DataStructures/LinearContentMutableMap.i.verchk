@@ -1,18 +1,15 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(620,54): Error: This loop invariant might not be maintained by the loop.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(620,54): Related message: loop invariant violation
+Execution trace:
+    (0,0): anon0
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon40_LoopHead
+    (0,0): anon40_LoopBody
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon41_Else
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon50_Else
+    (0,0): anon51_Else
+    (0,0): anon38
 
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(173,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Probe)
-Prover error: Invalid PING response from the prover: unsat
-
-Prover error: Invalid PING response from the prover: unsat
-
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(591,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Realloc)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (CheckWellformed$$LinearContentMutableMap.__default.Remove)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(703,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Remove)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(741,9): Verification inconclusive (Impl$$LinearContentMutableMap.__default.Get)
-
-Dafny program verifier finished with 44 verified, 0 errors, 5 inconclusives
+Dafny program verifier finished with 48 verified, 1 error
 Command exited with non-zero status 4
-72.72user 0.91system 0:28.91elapsed 254%CPU (0avgtext+0avgdata 344408maxresident)k
-0inputs+0outputs (0major+171327minor)pagefaults 0swaps
+175.06user 2.03system 2:10.78elapsed 135%CPU (0avgtext+0avgdata 1144708maxresident)k
+0inputs+0outputs (0major+633138minor)pagefaults 0swaps

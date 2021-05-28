@@ -3,4 +3,4 @@ Overall: Success
 Total build time: 3 seconds
 
 Slowest files:
-	3.96	./lib/Lang/LinearBox.s.dfy
+	3.9	./lib/Lang/LinearBox.s.dfy

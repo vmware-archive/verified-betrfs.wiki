@@ -1,6 +1,4 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CImpl.i.dfy(100,4): Verification out of resource (Impl$$CRC32__C__Impl.__default.compute__crc32__main)
 
-Dafny program verifier finished with 10 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-22.68user 0.34system 0:21.35elapsed 107%CPU (0avgtext+0avgdata 205504maxresident)k
-0inputs+0outputs (0major+83832minor)pagefaults 0swaps
+Dafny program verifier finished with 11 verified, 0 errors
+21.12user 0.33system 0:18.90elapsed 113%CPU (0avgtext+0avgdata 202248maxresident)k
+0inputs+0outputs (0major+82807minor)pagefaults 0swaps

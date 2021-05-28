@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 53 seconds
+Total build time: 52 seconds
 
 Slowest files:
-	13.66	./ByteBlockCacheSystem/AsyncDiskModel.s.dfy
-	7.96	./MapSpec/MapSpec.s.dfy
-	6.52	./lib/Lang/System/F2_X.s.dfy
-	5.22	./Impl/MainDiskIOHandler.s.dfy
-	3.97	./lib/Checksums/CRC32C.s.dfy
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	3.17	./lib/Base/KeyType.s.dfy
-	2.86	./lib/Lang/System/Bits.s.dfy
-	1.71	./lib/Base/Option.s.dfy
-	1.69	./lib/Lang/System/SeqComparison.s.dfy
+	12.39	./ByteBlockCacheSystem/AsyncDiskModel.s.dfy
+	8.01	./MapSpec/MapSpec.s.dfy
+	6.45	./lib/Lang/System/F2_X.s.dfy
+	5.01	./Impl/MainDiskIOHandler.s.dfy
+	4.03	./lib/Checksums/CRC32C.s.dfy
+	3.34	./lib/Lang/NativeTypes.s.dfy
+	3.08	./lib/Base/KeyType.s.dfy
+	2.96	./lib/Lang/System/Bits.s.dfy
+	1.84	./lib/Lang/System/SeqComparison.s.dfy
+	1.7	./lib/Base/Option.s.dfy
