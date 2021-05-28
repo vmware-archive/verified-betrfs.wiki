@@ -7,16 +7,16 @@ Files failing with verification error
 Files failing with exceeded rlimit
 	./Impl/IndirectionTable.i.dfy
 
-Total build time: 4048 seconds
+Total build time: 4123 seconds
 
 Slowest files:
-	362.33	./Impl/IndirectionTable.i.dfy
-	322.69	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	233.83	./Betree/BetreeInv.i.dfy
-	229.77	./lib/Base/BitsetLemmas.i.dfy
-	196.91	./lib/Base/total_order.i.dfy
-	160.55	./lib/Buckets/PackedKV.i.dfy
-	130.65	./lib/DataStructures/BtreeModel.i.dfy
-	121.12	./lib/Buckets/BucketImpl.i.dfy
-	118.63	./lib/Buckets/BucketFlushModel.i.dfy
-	111.66	./BlockCacheSystem/BlockCache.i.dfy
+	365.05	./Impl/IndirectionTable.i.dfy
+	331.97	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	241.01	./Betree/BetreeInv.i.dfy
+	232.53	./lib/Base/BitsetLemmas.i.dfy
+	199.59	./lib/Base/total_order.i.dfy
+	163.3	./lib/Buckets/PackedKV.i.dfy
+	135.98	./lib/DataStructures/BtreeModel.i.dfy
+	126.97	./lib/Buckets/BucketFlushModel.i.dfy
+	121.87	./lib/Buckets/BucketImpl.i.dfy
+	112.63	./BlockCacheSystem/BlockCache.i.dfy

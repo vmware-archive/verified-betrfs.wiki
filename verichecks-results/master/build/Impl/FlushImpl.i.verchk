@@ -1,6 +1,8 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(36,9): Verification out of resource (Impl$$FlushImpl.__default.doFlush)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 3 verified, 0 errors, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(36,9): Verification inconclusive (Impl$$FlushImpl.__default.doFlush)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-70.96user 1.73system 0:54.01elapsed 134%CPU (0avgtext+0avgdata 1302096maxresident)k
-0inputs+0outputs (0major+479243minor)pagefaults 0swaps
+72.66user 1.76system 0:54.48elapsed 136%CPU (0avgtext+0avgdata 1301492maxresident)k
+0inputs+0outputs (0major+477947minor)pagefaults 0swaps

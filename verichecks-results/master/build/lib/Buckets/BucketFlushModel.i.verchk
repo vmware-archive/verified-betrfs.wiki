@@ -2,5 +2,5 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
 
 Dafny program verifier finished with 52 verified, 0 errors
-118.63user 1.44system 0:59.39elapsed 202%CPU (0avgtext+0avgdata 611576maxresident)k
-0inputs+0outputs (0major+293838minor)pagefaults 0swaps
+126.97user 1.69system 1:10.63elapsed 182%CPU (0avgtext+0avgdata 637692maxresident)k
+0inputs+0outputs (0major+299912minor)pagefaults 0swaps

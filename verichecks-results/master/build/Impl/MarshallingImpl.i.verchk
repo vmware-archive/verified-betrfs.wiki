@@ -7,7 +7,11 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(55,13): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1784,12): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown "Overflow encountered when expanding old_vector")
 
-Dafny program verifier finished with 45 verified, 0 errors
-200.33user 3.69system 1:17.79elapsed 262%CPU (0avgtext+0avgdata 1875968maxresident)k
-0inputs+0outputs (0major+720642minor)pagefaults 0swaps
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(390,9): Verification inconclusive (Impl$$MarshallingImpl.__default.strictlySortedPivotsToVal)
+
+Dafny program verifier finished with 44 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+816.55user 6.26system 11:23.32elapsed 120%CPU (0avgtext+0avgdata 3871956maxresident)k
+0inputs+0outputs (0major+1685546minor)pagefaults 0swaps
