@@ -1,0 +1,15 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(620,54): Error: This loop invariant might not be maintained by the loop.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(620,54): Related message: loop invariant violation
+Execution trace:
+    (0,0): anon0
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon40_LoopHead
+    (0,0): anon40_LoopBody
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon41_Else
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon50_Else
+    (0,0): anon51_Else
+    (0,0): anon38
+
+Dafny program verifier finished with 48 verified, 1 error
+Command exited with non-zero status 4
+172.94user 2.01system 2:08.77elapsed 135%CPU (0avgtext+0avgdata 1144452maxresident)k
+0inputs+0outputs (0major+641686minor)pagefaults 0swaps

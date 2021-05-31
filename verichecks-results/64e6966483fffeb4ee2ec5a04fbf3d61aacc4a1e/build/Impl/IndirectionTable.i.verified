@@ -1,0 +1,25 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Betree/BlockInterface.i.dfy
+	./Betree/Graph.i.dfy
+	./Impl/IndirectionTable.i.dfy
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+	./lib/DataStructures/LinearDList.i.dfy
+	./lib/DataStructures/LinearMutableMap.i.dfy
+
+Total build time: 2680 seconds
+
+Slowest files:
+	360.98	./Impl/IndirectionTable.i.dfy
+	230.01	./lib/Base/BitsetLemmas.i.dfy
+	197.35	./lib/Base/total_order.i.dfy
+	162.56	./lib/Buckets/PackedKV.i.dfy
+	114.58	./lib/Buckets/BucketFlushModel.i.dfy
+	113.18	./BlockCacheSystem/BlockCache.i.dfy
+	97.47	./lib/Buckets/PackedStringArray.i.dfy
+	86.42	./lib/DataStructures/LinearMutableMap.i.dfy
+	80.42	./ByteBlockCacheSystem/Marshalling.i.dfy
+	78.78	./Betree/Graph.i.dfy

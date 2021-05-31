@@ -1,0 +1,11 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(241,48): Verification inconclusive (Impl$$DList.DList.InsertAfter)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(279,48): Verification inconclusive (Impl$$DList.DList.InsertBefore)
+
+Dafny program verifier finished with 21 verified, 0 errors, 2 inconclusives
+Command exited with non-zero status 4
+28.70user 0.42system 0:13.75elapsed 211%CPU (0avgtext+0avgdata 205360maxresident)k
+0inputs+0outputs (0major+86734minor)pagefaults 0swaps
