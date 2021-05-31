@@ -1,0 +1,39 @@
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	54.74user 0.99system 0:34.90elapsed 159%CPU (0avgtext+0avgdata 228176maxresident)k
+	0inputs+0outputs (0major+140599minor)pagefaults 0swaps
+
+./Betree/BlockInterface.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BlockInterface.i.dfy(209,8): Verification inconclusive (Impl$$BlockInterface.__default.TransactionPreservesInv)
+	
+	Dafny program verifier finished with 39 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	55.46user 0.72system 0:43.64elapsed 128%CPU (0avgtext+0avgdata 282620maxresident)k
+	0inputs+0outputs (0major+185930minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	79.18user 0.76system 1:09.47elapsed 115%CPU (0avgtext+0avgdata 233908maxresident)k
+	0inputs+0outputs (0major+176115minor)pagefaults 0swaps
+
+./Betree/BetreeInv.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(380,8): Verification out of resource (Impl$$BetreeInv.__default.RedirectPreservesAcyclic)
+	
+	Dafny program verifier finished with 66 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	233.28user 2.36system 1:16.95elapsed 306%CPU (0avgtext+0avgdata 580752maxresident)k
+	0inputs+0outputs (0major+555190minor)pagefaults 0swaps
+

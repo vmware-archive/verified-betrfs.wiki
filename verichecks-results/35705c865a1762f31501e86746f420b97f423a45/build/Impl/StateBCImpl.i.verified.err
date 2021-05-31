@@ -1,0 +1,236 @@
+./Betree/BetreeInv.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(380,8): Verification out of resource (Impl$$BetreeInv.__default.RedirectPreservesAcyclic)
+	
+	Dafny program verifier finished with 66 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	233.28user 2.36system 1:16.95elapsed 306%CPU (0avgtext+0avgdata 580752maxresident)k
+	0inputs+0outputs (0major+555190minor)pagefaults 0swaps
+
+./Impl/BucketGeneratorModel.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(279,8): Verification inconclusive (Impl$$BucketGeneratorModel.__default.GenPopIsRemove)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(377,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenComposeIsCompose)
+	
+	Dafny program verifier finished with 28 verified, 0 errors, 1 inconclusive, 1 out of resource
+	Command exited with non-zero status 4
+	72.79user 1.00system 0:30.55elapsed 241%CPU (0avgtext+0avgdata 538920maxresident)k
+	0inputs+0outputs (0major+204946minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	54.74user 0.99system 0:34.90elapsed 159%CPU (0avgtext+0avgdata 228176maxresident)k
+	0inputs+0outputs (0major+140599minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	79.18user 0.76system 1:09.47elapsed 115%CPU (0avgtext+0avgdata 233908maxresident)k
+	0inputs+0outputs (0major+176115minor)pagefaults 0swaps
+
+./lib/Buckets/LKMBPKVOps.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification out of resource (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	
+	Dafny program verifier finished with 27 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	79.89user 1.31system 0:36.75elapsed 220%CPU (0avgtext+0avgdata 809684maxresident)k
+	0inputs+0outputs (0major+315464minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearContentMutableMap.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(620,54): Error: This loop invariant might not be maintained by the loop.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(620,54): Related message: loop invariant violation
+	Execution trace:
+	    (0,0): anon0
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon40_LoopHead
+	    (0,0): anon40_LoopBody
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon41_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon50_Else
+	    (0,0): anon51_Else
+	    (0,0): anon38
+	
+	Dafny program verifier finished with 48 verified, 1 error
+	Command exited with non-zero status 4
+	171.79user 2.18system 2:09.54elapsed 134%CPU (0avgtext+0avgdata 1144664maxresident)k
+	0inputs+0outputs (0major+632960minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearDList.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(241,48): Verification out of resource (Impl$$DList.DList.InsertAfter)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(279,48): Verification inconclusive (Impl$$DList.DList.InsertBefore)
+	
+	Dafny program verifier finished with 21 verified, 0 errors, 1 inconclusive, 1 out of resource
+	Command exited with non-zero status 4
+	26.86user 0.45system 0:12.06elapsed 226%CPU (0avgtext+0avgdata 210116maxresident)k
+	0inputs+0outputs (0major+88371minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearMutableMap.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(135,9): Verification out of resource (Impl$$LinearMutableMap.__default.Probe)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(623,9): Verification inconclusive (Impl$$LinearMutableMap.__default.Realloc)
+	
+	Dafny program verifier finished with 80 verified, 0 errors, 1 inconclusive, 1 out of resource
+	Command exited with non-zero status 4
+	87.19user 1.39system 0:29.58elapsed 299%CPU (0avgtext+0avgdata 415796maxresident)k
+	0inputs+0outputs (0major+194953minor)pagefaults 0swaps
+
+./Betree/BlockInterface.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BlockInterface.i.dfy(209,8): Verification inconclusive (Impl$$BlockInterface.__default.TransactionPreservesInv)
+	
+	Dafny program verifier finished with 39 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	55.46user 0.72system 0:43.64elapsed 128%CPU (0avgtext+0avgdata 282620maxresident)k
+	0inputs+0outputs (0major+185930minor)pagefaults 0swaps
+
+./lib/Buckets/PackedStringArray.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedStringArray.i.dfy(523,9): Verification out of resource (Impl$$PackedStringArray.__default.BinarySearchIndexOfFirstKeyGtePivot)
+	
+	Dafny program verifier finished with 94 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	97.12user 1.79system 0:32.58elapsed 303%CPU (0avgtext+0avgdata 501784maxresident)k
+	0inputs+0outputs (0major+335238minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1065,8): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitChildrenConsistent)
+	
+	Dafny program verifier finished with 105 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	325.64user 4.64system 2:06.24elapsed 261%CPU (0avgtext+0avgdata 1158960maxresident)k
+	0inputs+0outputs (0major+1105031minor)pagefaults 0swaps
+
+./Impl/IndirectionTable.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(938,24): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.UpdateAndRemoveLoc)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1299,17): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.LemmaPredecessorSetRestrictedPartialAdd1Other)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1310,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.ComputeRefCountsInnerLoop)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1387,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.ComputeRefCounts)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1496,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.ComputeRefUpperBound)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1581,35): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.lemma__tuple__size)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1599,27): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.IndirectionTableGrammar)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1613,43): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.IndirectionTableToVal)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1779,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.BitmapInitUpTo)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1809,14): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.IsLocAllocIndirectionTablePartial)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1818,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.InitLocBitmap)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2020,14): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.deallocable)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2027,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.FindDeallocable)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2027,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.FindDeallocable)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2070,24): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.FindRefWithNoLoc)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2070,24): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.FindRefWithNoLoc)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2120,18): Verification inconclusive (CheckWellformed$$IndirectionTable.IndirectionTable.GetRefUpperBound)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(2120,18): Verification inconclusive (Impl$$IndirectionTable.IndirectionTable.GetRefUpperBound)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(63,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.Locs)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(68,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.MapGraph)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(78,21): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredCounts)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(85,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredecessorSet)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(95,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.PredecessorSetRestrictedPartial)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(100,12): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.GraphClosedRestricted)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(115,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.IsRoot)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(120,12): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.ValidPredCounts)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(127,11): Verification inconclusive (CheckWellformed$$IndirectionTable.__default.MaxSize)
+	
+	Dafny program verifier finished with 86 verified, 0 errors, 27 inconclusives
+	Command exited with non-zero status 4
+	362.46user 5.41system 1:58.54elapsed 310%CPU (0avgtext+0avgdata 1532812maxresident)k
+	0inputs+0outputs (0major+823187minor)pagefaults 0swaps
+
+./BlockCacheSystem/JournalInterval.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/JournalInterval.i.dfy(543,25): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon9_Then
+	    (0,0): anon3
+	    (0,0): anon10_Then
+	    (0,0): anon11_Then
+	    (0,0): anon6
+	
+	Dafny program verifier finished with 42 verified, 1 error
+	Command exited with non-zero status 4
+	20.90user 0.49system 0:08.10elapsed 263%CPU (0avgtext+0avgdata 336936maxresident)k
+	0inputs+0outputs (0major+104657minor)pagefaults 0swaps
+
+./BlockCacheSystem/BetreeCache.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(85,8): Verification inconclusive (Impl$$BetreeCache.__default.BetreeMoveStepPreservesInv)
+	
+	Dafny program verifier finished with 10 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	47.92user 1.00system 0:36.91elapsed 132%CPU (0avgtext+0avgdata 727204maxresident)k
+	0inputs+0outputs (0major+271917minor)pagefaults 0swaps
+
+./lib/Buckets/PackedKV.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(724,11): Verification out of resource (Impl$$DynamicPkv.DynamicPkv.AppendPkv)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(845,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToOneChild)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1091,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToChildrenIter)
+	
+	Dafny program verifier finished with 87 verified, 0 errors, 3 out of resource
+	Command exited with non-zero status 4
+	164.75user 2.53system 1:02.46elapsed 267%CPU (0avgtext+0avgdata 860368maxresident)k
+	0inputs+0outputs (0major+472295minor)pagefaults 0swaps
+

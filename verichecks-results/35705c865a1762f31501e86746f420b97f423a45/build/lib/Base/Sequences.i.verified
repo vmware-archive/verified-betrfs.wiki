@@ -1,0 +1,13 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 63 seconds
+
+Slowest files:
+	54.74	./lib/Base/Sequences.i.dfy
+	3.27	./lib/Lang/NativeTypes.s.dfy
+	2.35	./lib/Base/mathematics.i.dfy
+	1.71	./lib/Base/Option.s.dfy
+	1.56	./lib/Base/SequencesLite.s.dfy

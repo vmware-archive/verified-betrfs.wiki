@@ -1,0 +1,34 @@
+Overall: Fail
+
+Files failing with verification error
+	./BlockCacheSystem/JournalInterval.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/BetreeInv.i.dfy
+	./Betree/BlockInterface.i.dfy
+	./Betree/Graph.i.dfy
+	./BlockCacheSystem/BetreeCache.i.dfy
+	./BlockCacheSystem/BetreeSystem.i.dfy
+	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 11010 seconds
+
+Slowest files:
+	3361.56	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1432.74	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	1410.78	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	871.52	./BlockCacheSystem/BlockSystem.i.dfy
+	325.64	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	233.28	./Betree/BetreeInv.i.dfy
+	232.16	./BlockCacheSystem/JournalSystem.i.dfy
+	197.89	./lib/Base/total_order.i.dfy
+	164.75	./lib/Buckets/PackedKV.i.dfy
+	113.19	./BlockCacheSystem/BlockCache.i.dfy
