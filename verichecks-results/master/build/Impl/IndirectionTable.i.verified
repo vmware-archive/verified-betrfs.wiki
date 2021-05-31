@@ -1,5 +1,8 @@
 Overall: Fail
 
+Files failing with verification error
+	./BlockCacheSystem/JournalInterval.i.dfy
+
 Files failing with exceeded rlimit
 	./Betree/BlockInterface.i.dfy
 	./Betree/Graph.i.dfy
@@ -10,16 +13,16 @@ Files failing with exceeded rlimit
 	./lib/DataStructures/LinearDList.i.dfy
 	./lib/DataStructures/LinearMutableMap.i.dfy
 
-Total build time: 2717 seconds
+Total build time: 2688 seconds
 
 Slowest files:
-	367.19	./Impl/IndirectionTable.i.dfy
-	235.06	./lib/Base/BitsetLemmas.i.dfy
-	200.94	./lib/Base/total_order.i.dfy
-	166.85	./lib/Buckets/PackedKV.i.dfy
-	114.3	./lib/Buckets/BucketFlushModel.i.dfy
-	113.88	./BlockCacheSystem/BlockCache.i.dfy
-	96.39	./lib/Buckets/PackedStringArray.i.dfy
-	88.2	./lib/DataStructures/LinearMutableMap.i.dfy
-	81.87	./ByteBlockCacheSystem/Marshalling.i.dfy
-	80.23	./BlockCacheSystem/JournalCache.i.dfy
+	364.38	./Impl/IndirectionTable.i.dfy
+	230.09	./lib/Base/BitsetLemmas.i.dfy
+	198.33	./lib/Base/total_order.i.dfy
+	166.97	./lib/Buckets/PackedKV.i.dfy
+	113.1	./BlockCacheSystem/BlockCache.i.dfy
+	110.2	./lib/Buckets/BucketFlushModel.i.dfy
+	96.72	./lib/Buckets/PackedStringArray.i.dfy
+	86.1	./lib/DataStructures/LinearMutableMap.i.dfy
+	81.5	./ByteBlockCacheSystem/Marshalling.i.dfy
+	80.3	./BlockCacheSystem/JournalCache.i.dfy

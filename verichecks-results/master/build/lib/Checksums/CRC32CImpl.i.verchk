@@ -1,4 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 11 verified, 0 errors
-21.28user 0.38system 0:18.75elapsed 115%CPU (0avgtext+0avgdata 208100maxresident)k
-0inputs+0outputs (0major+83632minor)pagefaults 0swaps
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CImpl.i.dfy(100,4): Verification inconclusive (Impl$$CRC32__C__Impl.__default.compute__crc32__main)
+
+Dafny program verifier finished with 10 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+22.01user 0.33system 0:19.80elapsed 112%CPU (0avgtext+0avgdata 198300maxresident)k
+0inputs+0outputs (0major+84949minor)pagefaults 0swaps

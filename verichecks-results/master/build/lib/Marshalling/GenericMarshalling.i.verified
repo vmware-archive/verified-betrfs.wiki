@@ -3,16 +3,16 @@ Overall: Fail
 Files failing with exceeded rlimit
 	./lib/Base/Sequences.i.dfy
 
-Total build time: 389 seconds
+Total build time: 382 seconds
 
 Slowest files:
-	200.94	./lib/Base/total_order.i.dfy
-	75.51	./lib/Marshalling/GenericMarshalling.i.dfy
-	55.51	./lib/Base/Sequences.i.dfy
-	9.64	./lib/Base/Maps.i.dfy
-	6.78	./lib/Marshalling/Util.i.dfy
-	5.98	./lib/Math/Math.i.dfy
-	5.48	./lib/Marshalling/Seqs.i.dfy
-	4.33	./lib/Lang/System/PackedInts.s.dfy
-	4.01	./lib/Math/Nonlinear.i.dfy
-	3.41	./lib/Marshalling/Maps.i.dfy
+	198.33	./lib/Base/total_order.i.dfy
+	73.5	./lib/Marshalling/GenericMarshalling.i.dfy
+	53.59	./lib/Base/Sequences.i.dfy
+	9.13	./lib/Base/Maps.i.dfy
+	7.2	./lib/Marshalling/Util.i.dfy
+	5.99	./lib/Math/Math.i.dfy
+	5.69	./lib/Marshalling/Seqs.i.dfy
+	4.06	./lib/Lang/System/PackedInts.s.dfy
+	3.86	./lib/Math/Nonlinear.i.dfy
+	3.35	./lib/Marshalling/Maps.i.dfy

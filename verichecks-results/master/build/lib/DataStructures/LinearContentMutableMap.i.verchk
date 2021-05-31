@@ -11,5 +11,5 @@ Execution trace:
 
 Dafny program verifier finished with 48 verified, 1 error
 Command exited with non-zero status 4
-178.79user 2.08system 2:15.44elapsed 133%CPU (0avgtext+0avgdata 1144492maxresident)k
-0inputs+0outputs (0major+629936minor)pagefaults 0swaps
+178.41user 2.14system 2:17.03elapsed 131%CPU (0avgtext+0avgdata 1142064maxresident)k
+0inputs+0outputs (0major+649436minor)pagefaults 0swaps

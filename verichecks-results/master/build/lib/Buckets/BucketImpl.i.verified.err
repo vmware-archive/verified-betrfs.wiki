@@ -5,8 +5,28 @@
 	
 	Dafny program verifier finished with 94 verified, 0 errors, 1 out of resource
 	Command exited with non-zero status 4
-	96.39user 1.89system 0:33.50elapsed 293%CPU (0avgtext+0avgdata 506340maxresident)k
-	0inputs+0outputs (0major+290019minor)pagefaults 0swaps
+	96.72user 1.73system 0:32.93elapsed 298%CPU (0avgtext+0avgdata 527612maxresident)k
+	0inputs+0outputs (0major+298901minor)pagefaults 0swaps
+
+./lib/Buckets/LKMBPKVOps.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification out of resource (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	
+	Dafny program verifier finished with 27 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	80.99user 1.46system 0:38.54elapsed 213%CPU (0avgtext+0avgdata 819084maxresident)k
+	0inputs+0outputs (0major+306493minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	53.59user 0.82system 0:33.78elapsed 161%CPU (0avgtext+0avgdata 227880maxresident)k
+	0inputs+0outputs (0major+136217minor)pagefaults 0swaps
 
 ./lib/Buckets/PackedKV.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
@@ -19,26 +39,6 @@
 	
 	Dafny program verifier finished with 87 verified, 0 errors, 3 out of resource
 	Command exited with non-zero status 4
-	166.85user 2.79system 1:04.49elapsed 263%CPU (0avgtext+0avgdata 864292maxresident)k
-	0inputs+0outputs (0major+506688minor)pagefaults 0swaps
-
-./lib/Base/Sequences.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
-	
-	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
-	Command exited with non-zero status 4
-	55.51user 0.99system 0:34.96elapsed 161%CPU (0avgtext+0avgdata 228072maxresident)k
-	0inputs+0outputs (0major+139949minor)pagefaults 0swaps
-
-./lib/Buckets/LKMBPKVOps.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification out of resource (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
-	
-	Dafny program verifier finished with 27 verified, 0 errors, 1 out of resource
-	Command exited with non-zero status 4
-	81.16user 1.24system 0:39.51elapsed 208%CPU (0avgtext+0avgdata 834060maxresident)k
-	0inputs+0outputs (0major+306977minor)pagefaults 0swaps
+	166.97user 2.74system 1:05.72elapsed 258%CPU (0avgtext+0avgdata 861184maxresident)k
+	0inputs+0outputs (0major+506582minor)pagefaults 0swaps
 

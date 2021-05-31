@@ -1,10 +1,22 @@
 ./lib/Checksums/CRC32CArrayImpl.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification out of resource (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 	
-	Dafny program verifier finished with 11 verified, 0 errors, 1 out of resource
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification inconclusive (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+	
+	Dafny program verifier finished with 11 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	21.66user 0.41system 0:18.91elapsed 116%CPU (0avgtext+0avgdata 218284maxresident)k
-	0inputs+0outputs (0major+96484minor)pagefaults 0swaps
+	21.21user 0.38system 0:18.53elapsed 116%CPU (0avgtext+0avgdata 215968maxresident)k
+	0inputs+0outputs (0major+88150minor)pagefaults 0swaps
+
+./lib/Checksums/CRC32CImpl.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CImpl.i.dfy(100,4): Verification inconclusive (Impl$$CRC32__C__Impl.__default.compute__crc32__main)
+	
+	Dafny program verifier finished with 10 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	22.01user 0.33system 0:19.80elapsed 112%CPU (0avgtext+0avgdata 198300maxresident)k
+	0inputs+0outputs (0major+84949minor)pagefaults 0swaps
 
 ./lib/Base/Sequences.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
@@ -15,6 +27,6 @@
 	
 	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	55.51user 0.99system 0:34.96elapsed 161%CPU (0avgtext+0avgdata 228072maxresident)k
-	0inputs+0outputs (0major+139949minor)pagefaults 0swaps
+	53.59user 0.82system 0:33.78elapsed 161%CPU (0avgtext+0avgdata 227880maxresident)k
+	0inputs+0outputs (0major+136217minor)pagefaults 0swaps
 

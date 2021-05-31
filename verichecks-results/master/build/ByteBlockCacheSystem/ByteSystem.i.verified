@@ -1,5 +1,8 @@
 Overall: Fail
 
+Files failing with verification error
+	./BlockCacheSystem/JournalInterval.i.dfy
+
 Files failing with exceeded rlimit
 	./Betree/BetreeInv.i.dfy
 	./Betree/BlockInterface.i.dfy
@@ -15,16 +18,16 @@ Files failing with exceeded rlimit
 	./lib/Buckets/PackedKV.i.dfy
 	./lib/Buckets/PackedStringArray.i.dfy
 
-Total build time: 9606 seconds
+Total build time: 9328 seconds
 
 Slowest files:
-	3433.17	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
-	1518.75	./ByteBlockCacheSystem/ByteSystem.i.dfy
-	884.63	./BlockCacheSystem/BlockSystem.i.dfy
-	332.72	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	236.29	./Betree/BetreeInv.i.dfy
-	233.67	./BlockCacheSystem/JournalSystem.i.dfy
-	200.94	./lib/Base/total_order.i.dfy
-	166.85	./lib/Buckets/PackedKV.i.dfy
-	114.3	./lib/Buckets/BucketFlushModel.i.dfy
-	113.88	./BlockCacheSystem/BlockCache.i.dfy
+	3349.48	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1398.23	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	862.2	./BlockCacheSystem/BlockSystem.i.dfy
+	322.73	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	231.94	./Betree/BetreeInv.i.dfy
+	229.71	./BlockCacheSystem/JournalSystem.i.dfy
+	198.33	./lib/Base/total_order.i.dfy
+	166.97	./lib/Buckets/PackedKV.i.dfy
+	113.1	./BlockCacheSystem/BlockCache.i.dfy
+	110.2	./lib/Buckets/BucketFlushModel.i.dfy

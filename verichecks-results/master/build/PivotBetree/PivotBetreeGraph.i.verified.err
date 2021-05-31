@@ -1,12 +1,3 @@
-./Betree/Graph.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
-	
-	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
-	Command exited with non-zero status 4
-	79.20user 0.80system 1:09.29elapsed 115%CPU (0avgtext+0avgdata 233896maxresident)k
-	0inputs+0outputs (0major+174122minor)pagefaults 0swaps
-
 ./lib/Base/Sequences.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
@@ -16,6 +7,15 @@
 	
 	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	55.51user 0.99system 0:34.96elapsed 161%CPU (0avgtext+0avgdata 228072maxresident)k
-	0inputs+0outputs (0major+139949minor)pagefaults 0swaps
+	53.59user 0.82system 0:33.78elapsed 161%CPU (0avgtext+0avgdata 227880maxresident)k
+	0inputs+0outputs (0major+136217minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	79.42user 0.61system 1:09.82elapsed 114%CPU (0avgtext+0avgdata 233780maxresident)k
+	0inputs+0outputs (0major+178667minor)pagefaults 0swaps
 

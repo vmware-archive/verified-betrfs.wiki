@@ -1,9 +1,7 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(135,9): Verification out of resource (Impl$$LinearMutableMap.__default.Probe)
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(623,9): Verification out of resource (Impl$$LinearMutableMap.__default.Realloc)
 
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(623,9): Verification inconclusive (Impl$$LinearMutableMap.__default.Realloc)
-
-Dafny program verifier finished with 80 verified, 0 errors, 1 inconclusive, 1 out of resource
+Dafny program verifier finished with 80 verified, 0 errors, 2 out of resource
 Command exited with non-zero status 4
-88.20user 1.44system 0:29.67elapsed 302%CPU (0avgtext+0avgdata 409540maxresident)k
-0inputs+0outputs (0major+177625minor)pagefaults 0swaps
+86.10user 1.40system 0:28.38elapsed 308%CPU (0avgtext+0avgdata 457668maxresident)k
+0inputs+0outputs (0major+186376minor)pagefaults 0swaps

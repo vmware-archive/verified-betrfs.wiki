@@ -7,16 +7,16 @@ Files failing with exceeded rlimit
 	./lib/Buckets/PackedKV.i.dfy
 	./lib/Buckets/PackedStringArray.i.dfy
 
-Total build time: 1707 seconds
+Total build time: 1688 seconds
 
 Slowest files:
-	200.94	./lib/Base/total_order.i.dfy
-	166.85	./lib/Buckets/PackedKV.i.dfy
-	134.01	./lib/DataStructures/BtreeModel.i.dfy
-	122.84	./lib/Buckets/BucketImpl.i.dfy
-	114.3	./lib/Buckets/BucketFlushModel.i.dfy
-	100.58	./lib/DataStructures/KMBtree.i.dfy
-	96.39	./lib/Buckets/PackedStringArray.i.dfy
-	81.16	./lib/Buckets/LKMBPKVOps.i.dfy
-	75.97	./lib/Base/total_order_impl.i.dfy
-	74.65	./Impl/BucketGeneratorModel.i.dfy
+	198.33	./lib/Base/total_order.i.dfy
+	166.97	./lib/Buckets/PackedKV.i.dfy
+	132.41	./lib/DataStructures/BtreeModel.i.dfy
+	123.7	./lib/Buckets/BucketImpl.i.dfy
+	110.2	./lib/Buckets/BucketFlushModel.i.dfy
+	99.33	./lib/DataStructures/KMBtree.i.dfy
+	96.72	./lib/Buckets/PackedStringArray.i.dfy
+	80.99	./lib/Buckets/LKMBPKVOps.i.dfy
+	75.99	./lib/Base/total_order_impl.i.dfy
+	73.22	./Impl/BucketGeneratorModel.i.dfy
