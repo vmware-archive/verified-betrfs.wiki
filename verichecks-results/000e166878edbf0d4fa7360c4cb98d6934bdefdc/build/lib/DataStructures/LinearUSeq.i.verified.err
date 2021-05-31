@@ -1,0 +1,32 @@
+./lib/DataStructures/LinearMutableMap.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(135,9): Verification out of resource (Impl$$LinearMutableMap.__default.Probe)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(623,9): Verification out of resource (Impl$$LinearMutableMap.__default.Realloc)
+	
+	Dafny program verifier finished with 80 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	88.95user 1.18system 0:29.93elapsed 301%CPU (0avgtext+0avgdata 403016maxresident)k
+	0inputs+0outputs (0major+171814minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	56.32user 0.88system 0:36.33elapsed 157%CPU (0avgtext+0avgdata 228180maxresident)k
+	0inputs+0outputs (0major+136458minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearDList.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(241,48): Verification out of resource (Impl$$DList.DList.InsertAfter)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(279,48): Verification inconclusive (Impl$$DList.DList.InsertBefore)
+	
+	Dafny program verifier finished with 21 verified, 0 errors, 1 inconclusive, 1 out of resource
+	Command exited with non-zero status 4
+	30.62user 0.40system 0:13.90elapsed 223%CPU (0avgtext+0avgdata 206476maxresident)k
+	0inputs+0outputs (0major+88537minor)pagefaults 0swaps
+

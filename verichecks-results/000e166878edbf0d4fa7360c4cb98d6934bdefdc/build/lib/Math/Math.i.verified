@@ -1,0 +1,7 @@
+Overall: Success
+
+Total build time: 10 seconds
+
+Slowest files:
+	6.04	./lib/Math/Math.i.dfy
+	4.04	./lib/Math/Nonlinear.i.dfy

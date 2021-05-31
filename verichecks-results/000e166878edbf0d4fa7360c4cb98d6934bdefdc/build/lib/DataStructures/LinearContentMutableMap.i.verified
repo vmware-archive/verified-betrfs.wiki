@@ -1,0 +1,21 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
+
+Files failing with exceeded rlimit
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 323 seconds
+
+Slowest files:
+	179.03	./lib/DataStructures/LinearContentMutableMap.i.dfy
+	56.32	./lib/Base/Sequences.i.dfy
+	29.55	./lib/DataStructures/LinearMutableMapBase.i.dfy
+	17.66	./lib/Lang/LinearSequence.i.dfy
+	9.69	./lib/Base/Maps.i.dfy
+	5.68	./lib/Lang/LinearSequence.s.dfy
+	3.49	./lib/Base/SetBijectivity.i.dfy
+	3.46	./lib/Lang/NativeTypes.s.dfy
+	3.28	./lib/Base/LinearOption.i.dfy
+	2.54	./lib/Base/Sets.i.dfy
