@@ -1,8 +1,0 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedStringArray.i.dfy(523,9): Verification out of resource (Impl$$PackedStringArray.__default.BinarySearchIndexOfFirstKeyGtePivot)
-
-Dafny program verifier finished with 94 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-96.72user 1.73system 0:32.93elapsed 298%CPU (0avgtext+0avgdata 527612maxresident)k
-0inputs+0outputs (0major+298901minor)pagefaults 0swaps

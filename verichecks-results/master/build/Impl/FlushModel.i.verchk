@@ -1,6 +1,0 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushModel.i.dfy(86,8): Verification out of resource (Impl$$FlushModel.__default.flushCorrect)
-
-Dafny program verifier finished with 2 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-58.63user 1.13system 0:48.24elapsed 123%CPU (0avgtext+0avgdata 1060516maxresident)k
-0inputs+0outputs (0major+381855minor)pagefaults 0swaps

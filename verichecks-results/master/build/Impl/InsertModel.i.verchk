@@ -1,8 +1,0 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertModel.i.dfy(64,8): Verification inconclusive (Impl$$InsertModel.__default.InsertKeyValueCorrect)
-
-Dafny program verifier finished with 2 verified, 0 errors, 1 inconclusive
-Command exited with non-zero status 4
-70.30user 1.32system 0:54.21elapsed 132%CPU (0avgtext+0avgdata 1095360maxresident)k
-0inputs+0outputs (0major+399351minor)pagefaults 0swaps

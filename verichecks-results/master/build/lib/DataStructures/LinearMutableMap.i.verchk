@@ -1,7 +1,0 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(135,9): Verification out of resource (Impl$$LinearMutableMap.__default.Probe)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(623,9): Verification out of resource (Impl$$LinearMutableMap.__default.Realloc)
-
-Dafny program verifier finished with 80 verified, 0 errors, 2 out of resource
-Command exited with non-zero status 4
-86.10user 1.40system 0:28.38elapsed 308%CPU (0avgtext+0avgdata 457668maxresident)k
-0inputs+0outputs (0major+186376minor)pagefaults 0swaps

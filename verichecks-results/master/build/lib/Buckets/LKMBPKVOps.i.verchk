@@ -1,6 +1,0 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification out of resource (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
-
-Dafny program verifier finished with 27 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-80.99user 1.46system 0:38.54elapsed 213%CPU (0avgtext+0avgdata 819084maxresident)k
-0inputs+0outputs (0major+306493minor)pagefaults 0swaps
