@@ -1,0 +1,89 @@
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	77.36user 0.58system 1:07.52elapsed 115%CPU (0avgtext+0avgdata 233792maxresident)k
+	0inputs+0outputs (0major+176094minor)pagefaults 0swaps
+
+./Betree/BlockInterface.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BlockInterface.i.dfy(209,8): Verification inconclusive (Impl$$BlockInterface.__default.TransactionPreservesInv)
+	
+	Dafny program verifier finished with 39 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	55.65user 0.78system 0:44.60elapsed 126%CPU (0avgtext+0avgdata 282732maxresident)k
+	0inputs+0outputs (0major+186072minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1065,8): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitChildrenConsistent)
+	
+	Dafny program verifier finished with 105 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	325.40user 4.80system 2:06.97elapsed 260%CPU (0avgtext+0avgdata 1154456maxresident)k
+	0inputs+0outputs (0major+1133735minor)pagefaults 0swaps
+
+./lib/Buckets/PackedKV.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(724,11): Verification out of resource (Impl$$DynamicPkv.DynamicPkv.AppendPkv)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(845,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToOneChild)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1091,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToChildrenIter)
+	
+	Dafny program verifier finished with 87 verified, 0 errors, 3 out of resource
+	Command exited with non-zero status 4
+	165.86user 2.69system 1:03.94elapsed 263%CPU (0avgtext+0avgdata 847796maxresident)k
+	0inputs+0outputs (0major+482377minor)pagefaults 0swaps
+
+./lib/Buckets/PackedStringArray.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedStringArray.i.dfy(523,9): Verification out of resource (Impl$$PackedStringArray.__default.BinarySearchIndexOfFirstKeyGtePivot)
+	
+	Dafny program verifier finished with 94 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	96.55user 1.93system 0:32.72elapsed 300%CPU (0avgtext+0avgdata 512048maxresident)k
+	0inputs+0outputs (0major+334133minor)pagefaults 0swaps
+
+./BlockCacheSystem/BetreeCache.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(85,8): Verification inconclusive (Impl$$BetreeCache.__default.BetreeMoveStepPreservesInv)
+	
+	Dafny program verifier finished with 10 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	47.95user 0.95system 0:37.21elapsed 131%CPU (0avgtext+0avgdata 727088maxresident)k
+	0inputs+0outputs (0major+272319minor)pagefaults 0swaps
+
+./Betree/BetreeInv.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(380,8): Verification out of resource (Impl$$BetreeInv.__default.RedirectPreservesAcyclic)
+	
+	Dafny program verifier finished with 66 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	232.59user 2.32system 1:17.15elapsed 304%CPU (0avgtext+0avgdata 580072maxresident)k
+	0inputs+0outputs (0major+552993minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	54.79user 0.77system 0:35.07elapsed 158%CPU (0avgtext+0avgdata 235812maxresident)k
+	0inputs+0outputs (0major+141873minor)pagefaults 0swaps
+
+./BlockCacheSystem/BlockJournalCache.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,8): Verification out of resource (Impl$$BlockJournalCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 5 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	42.82user 0.87system 0:32.77elapsed 133%CPU (0avgtext+0avgdata 744348maxresident)k
+	0inputs+0outputs (0major+252120minor)pagefaults 0swaps
+

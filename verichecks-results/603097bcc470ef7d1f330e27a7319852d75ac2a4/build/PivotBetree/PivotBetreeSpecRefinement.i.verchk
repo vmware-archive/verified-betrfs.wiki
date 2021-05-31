@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1065,8): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitChildrenConsistent)
+
+Dafny program verifier finished with 105 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+325.40user 4.80system 2:06.97elapsed 260%CPU (0avgtext+0avgdata 1154456maxresident)k
+0inputs+0outputs (0major+1133735minor)pagefaults 0swaps

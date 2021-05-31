@@ -1,0 +1,22 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Betree/BlockInterface.i.dfy
+	./Betree/Graph.i.dfy
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 2075 seconds
+
+Slowest files:
+	197.0	./lib/Base/total_order.i.dfy
+	165.86	./lib/Buckets/PackedKV.i.dfy
+	114.88	./lib/Buckets/BucketFlushModel.i.dfy
+	113.59	./BlockCacheSystem/BlockCache.i.dfy
+	96.55	./lib/Buckets/PackedStringArray.i.dfy
+	93.1	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
+	81.14	./ByteBlockCacheSystem/Marshalling.i.dfy
+	78.58	./BlockCacheSystem/JournalCache.i.dfy
+	77.36	./Betree/Graph.i.dfy
+	75.57	./lib/Base/total_order_impl.i.dfy

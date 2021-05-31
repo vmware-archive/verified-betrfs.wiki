@@ -1,0 +1,7 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(279,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenPopIsRemove)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(377,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenComposeIsCompose)
+
+Dafny program verifier finished with 28 verified, 0 errors, 2 out of resource
+Command exited with non-zero status 4
+72.40user 1.03system 0:30.28elapsed 242%CPU (0avgtext+0avgdata 524500maxresident)k
+0inputs+0outputs (0major+200311minor)pagefaults 0swaps
