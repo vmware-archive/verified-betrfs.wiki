@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/DeallocImpl.i.dfy(29,9): Verification inconclusive (Impl$$DeallocImpl.__default.Dealloc)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+70.63user 1.70system 0:55.38elapsed 130%CPU (0avgtext+0avgdata 1293388maxresident)k
+0inputs+0outputs (0major+465455minor)pagefaults 0swaps

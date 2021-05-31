@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 764 seconds
+
+Slowest files:
+	199.06	./lib/Base/total_order.i.dfy
+	113.83	./lib/Buckets/BucketFlushModel.i.dfy
+	75.76	./lib/Base/total_order_impl.i.dfy
+	70.92	./lib/Buckets/BucketWeights.i.dfy
+	69.36	./lib/Buckets/BucketsLib.i.dfy
+	52.83	./lib/Base/Sequences.i.dfy
+	36.0	./lib/Buckets/BoundedPivotsLib.i.dfy
+	34.18	./lib/Buckets/MapSeqs.i.dfy
+	25.89	./lib/Buckets/BucketMap.i.dfy
+	18.24	./lib/Base/Multisets.i.dfy
