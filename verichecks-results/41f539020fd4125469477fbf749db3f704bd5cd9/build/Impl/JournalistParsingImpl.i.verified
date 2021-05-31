@@ -1,0 +1,19 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Base/Sequences.i.dfy
+	./lib/Checksums/CRC32CImpl.i.dfy
+
+Total build time: 306 seconds
+
+Slowest files:
+	54.57	./lib/Base/Sequences.i.dfy
+	27.47	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.86	./lib/Checksums/F2_X_Lemmas.i.dfy
+	21.54	./lib/Checksums/CRC32CImpl.i.dfy
+	16.17	./BlockCacheSystem/JournalRange.i.dfy
+	15.08	./lib/Checksums/BitLemmas.i.dfy
+	14.44	./Impl/JournalistParsingImpl.i.dfy
+	13.75	./lib/Checksums/CRC32C_Lut.i.dfy
+	13.61	./ByteBlockCacheSystem/JournalBytes.i.dfy
+	13.04	./ByteBlockCacheSystem/AsyncDiskModel.s.dfy

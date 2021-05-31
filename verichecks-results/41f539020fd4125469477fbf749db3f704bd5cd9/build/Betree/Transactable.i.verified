@@ -1,0 +1,16 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 150 seconds
+
+Slowest files:
+	76.45	./Betree/Graph.i.dfy
+	54.57	./lib/Base/Sequences.i.dfy
+	10.34	./Betree/Transactable.i.dfy
+	3.42	./lib/Lang/NativeTypes.s.dfy
+	2.32	./lib/Base/mathematics.i.dfy
+	1.78	./lib/Base/Option.s.dfy
+	1.58	./lib/Base/SequencesLite.s.dfy
