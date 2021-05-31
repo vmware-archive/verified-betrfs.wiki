@@ -1,0 +1,13 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/JournalInterval.i.dfy(543,25): Error: assertion violation
+Execution trace:
+    (0,0): anon0
+    (0,0): anon9_Then
+    (0,0): anon3
+    (0,0): anon10_Then
+    (0,0): anon11_Then
+    (0,0): anon6
+
+Dafny program verifier finished with 42 verified, 1 error
+Command exited with non-zero status 4
+20.70user 0.49system 0:07.79elapsed 271%CPU (0avgtext+0avgdata 337780maxresident)k
+0inputs+0outputs (0major+103788minor)pagefaults 0swaps

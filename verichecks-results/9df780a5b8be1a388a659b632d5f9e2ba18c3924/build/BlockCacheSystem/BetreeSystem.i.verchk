@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeSystem.i.dfy(149,8): Verification out of resource (Impl$$BetreeSystem.__default.BlockCacheMoveStepPreservesInv)
+
+Dafny program verifier finished with 16 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+71.18user 1.36system 0:47.11elapsed 154%CPU (0avgtext+0avgdata 967928maxresident)k
+0inputs+0outputs (0major+339720minor)pagefaults 0swaps

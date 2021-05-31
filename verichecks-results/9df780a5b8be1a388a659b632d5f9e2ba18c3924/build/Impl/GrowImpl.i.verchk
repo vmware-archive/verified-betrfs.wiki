@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/GrowImpl.i.dfy(32,9): Verification inconclusive (Impl$$GrowImpl.__default.doGrow)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+65.98user 1.60system 0:48.69elapsed 138%CPU (0avgtext+0avgdata 1283216maxresident)k
+0inputs+0outputs (0major+469107minor)pagefaults 0swaps

@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Versions/CompositeView_Refines_TSJMap.i.dfy(66,8): Verification inconclusive (Impl$$CompositeView__Refines__TSJMap.__default.CrashRefines)
+
+Dafny program verifier finished with 26 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+1431.77user 2.53system 24:05.88elapsed 99%CPU (0avgtext+0avgdata 1803728maxresident)k
+0inputs+0outputs (0major+599683minor)pagefaults 0swaps

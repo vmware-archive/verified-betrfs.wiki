@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 151 seconds
+
+Slowest files:
+	54.7	./lib/Base/Sequences.i.dfy
+	12.68	./lib/Base/Message.i.dfy
+	11.17	./Versions/JournalView.i.dfy
+	9.75	./BlockCacheSystem/DiskLayout.i.dfy
+	9.46	./lib/Base/Maps.i.dfy
+	7.95	./MapSpec/MapSpec.s.dfy
+	6.55	./MapSpec/ThreeStateVersioned.s.dfy
+	6.37	./PivotBetree/Bounds.i.dfy
+	5.62	./lib/Lang/LinearSequence.s.dfy
+	4.99	./MapSpec/Journal.i.dfy
