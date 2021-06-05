@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,8): Verification out of resource (Impl$$BlockJournalCache.__default.NextPreservesInv)
+
+Dafny program verifier finished with 5 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+45.05user 0.96system 0:38.25elapsed 120%CPU (0avgtext+0avgdata 735044maxresident)k
+0inputs+0outputs (0major+255613minor)pagefaults 0swaps

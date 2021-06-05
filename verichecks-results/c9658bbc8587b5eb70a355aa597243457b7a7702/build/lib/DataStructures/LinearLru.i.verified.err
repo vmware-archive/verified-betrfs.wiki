@@ -1,0 +1,32 @@
+./lib/DataStructures/LinearMutableMap.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(135,9): Verification out of resource (Impl$$LinearMutableMap.__default.Probe)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearMutableMap.i.dfy(623,9): Verification out of resource (Impl$$LinearMutableMap.__default.Realloc)
+	
+	Dafny program verifier finished with 80 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	88.98user 1.33system 0:29.09elapsed 310%CPU (0avgtext+0avgdata 404420maxresident)k
+	0inputs+0outputs (0major+171676minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearDList.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(241,48): Verification out of resource (Impl$$DList.DList.InsertAfter)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(279,48): Verification inconclusive (Impl$$DList.DList.InsertBefore)
+	
+	Dafny program verifier finished with 21 verified, 0 errors, 1 inconclusive, 1 out of resource
+	Command exited with non-zero status 4
+	30.10user 0.47system 0:13.56elapsed 225%CPU (0avgtext+0avgdata 199744maxresident)k
+	0inputs+0outputs (0major+85347minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	58.77user 1.06system 0:38.32elapsed 156%CPU (0avgtext+0avgdata 228248maxresident)k
+	0inputs+0outputs (0major+139467minor)pagefaults 0swaps
+

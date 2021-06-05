@@ -1,0 +1,9 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(279,8): Verification inconclusive (Impl$$BucketGeneratorModel.__default.GenPopIsRemove)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(377,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenComposeIsCompose)
+
+Dafny program verifier finished with 28 verified, 0 errors, 1 inconclusive, 1 out of resource
+Command exited with non-zero status 4
+75.03user 1.15system 0:31.87elapsed 239%CPU (0avgtext+0avgdata 513428maxresident)k
+0inputs+0outputs (0major+221830minor)pagefaults 0swaps

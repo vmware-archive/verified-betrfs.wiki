@@ -1,0 +1,23 @@
+./Impl/BucketGeneratorModel.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(279,8): Verification inconclusive (Impl$$BucketGeneratorModel.__default.GenPopIsRemove)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/BucketGeneratorModel.i.dfy(377,8): Verification out of resource (Impl$$BucketGeneratorModel.__default.GenComposeIsCompose)
+	
+	Dafny program verifier finished with 28 verified, 0 errors, 1 inconclusive, 1 out of resource
+	Command exited with non-zero status 4
+	75.03user 1.15system 0:31.87elapsed 239%CPU (0avgtext+0avgdata 513428maxresident)k
+	0inputs+0outputs (0major+221830minor)pagefaults 0swaps
+
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	58.77user 1.06system 0:38.32elapsed 156%CPU (0avgtext+0avgdata 228248maxresident)k
+	0inputs+0outputs (0major+139467minor)pagefaults 0swaps
+

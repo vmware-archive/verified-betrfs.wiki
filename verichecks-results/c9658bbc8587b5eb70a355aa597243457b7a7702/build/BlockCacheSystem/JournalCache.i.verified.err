@@ -1,0 +1,47 @@
+./lib/Base/Sequences.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(577,26): Verification inconclusive (Impl$$Sequences.__default.UnflattenIndexIsCorrect)
+	
+	Dafny program verifier finished with 97 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	58.77user 1.06system 0:38.32elapsed 156%CPU (0avgtext+0avgdata 228248maxresident)k
+	0inputs+0outputs (0major+139467minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(141,11): Error: A postcondition might not hold on this return path.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(148,12): Related location: This is the postcondition that might not hold.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(92,4): Related location
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(59,4): Related location
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(59,64): Related location
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon14_Else
+	    (0,0): anon15_Then
+	    (0,0): anon16_Then
+	    (0,0): anon6
+	    (0,0): anon17_Then
+	    (0,0): anon9
+	    (0,0): anon13
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(141,11): Error: A postcondition might not hold on this return path.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(148,12): Related location: This is the postcondition that might not hold.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(92,68): Related location
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon14_Else
+	    (0,0): anon15_Then
+	    (0,0): anon16_Then
+	    (0,0): anon6
+	    (0,0): anon17_Else
+	    (0,0): anon9
+	    (0,0): anon13
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 16 verified, 2 errors, 2 out of resource
+	Command exited with non-zero status 4
+	85.01user 0.77system 1:10.39elapsed 121%CPU (0avgtext+0avgdata 233780maxresident)k
+	0inputs+0outputs (0major+177475minor)pagefaults 0swaps
+

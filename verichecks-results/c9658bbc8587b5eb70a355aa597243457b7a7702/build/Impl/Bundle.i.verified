@@ -1,0 +1,52 @@
+Overall: Fail
+
+Files failing with verification error
+	./Betree/Graph.i.dfy
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/BetreeInv.i.dfy
+	./Betree/BlockInterface.i.dfy
+	./BlockCacheSystem/BetreeCache.i.dfy
+	./BlockCacheSystem/BetreeSystem.i.dfy
+	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	./Impl/BucketGeneratorModel.i.dfy
+	./Impl/DeallocImpl.i.dfy
+	./Impl/EvictImpl.i.dfy
+	./Impl/FlushImpl.i.dfy
+	./Impl/FlushModel.i.dfy
+	./Impl/FlushPolicyModel.i.dfy
+	./Impl/GrowImpl.i.dfy
+	./Impl/GrowModel.i.dfy
+	./Impl/IOImpl.i.dfy
+	./Impl/IndirectionTable.i.dfy
+	./Impl/InsertModel.i.dfy
+	./Impl/QueryImpl.i.dfy
+	./Impl/SplitModel.i.dfy
+	./Impl/SyncImpl.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	./lib/Base/Sequences.i.dfy
+	./lib/Buckets/LKMBPKVOps.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	./lib/DataStructures/LinearDList.i.dfy
+	./lib/DataStructures/LinearMutableMap.i.dfy
+
+Total build time: 17521 seconds
+
+Slowest files:
+	3466.52	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1844.68	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	1580.13	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	902.66	./BlockCacheSystem/BlockSystem.i.dfy
+	369.3	./Impl/IndirectionTable.i.dfy
+	337.5	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	245.53	./Impl/CommitterImpl.i.dfy
+	242.68	./Betree/BetreeInv.i.dfy
+	235.04	./lib/Base/BitsetLemmas.i.dfy
+	234.99	./BlockCacheSystem/JournalSystem.i.dfy

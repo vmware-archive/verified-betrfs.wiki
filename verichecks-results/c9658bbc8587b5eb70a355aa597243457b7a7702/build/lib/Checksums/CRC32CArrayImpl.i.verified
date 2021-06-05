@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Checksums/CRC32CArrayImpl.i.dfy
+
+Total build time: 159 seconds
+
+Slowest files:
+	28.68	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.75	./lib/Checksums/F2_X_Lemmas.i.dfy
+	22.34	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	15.36	./lib/Checksums/BitLemmas.i.dfy
+	14.67	./lib/Checksums/CRC32C_Lut.i.dfy
+	6.43	./lib/Lang/System/F2_X.s.dfy
+	5.97	./lib/Math/Math.i.dfy
+	5.62	./lib/Lang/LinearSequence.s.dfy
+	4.31	./lib/Lang/System/PackedInts.s.dfy
+	4.08	./lib/Checksums/CRC32C.s.dfy

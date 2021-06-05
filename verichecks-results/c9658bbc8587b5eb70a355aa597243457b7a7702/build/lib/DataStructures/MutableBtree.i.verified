@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 596 seconds
+
+Slowest files:
+	201.57	./lib/Base/total_order.i.dfy
+	134.64	./lib/DataStructures/BtreeModel.i.dfy
+	75.52	./lib/Base/total_order_impl.i.dfy
+	58.77	./lib/Base/Sequences.i.dfy
+	50.37	./lib/DataStructures/MutableBtree.i.dfy
+	17.16	./lib/Lang/LinearSequence.i.dfy
+	9.68	./lib/Base/Maps.i.dfy
+	8.88	./lib/Lang/LinearBox.i.dfy
+	6.06	./lib/Base/Arrays.i.dfy
+	5.62	./lib/Lang/LinearSequence.s.dfy

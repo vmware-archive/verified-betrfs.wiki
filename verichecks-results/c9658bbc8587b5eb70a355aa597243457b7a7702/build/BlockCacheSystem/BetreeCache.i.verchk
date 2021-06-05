@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeCache.i.dfy(85,8): Verification inconclusive (Impl$$BetreeCache.__default.BetreeMoveStepPreservesInv)
+
+Dafny program verifier finished with 10 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+49.25user 1.00system 0:38.71elapsed 129%CPU (0avgtext+0avgdata 739444maxresident)k
+0inputs+0outputs (0major+274352minor)pagefaults 0swaps
