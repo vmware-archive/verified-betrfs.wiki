@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification inconclusive (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+
+Dafny program verifier finished with 27 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+78.33user 1.37system 0:36.31elapsed 219%CPU (0avgtext+0avgdata 815268maxresident)k
+0inputs+0outputs (0major+315623minor)pagefaults 0swaps

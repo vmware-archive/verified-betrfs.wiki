@@ -1,0 +1,23 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Betree/BetreeInv.i.dfy
+	./Betree/BlockInterface.i.dfy
+	./Betree/Graph.i.dfy
+	./BlockCacheSystem/BetreeCache.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 2005 seconds
+
+Slowest files:
+	327.04	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	231.5	./Betree/BetreeInv.i.dfy
+	197.59	./lib/Base/total_order.i.dfy
+	112.87	./BlockCacheSystem/BlockCache.i.dfy
+	110.82	./lib/Buckets/BucketFlushModel.i.dfy
+	79.37	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	79.3	./Betree/Graph.i.dfy
+	77.08	./PivotBetree/PivotBetree.i.dfy
+	75.41	./lib/Base/total_order_impl.i.dfy
+	70.96	./lib/Buckets/BucketWeights.i.dfy

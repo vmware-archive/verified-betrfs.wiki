@@ -1,0 +1,19 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 671 seconds
+
+Slowest files:
+	197.59	./lib/Base/total_order.i.dfy
+	79.3	./Betree/Graph.i.dfy
+	75.41	./lib/Base/total_order_impl.i.dfy
+	68.71	./lib/Buckets/BucketsLib.i.dfy
+	54.21	./lib/Base/Sequences.i.dfy
+	36.82	./lib/Buckets/BoundedPivotsLib.i.dfy
+	33.6	./lib/Buckets/MapSeqs.i.dfy
+	27.09	./lib/Buckets/BucketMap.i.dfy
+	18.74	./PivotBetree/PivotBetreeGraph.i.dfy
+	18.07	./lib/Base/Multisets.i.dfy

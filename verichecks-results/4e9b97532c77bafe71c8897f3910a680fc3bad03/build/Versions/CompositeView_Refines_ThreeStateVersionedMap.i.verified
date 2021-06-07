@@ -1,0 +1,19 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	./lib/Base/Sequences.i.dfy
+
+Total build time: 1744 seconds
+
+Slowest files:
+	1484.1	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	54.21	./lib/Base/Sequences.i.dfy
+	27.3	./Versions/CompositeView.i.dfy
+	23.2	./MapSpec/TSJ.i.dfy
+	19.86	./MapSpec/TSJMap_Refines_ThreeStateVersionedMap.i.dfy
+	14.42	./MapSpec/TSJMap.i.dfy
+	13.05	./lib/Base/Message.i.dfy
+	11.46	./Versions/JournalView.i.dfy
+	10.55	./Versions/CompositeView_Refines_ThreeStateVersionedMap.i.dfy
+	9.29	./BlockCacheSystem/DiskLayout.i.dfy
