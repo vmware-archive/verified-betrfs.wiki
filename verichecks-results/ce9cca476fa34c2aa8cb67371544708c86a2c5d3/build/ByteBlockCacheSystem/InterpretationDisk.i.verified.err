@@ -1,0 +1,31 @@
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	3449.41user 43.97system 15:35.43elapsed 373%CPU (0avgtext+0avgdata 4693068maxresident)k
+	0inputs+0outputs (0major+16963385minor)pagefaults 0swaps
+
+./lib/Buckets/PackedKV.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(724,11): Verification out of resource (Impl$$DynamicPkv.DynamicPkv.AppendPkv)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(845,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToOneChild)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1091,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToChildrenIter)
+	
+	Dafny program verifier finished with 87 verified, 0 errors, 3 out of resource
+	Command exited with non-zero status 4
+	164.05user 2.59system 1:05.35elapsed 254%CPU (0avgtext+0avgdata 851516maxresident)k
+	0inputs+0outputs (0major+435116minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	78.61user 0.62system 1:08.61elapsed 115%CPU (0avgtext+0avgdata 233872maxresident)k
+	0inputs+0outputs (0major+175650minor)pagefaults 0swaps
+

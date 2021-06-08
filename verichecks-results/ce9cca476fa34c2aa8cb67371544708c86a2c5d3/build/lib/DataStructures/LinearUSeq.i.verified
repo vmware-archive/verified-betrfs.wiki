@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/DataStructures/LinearDList.i.dfy
+
+Total build time: 295 seconds
+
+Slowest files:
+	91.94	./lib/DataStructures/LinearMutableMap.i.dfy
+	66.12	./lib/Base/Sequences.i.dfy
+	38.5	./lib/DataStructures/LinearDList.i.dfy
+	30.35	./lib/DataStructures/LinearMutableMapBase.i.dfy
+	17.03	./lib/Lang/LinearSequence.i.dfy
+	13.21	./lib/DataStructures/LinearUSeq.i.dfy
+	9.74	./lib/Base/Maps.i.dfy
+	5.52	./lib/Lang/LinearSequence.s.dfy
+	3.65	./lib/Base/SetBijectivity.i.dfy
+	3.49	./lib/Lang/NativeTypes.s.dfy

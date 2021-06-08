@@ -1,0 +1,82 @@
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	78.61user 0.62system 1:08.61elapsed 115%CPU (0avgtext+0avgdata 233872maxresident)k
+	0inputs+0outputs (0major+175650minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearContentMutableMap.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(620,54): Error: This loop invariant might not be maintained by the loop.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(620,54): Related message: loop invariant violation
+	Execution trace:
+	    (0,0): anon0
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon40_LoopHead
+	    (0,0): anon40_LoopBody
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon41_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearContentMutableMap.i.dfy(606,5): anon50_Else
+	    (0,0): anon51_Else
+	    (0,0): anon38
+	
+	Dafny program verifier finished with 48 verified, 1 error
+	Command exited with non-zero status 4
+	173.49user 1.95system 2:09.99elapsed 134%CPU (0avgtext+0avgdata 1144528maxresident)k
+	0inputs+0outputs (0major+631840minor)pagefaults 0swaps
+
+./lib/Buckets/LKMBPKVOps.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification out of resource (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	
+	Dafny program verifier finished with 27 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	80.60user 1.28system 0:38.45elapsed 212%CPU (0avgtext+0avgdata 807004maxresident)k
+	0inputs+0outputs (0major+306794minor)pagefaults 0swaps
+
+./lib/Checksums/CRC32CArrayImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification out of resource (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+	
+	Dafny program verifier finished with 11 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	22.04user 0.38system 0:19.50elapsed 115%CPU (0avgtext+0avgdata 217084maxresident)k
+	0inputs+0outputs (0major+88372minor)pagefaults 0swaps
+
+./lib/Buckets/PackedKV.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1059,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1077,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(724,11): Verification out of resource (Impl$$DynamicPkv.DynamicPkv.AppendPkv)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(845,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToOneChild)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(1091,9): Verification out of resource (Impl$$DynamicPkv.__default.MergeToChildrenIter)
+	
+	Dafny program verifier finished with 87 verified, 0 errors, 3 out of resource
+	Command exited with non-zero status 4
+	164.05user 2.59system 1:05.35elapsed 254%CPU (0avgtext+0avgdata 851516maxresident)k
+	0inputs+0outputs (0major+435116minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1065,8): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitChildrenConsistent)
+	
+	Dafny program verifier finished with 105 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	329.67user 4.71system 2:08.40elapsed 260%CPU (0avgtext+0avgdata 1145444maxresident)k
+	0inputs+0outputs (0major+1110586minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearDList.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(249,4): Error: A postcondition might not hold on this return path.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(245,25): Related location: This is the postcondition that might not hold.
+	Execution trace:
+	    (0,0): anon0
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(252,19): anon39_Else
+	    (0,0): anon2
+	    (0,0): anon40_Then
+	    (0,0): anon5
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(264,53): anon41_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(266,53): anon47_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(268,43): anon53_Else
+	
+	Dafny program verifier finished with 22 verified, 1 error
+	Command exited with non-zero status 4
+	38.50user 0.51system 0:17.95elapsed 217%CPU (0avgtext+0avgdata 209616maxresident)k
+	0inputs+0outputs (0major+94271minor)pagefaults 0swaps
+

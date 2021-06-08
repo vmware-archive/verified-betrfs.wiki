@@ -1,0 +1,8 @@
+Overall: Success
+
+Total build time: 233 seconds
+
+Slowest files:
+	228.66	./lib/Base/BitsetLemmas.i.dfy
+	3.49	./lib/Lang/NativeTypes.s.dfy
+	1.43	./lib/Base/MathAxioms.s.dfy

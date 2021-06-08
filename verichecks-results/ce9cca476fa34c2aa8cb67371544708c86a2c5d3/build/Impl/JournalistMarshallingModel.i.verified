@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 240 seconds
+
+Slowest files:
+	66.12	./lib/Base/Sequences.i.dfy
+	42.29	./Impl/JournalistMarshallingModel.i.dfy
+	16.25	./BlockCacheSystem/JournalRange.i.dfy
+	13.54	./ByteBlockCacheSystem/JournalBytes.i.dfy
+	12.96	./ByteBlockCacheSystem/AsyncDiskModel.s.dfy
+	12.86	./lib/Base/Message.i.dfy
+	9.65	./BlockCacheSystem/DiskLayout.i.dfy
+	8.24	./MapSpec/MapSpec.s.dfy
+	6.72	./lib/Lang/System/F2_X.s.dfy
+	6.39	./PivotBetree/Bounds.i.dfy
