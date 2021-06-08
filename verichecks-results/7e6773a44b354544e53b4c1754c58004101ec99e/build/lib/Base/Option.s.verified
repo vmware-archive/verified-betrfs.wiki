@@ -1,0 +1,6 @@
+Overall: Success
+
+Total build time: 1 seconds
+
+Slowest files:
+	1.68	./lib/Base/Option.s.dfy
