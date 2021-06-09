@@ -1,0 +1,41 @@
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1065,8): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitChildrenConsistent)
+	
+	Dafny program verifier finished with 105 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	325.87user 4.46system 2:06.65elapsed 260%CPU (0avgtext+0avgdata 1187352maxresident)k
+	0inputs+0outputs (0major+1140153minor)pagefaults 0swaps
+
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	3258.07user 42.20system 14:35.24elapsed 377%CPU (0avgtext+0avgdata 4658648maxresident)k
+	0inputs+0outputs (0major+16197384minor)pagefaults 0swaps
+
+./BlockCacheSystem/BlockJournalCache.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,8): Verification out of resource (Impl$$BlockJournalCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 5 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	44.90user 0.89system 0:38.03elapsed 120%CPU (0avgtext+0avgdata 734120maxresident)k
+	0inputs+0outputs (0major+249920minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	76.35user 0.62system 1:06.49elapsed 115%CPU (0avgtext+0avgdata 233936maxresident)k
+	0inputs+0outputs (0major+174237minor)pagefaults 0swaps
+
+./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy(60,8): Verification out of resource (Impl$$StatesViewPivotBetree__Refines__StatesViewMap.__default.RefinesNextStep)
+	
+	Dafny program verifier finished with 8 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	47.41user 1.08system 0:36.52elapsed 132%CPU (0avgtext+0avgdata 742476maxresident)k
+	0inputs+0outputs (0major+278770minor)pagefaults 0swaps
+

@@ -1,0 +1,15 @@
+exceeded rlimit:
+  Betree/Graph.i.dfy
+  lib/Checksums/CRC32CArrayImpl.i.dfy
+  Impl/EvictImpl.i.dfy
+  Impl/GrowImpl.i.dfy
+  lib/Buckets/LKMBPKVOps.i.dfy
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
+  PivotBetree/PivotBetreeSpecRefinement.i.dfy
+  BlockCacheSystem/BlockJournalCache.i.dfy
+  Impl/FlushPolicyModel.i.dfy
+  Versions/CompositeView_Refines_TSJMap.i.dfy
+  Impl/DeallocImpl.i.dfy
+  PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+  Impl/SyncImpl.i.dfy
+  Impl/IOImpl.i.dfy
