@@ -1,0 +1,20 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+
+Total build time: 2968 seconds
+
+Slowest files:
+	324.14	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	249.99	./Betree/BetreeInv.i.dfy
+	197.84	./lib/Base/total_order.i.dfy
+	194.85	./lib/Buckets/PackedKV.i.dfy
+	113.17	./lib/Buckets/BucketFlushModel.i.dfy
+	112.65	./BlockCacheSystem/BlockCache.i.dfy
+	98.49	./lib/Buckets/PackedStringArray.i.dfy
+	92.84	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
+	80.48	./ByteBlockCacheSystem/Marshalling.i.dfy
+	78.96	./BlockCacheSystem/JournalCache.i.dfy

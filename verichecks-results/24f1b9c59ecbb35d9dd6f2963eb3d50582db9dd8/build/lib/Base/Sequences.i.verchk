@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Sequences.i.dfy(594,16): Warning: /!\ No terms found to trigger on.
+
+Dafny program verifier finished with 98 verified, 0 errors
+65.15user 1.03system 0:45.32elapsed 146%CPU (0avgtext+0avgdata 270420maxresident)k
+0inputs+0outputs (0major+154749minor)pagefaults 0swaps

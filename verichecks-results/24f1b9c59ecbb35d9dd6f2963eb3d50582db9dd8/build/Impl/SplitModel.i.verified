@@ -1,0 +1,25 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/DataStructures/LinearContentMutableMap.i.dfy
+	./lib/DataStructures/LinearDList.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./lib/Buckets/LKMBPKVOps.i.dfy
+
+Total build time: 5500 seconds
+
+Slowest files:
+	392.88	./Impl/IndirectionTable.i.dfy
+	324.14	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	249.99	./Betree/BetreeInv.i.dfy
+	230.99	./lib/Base/BitsetLemmas.i.dfy
+	210.62	./Impl/BookkeepingModel.i.dfy
+	197.84	./lib/Base/total_order.i.dfy
+	194.85	./lib/Buckets/PackedKV.i.dfy
+	167.6	./lib/DataStructures/LinearContentMutableMap.i.dfy
+	144.16	./Impl/CacheImpl.i.dfy
+	134.4	./Impl/SplitModel.i.dfy
