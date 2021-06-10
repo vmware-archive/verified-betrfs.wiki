@@ -1,0 +1,17 @@
+verification error:
+  lib/DataStructures/LinearDList.i.dfy
+exceeded rlimit:
+  Versions/CompositeView_Refines_TSJMap.i.dfy
+  Impl/FlushPolicyModel.i.dfy
+  Impl/GrowImpl.i.dfy
+  Impl/EvictImpl.i.dfy
+  Betree/Graph.i.dfy
+  PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+  Impl/DeallocImpl.i.dfy
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
+  PivotBetree/PivotBetreeSpecRefinement.i.dfy
+  lib/Checksums/CRC32CArrayImpl.i.dfy
+  Impl/IOImpl.i.dfy
+  Impl/SyncImpl.i.dfy
+  lib/Buckets/LKMBPKVOps.i.dfy
+  BlockCacheSystem/BlockJournalCache.i.dfy

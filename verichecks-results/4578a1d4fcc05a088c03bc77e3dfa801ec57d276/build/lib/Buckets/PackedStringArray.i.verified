@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 474 seconds
+
+Slowest files:
+	198.12	./lib/Base/total_order.i.dfy
+	98.21	./lib/Buckets/PackedStringArray.i.dfy
+	75.7	./lib/Base/total_order_impl.i.dfy
+	63.47	./lib/Base/Sequences.i.dfy
+	9.14	./lib/Base/Maps.i.dfy
+	5.42	./lib/Lang/LinearSequence.s.dfy
+	4.2	./lib/Lang/System/PackedInts.s.dfy
+	3.33	./lib/Lang/System/NativeArrays.s.dfy
+	3.33	./lib/Lang/NativeTypes.s.dfy
+	2.59	./lib/Lang/LinearMaybe.s.dfy
