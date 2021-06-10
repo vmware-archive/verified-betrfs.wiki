@@ -1,4 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 5 verified, 0 errors
-76.96user 1.77system 1:00.23elapsed 130%CPU (0avgtext+0avgdata 1338436maxresident)k
-0inputs+0outputs (0major+480184minor)pagefaults 0swaps
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/LeafImpl.i.dfy(35,9): Verification inconclusive (Impl$$LeafImpl.__default.repivotLeafInternal)
+
+Dafny program verifier finished with 4 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+84.19user 1.76system 1:05.81elapsed 130%CPU (0avgtext+0avgdata 1432960maxresident)k
+0inputs+0outputs (0major+511670minor)pagefaults 0swaps

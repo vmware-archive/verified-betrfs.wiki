@@ -1,12 +1,15 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 242 seconds
+Files failing with exceeded rlimit
+	./lib/Base/BitsetLemmas.i.dfy
+
+Total build time: 270 seconds
 
 Slowest files:
-	225.78	./lib/Base/BitsetLemmas.i.dfy
-	5.13	./lib/DataStructures/BitmapModel.i.dfy
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	3.33	./lib/Lang/System/NativeArrays.s.dfy
-	1.76	./lib/Lang/System/SeqComparison.s.dfy
-	1.74	./lib/Base/Option.s.dfy
-	1.36	./lib/Base/MathAxioms.s.dfy
+	253.98	./lib/Base/BitsetLemmas.i.dfy
+	4.91	./lib/DataStructures/BitmapModel.i.dfy
+	3.45	./lib/Lang/NativeTypes.s.dfy
+	3.08	./lib/Lang/System/NativeArrays.s.dfy
+	1.75	./lib/Lang/System/SeqComparison.s.dfy
+	1.69	./lib/Base/Option.s.dfy
+	1.35	./lib/Base/MathAxioms.s.dfy

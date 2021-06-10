@@ -1,21 +1,26 @@
 Overall: Fail
 
 Files failing with verification error
-	./lib/DataStructures/LinearDList.i.dfy
+	./Betree/Graph.i.dfy
+	./lib/Base/Multisets.i.dfy
+	./lib/Marshalling/GenericMarshalling.i.dfy
 
 Files failing with exceeded rlimit
-	./Betree/Graph.i.dfy
+	./PivotBetree/PivotBetreeSpec.i.dfy
+	./lib/Base/BitsetLemmas.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+	./lib/Buckets/TranslationLib.i.dfy
 
-Total build time: 2765 seconds
+Total build time: 3214 seconds
 
 Slowest files:
-	397.09	./Impl/IndirectionTable.i.dfy
-	225.78	./lib/Base/BitsetLemmas.i.dfy
-	198.12	./lib/Base/total_order.i.dfy
-	185.9	./lib/Buckets/PackedKV.i.dfy
-	113.83	./lib/Buckets/BucketFlushModel.i.dfy
-	112.79	./BlockCacheSystem/BlockCache.i.dfy
-	98.21	./lib/Buckets/PackedStringArray.i.dfy
-	89.24	./lib/DataStructures/LinearMutableMap.i.dfy
-	80.75	./ByteBlockCacheSystem/Marshalling.i.dfy
-	78.53	./BlockCacheSystem/JournalCache.i.dfy
+	400.78	./Impl/IndirectionTable.i.dfy
+	253.98	./lib/Base/BitsetLemmas.i.dfy
+	246.67	./lib/Base/total_order.i.dfy
+	189.5	./lib/Buckets/PackedKV.i.dfy
+	138.29	./PivotBetree/PivotBetreeSpec.i.dfy
+	131.73	./lib/Buckets/BucketFlushModel.i.dfy
+	127.83	./lib/Buckets/TranslationLib.i.dfy
+	120.78	./BlockCacheSystem/BlockCache.i.dfy
+	112.87	./lib/Buckets/PackedStringArray.i.dfy
+	104.81	./ByteBlockCacheSystem/Marshalling.i.dfy

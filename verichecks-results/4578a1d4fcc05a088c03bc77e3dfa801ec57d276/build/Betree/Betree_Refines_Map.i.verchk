@@ -1,4 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Betree_Refines_Map.i.dfy(272,8): Verification out of resource (Impl$$Betree__Refines__Map.__default.SuccQueryStepRefinesMap)
 
-Dafny program verifier finished with 34 verified, 0 errors
-56.13user 1.78system 0:29.28elapsed 197%CPU (0avgtext+0avgdata 642516maxresident)k
-0inputs+0outputs (0major+512000minor)pagefaults 0swaps
+Dafny program verifier finished with 38 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+78.36user 1.82system 0:38.22elapsed 209%CPU (0avgtext+0avgdata 587076maxresident)k
+0inputs+0outputs (0major+468071minor)pagefaults 0swaps

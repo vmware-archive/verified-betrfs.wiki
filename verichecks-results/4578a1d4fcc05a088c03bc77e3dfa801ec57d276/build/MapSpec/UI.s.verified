@@ -3,6 +3,6 @@ Overall: Success
 Total build time: 7 seconds
 
 Slowest files:
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	3.25	./lib/Base/KeyType.s.dfy
-	0.88	./MapSpec/UI.s.dfy
+	3.45	./lib/Lang/NativeTypes.s.dfy
+	3.21	./lib/Base/KeyType.s.dfy
+	0.9	./MapSpec/UI.s.dfy

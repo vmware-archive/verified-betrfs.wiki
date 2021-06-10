@@ -1,0 +1,49 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(90,11): Verification out of resource (CheckWellformed$$TranslationLib.__default.SplitRightEdges)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(128,8): Verification inconclusive (Impl$$TranslationLib.__default.WFConcatEdges)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(386,11): Verification inconclusive (CheckWellformed$$TranslationLib.__default.Translate)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(427,11): Verification inconclusive (CheckWellformed$$TranslationLib.__default.ComposePrefixSet)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(499,8): Verification inconclusive (Impl$$TranslationLib.__default.prefixIslcpright)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(524,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.PrefixLteProperties)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(568,11): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivotPairInternal)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(657,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivotPairRangeProperty)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(722,11): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivots)
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(768,8): Verification inconclusive (Impl$$TranslationLib.__default.TranslatePivotsEdgesPreserveTranslateKey)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(833,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivotsSameRoute)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(943,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslateBucketSameMessage)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(1005,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.SameLcprightSubfix)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(1027,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.SameLcpLcprightSubfix)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(1027,8): Verification inconclusive (Impl$$TranslationLib.__default.SameLcpLcprightSubfix)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(1084,12): Verification inconclusive (CheckWellformed$$TranslationLib.__default.ParentKeysInChildRange)
+
+Dafny program verifier finished with 53 verified, 0 errors, 15 inconclusives, 1 out of resource
+Command exited with non-zero status 4
+127.83user 2.11system 0:50.92elapsed 255%CPU (0avgtext+0avgdata 663032maxresident)k
+0inputs+0outputs (0major+455197minor)pagefaults 0swaps

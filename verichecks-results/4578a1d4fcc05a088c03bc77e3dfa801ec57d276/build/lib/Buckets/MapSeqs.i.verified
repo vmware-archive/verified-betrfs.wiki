@@ -1,15 +1,18 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 365 seconds
+Files failing with verification error
+	./lib/Base/Multisets.i.dfy
+
+Total build time: 409 seconds
 
 Slowest files:
-	198.12	./lib/Base/total_order.i.dfy
-	63.47	./lib/Base/Sequences.i.dfy
-	33.82	./lib/Buckets/MapSeqs.i.dfy
-	18.41	./lib/Base/Multisets.i.dfy
-	12.79	./lib/Base/Message.i.dfy
-	9.14	./lib/Base/Maps.i.dfy
-	5.42	./lib/Lang/LinearSequence.s.dfy
-	3.33	./lib/Lang/System/NativeArrays.s.dfy
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	3.25	./lib/Base/KeyType.s.dfy
+	246.67	./lib/Base/total_order.i.dfy
+	39.64	./lib/Base/Sequences.i.dfy
+	34.75	./lib/Buckets/MapSeqs.i.dfy
+	20.21	./lib/Base/Multisets.i.dfy
+	16.5	./lib/Lang/LinearSequence.i.dfy
+	13.12	./lib/Base/Message.i.dfy
+	9.54	./lib/Base/Maps.i.dfy
+	5.35	./lib/Lang/LinearSequence.s.dfy
+	3.45	./lib/Lang/NativeTypes.s.dfy
+	3.21	./lib/Base/KeyType.s.dfy

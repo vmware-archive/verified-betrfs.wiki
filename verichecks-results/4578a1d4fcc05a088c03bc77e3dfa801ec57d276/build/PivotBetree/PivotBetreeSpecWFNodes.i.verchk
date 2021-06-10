@@ -1,4 +1,28 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 52 verified, 0 errors
-78.81user 1.81system 0:37.16elapsed 216%CPU (0avgtext+0avgdata 897168maxresident)k
-0inputs+0outputs (0major+364627minor)pagefaults 0swaps
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(334,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesWFNodes)
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(379,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesInvNodes)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(521,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.InvApplyRepivot)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(564,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.BucketInsertMaps)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(610,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidInsertWritesInvNodes)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(651,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecWFNodes.__default.ValidGrowWritesInvNodes)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(664,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidCloneWritesWFNodes)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(672,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecWFNodes.__default.ValidCloneWritesInvNodes)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(700,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidStepWritesWFNodes)
+
+Dafny program verifier finished with 44 verified, 0 errors, 9 inconclusives
+Command exited with non-zero status 4
+157.96user 2.80system 1:00.28elapsed 266%CPU (0avgtext+0avgdata 1092928maxresident)k
+0inputs+0outputs (0major+697849minor)pagefaults 0swaps

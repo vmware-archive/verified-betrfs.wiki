@@ -1,4 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(959,11): Verification out of resource (CheckWellformed$$PivotBetreeSpec.__default.CloneNewRoot)
 
-Dafny program verifier finished with 57 verified, 0 errors
-68.24user 1.44system 0:29.05elapsed 239%CPU (0avgtext+0avgdata 835928maxresident)k
-0inputs+0outputs (0major+297780minor)pagefaults 0swaps
+Dafny program verifier finished with 72 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+138.29user 2.56system 0:54.55elapsed 258%CPU (0avgtext+0avgdata 936616maxresident)k
+0inputs+0outputs (0major+429630minor)pagefaults 0swaps

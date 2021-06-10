@@ -1,31 +1,56 @@
 Overall: Fail
 
 Files failing with verification error
-	./lib/DataStructures/LinearDList.i.dfy
+	./Betree/Graph.i.dfy
+	./lib/Base/Arrays.i.dfy
+	./lib/Base/Multisets.i.dfy
+	./lib/Checksums/BitLemmas.i.dfy
+	./lib/Marshalling/GenericMarshalling.i.dfy
+
+Files failing with untrusted file contains assumptions
+	./lib/Buckets/TranslationImpl.i.dfy
 
 Files failing with exceeded rlimit
-	./Betree/Graph.i.dfy
+	./Betree/BetreeInv.i.dfy
 	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./Impl/CloneModel.i.dfy
 	./Impl/DeallocImpl.i.dfy
 	./Impl/EvictImpl.i.dfy
+	./Impl/FlushImpl.i.dfy
+	./Impl/FlushModel.i.dfy
 	./Impl/FlushPolicyModel.i.dfy
 	./Impl/GrowImpl.i.dfy
 	./Impl/IOImpl.i.dfy
+	./Impl/LeafImpl.i.dfy
+	./Impl/MarshallingImpl.i.dfy
+	./Impl/NodeImpl.i.dfy
+	./Impl/QueryImpl.i.dfy
+	./Impl/SplitImpl.i.dfy
+	./Impl/SplitModel.i.dfy
+	./Impl/SuccImpl.i.dfy
+	./Impl/SuccModel.i.dfy
 	./Impl/SyncImpl.i.dfy
+	./PivotBetree/PivotBetree.i.dfy
+	./PivotBetree/PivotBetreeSpec.i.dfy
 	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	./lib/Base/BitsetLemmas.i.dfy
+	./lib/Buckets/BucketImpl.i.dfy
 	./lib/Buckets/LKMBPKVOps.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+	./lib/Buckets/TranslationLib.i.dfy
 	./lib/Checksums/CRC32CArrayImpl.i.dfy
 
-Total build time: 8185 seconds
+Total build time: 10058 seconds
 
 Slowest files:
-	397.09	./Impl/IndirectionTable.i.dfy
-	319.13	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	254.91	./Betree/BetreeInv.i.dfy
-	241.29	./Impl/CommitterImpl.i.dfy
-	225.78	./lib/Base/BitsetLemmas.i.dfy
-	213.02	./Impl/BookkeepingModel.i.dfy
-	198.12	./lib/Base/total_order.i.dfy
-	197.07	./Impl/MarshallingImpl.i.dfy
-	185.9	./lib/Buckets/PackedKV.i.dfy
-	166.12	./Impl/IOImpl.i.dfy
+	665.22	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	400.78	./Impl/IndirectionTable.i.dfy
+	258.94	./Impl/CommitterImpl.i.dfy
+	254.12	./Betree/BetreeInv.i.dfy
+	253.98	./lib/Base/BitsetLemmas.i.dfy
+	250.06	./Impl/MarshallingImpl.i.dfy
+	246.67	./lib/Base/total_order.i.dfy
+	239.3	./Impl/BookkeepingModel.i.dfy
+	197.39	./Impl/CoordinationImpl.i.dfy
+	190.62	./Impl/IOImpl.i.dfy

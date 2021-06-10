@@ -1,5 +1,5 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1114,10): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1132,10): Warning: /!\ No terms found to trigger on.
@@ -7,9 +7,11 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(55,13): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1784,12): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SyncImpl.i.dfy(378,9): Verification out of resource (Impl$$SyncImpl.__default.TryToWriteBlock)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 15 verified, 0 errors, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SyncImpl.i.dfy(378,9): Verification inconclusive (Impl$$SyncImpl.__default.TryToWriteBlock)
+
+Dafny program verifier finished with 15 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-129.97user 2.53system 1:00.91elapsed 217%CPU (0avgtext+0avgdata 1985360maxresident)k
-0inputs+0outputs (0major+693524minor)pagefaults 0swaps
+150.97user 2.71system 1:12.65elapsed 211%CPU (0avgtext+0avgdata 1904972maxresident)k
+0inputs+0outputs (0major+698361minor)pagefaults 0swaps

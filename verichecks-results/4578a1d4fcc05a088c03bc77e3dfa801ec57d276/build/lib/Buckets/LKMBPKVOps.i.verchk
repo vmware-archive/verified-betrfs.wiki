@@ -1,9 +1,6 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(41,8): Verification out of resource (Impl$$LKMBPKVOps.__default.IsKeyMessageTreeInheritance)
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification out of resource (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
 
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification inconclusive (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
-
-Dafny program verifier finished with 26 verified, 0 errors, 1 inconclusive, 1 out of resource
+Dafny program verifier finished with 27 verified, 0 errors, 1 out of resource
 Command exited with non-zero status 4
-82.45user 1.21system 0:35.06elapsed 238%CPU (0avgtext+0avgdata 817988maxresident)k
-0inputs+0outputs (0major+321849minor)pagefaults 0swaps
+76.80user 1.32system 0:34.96elapsed 223%CPU (0avgtext+0avgdata 912628maxresident)k
+0inputs+0outputs (0major+321539minor)pagefaults 0swaps

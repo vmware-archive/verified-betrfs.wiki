@@ -1,16 +1,4 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(249,4): Error: A postcondition might not hold on this return path.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(245,25): Related location: This is the postcondition that might not hold.
-Execution trace:
-    (0,0): anon0
-    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(252,19): anon39_Else
-    (0,0): anon2
-    (0,0): anon40_Then
-    (0,0): anon5
-    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(264,53): anon41_Else
-    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(266,53): anon47_Else
-    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(268,43): anon53_Else
 
-Dafny program verifier finished with 22 verified, 1 error
-Command exited with non-zero status 4
-35.80user 0.58system 0:17.33elapsed 209%CPU (0avgtext+0avgdata 215132maxresident)k
-0inputs+0outputs (0major+96214minor)pagefaults 0swaps
+Dafny program verifier finished with 23 verified, 0 errors
+31.14user 0.45system 0:16.48elapsed 191%CPU (0avgtext+0avgdata 215796maxresident)k
+0inputs+0outputs (0major+91087minor)pagefaults 0swaps

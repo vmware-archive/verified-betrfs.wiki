@@ -1,9 +1,7 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(166,8): Verification inconclusive (Impl$$FlushPolicyModel.__default.getActionToSplitValidAction)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(166,8): Verification out of resource (Impl$$FlushPolicyModel.__default.getActionToSplitValidAction)
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(196,8): Verification out of resource (Impl$$FlushPolicyModel.__default.getActionToFlushValidAction)
 
-Dafny program verifier finished with 6 verified, 0 errors, 1 inconclusive, 1 out of resource
+Dafny program verifier finished with 6 verified, 0 errors, 2 out of resource
 Command exited with non-zero status 4
-103.26user 1.83system 1:08.08elapsed 154%CPU (0avgtext+0avgdata 1507276maxresident)k
-0inputs+0outputs (0major+546001minor)pagefaults 0swaps
+110.81user 2.07system 1:05.34elapsed 172%CPU (0avgtext+0avgdata 1628296maxresident)k
+0inputs+0outputs (0major+586080minor)pagefaults 0swaps

@@ -1,15 +1,18 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 474 seconds
+Files failing with exceeded rlimit
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 535 seconds
 
 Slowest files:
-	198.12	./lib/Base/total_order.i.dfy
-	98.21	./lib/Buckets/PackedStringArray.i.dfy
-	75.7	./lib/Base/total_order_impl.i.dfy
-	63.47	./lib/Base/Sequences.i.dfy
-	9.14	./lib/Base/Maps.i.dfy
-	5.42	./lib/Lang/LinearSequence.s.dfy
-	4.2	./lib/Lang/System/PackedInts.s.dfy
-	3.33	./lib/Lang/System/NativeArrays.s.dfy
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	2.59	./lib/Lang/LinearMaybe.s.dfy
+	246.67	./lib/Base/total_order.i.dfy
+	112.87	./lib/Buckets/PackedStringArray.i.dfy
+	80.51	./lib/Base/total_order_impl.i.dfy
+	39.64	./lib/Base/Sequences.i.dfy
+	16.5	./lib/Lang/LinearSequence.i.dfy
+	9.54	./lib/Base/Maps.i.dfy
+	5.35	./lib/Lang/LinearSequence.s.dfy
+	4.24	./lib/Lang/System/PackedInts.s.dfy
+	3.45	./lib/Lang/NativeTypes.s.dfy
+	3.08	./lib/Lang/System/NativeArrays.s.dfy

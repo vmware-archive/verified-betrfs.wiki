@@ -1,11 +1,17 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 77 seconds
+Files failing with verification error
+	./lib/Base/Arrays.i.dfy
+
+Total build time: 79 seconds
 
 Slowest files:
-	63.47	./lib/Base/Sequences.i.dfy
-	5.26	./lib/Base/Arrays.i.dfy
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	2.34	./lib/Base/mathematics.i.dfy
-	1.74	./lib/Base/Option.s.dfy
-	1.55	./lib/Base/SequencesLite.s.dfy
+	39.64	./lib/Base/Sequences.i.dfy
+	16.5	./lib/Lang/LinearSequence.i.dfy
+	6.6	./lib/Base/Arrays.i.dfy
+	5.35	./lib/Lang/LinearSequence.s.dfy
+	3.45	./lib/Lang/NativeTypes.s.dfy
+	2.64	./lib/Lang/LinearMaybe.s.dfy
+	2.39	./lib/Base/mathematics.i.dfy
+	1.69	./lib/Base/Option.s.dfy
+	1.48	./lib/Base/SequencesLite.s.dfy
