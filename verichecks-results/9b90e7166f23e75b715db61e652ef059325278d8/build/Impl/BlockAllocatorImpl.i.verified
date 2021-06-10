@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Base/BitsetLemmas.i.dfy
+
+Total build time: 307 seconds
+
+Slowest files:
+	251.57	./lib/Base/BitsetLemmas.i.dfy
+	9.67	./Impl/BlockAllocatorImpl.i.dfy
+	9.07	./lib/DataStructures/BitmapImpl.i.dfy
+	6.35	./PivotBetree/Bounds.i.dfy
+	6.02	./Impl/BlockAllocatorModel.i.dfy
+	4.96	./lib/DataStructures/BitmapModel.i.dfy
+	3.49	./lib/Lang/NativeTypes.s.dfy
+	3.18	./lib/Base/KeyType.s.dfy
+	3.11	./lib/Lang/System/NativeArrays.s.dfy
+	2.88	./lib/Base/LinearOption.i.dfy

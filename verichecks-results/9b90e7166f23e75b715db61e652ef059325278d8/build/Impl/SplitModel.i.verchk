@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SplitModel.i.dfy(243,33): Verification out of resource (Impl$$SplitModel.__default.doSplitCorrect)
+
+Dafny program verifier finished with 13 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+144.72user 3.03system 1:40.51elapsed 147%CPU (0avgtext+0avgdata 1994952maxresident)k
+0inputs+0outputs (0major+947160minor)pagefaults 0swaps

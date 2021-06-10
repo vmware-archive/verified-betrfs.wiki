@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneModel.i.dfy(66,8): Verification out of resource (Impl$$CloneModel.__default.doCloneCorrect)
+
+Dafny program verifier finished with 4 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+84.30user 1.81system 0:59.11elapsed 145%CPU (0avgtext+0avgdata 1383776maxresident)k
+0inputs+0outputs (0major+600564minor)pagefaults 0swaps

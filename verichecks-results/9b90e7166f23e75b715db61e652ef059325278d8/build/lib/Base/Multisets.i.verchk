@@ -1,0 +1,24 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(117,69): Error: value does not satisfy the subset constraints of 'A --> B' (possible cause: it may have read effects)
+Execution trace:
+    (0,0): anon0
+    (0,0): anon4_Then
+    (0,0): anon3
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(120,16): Error: A postcondition might not hold on this return path.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(117,35): Related location: This is the postcondition that might not hold.
+Execution trace:
+    (0,0): anon0
+    (0,0): anon16_Then
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(136,57): Error: value does not satisfy the subset constraints of 'A --> B' (possible cause: it may have read effects)
+Execution trace:
+    (0,0): anon0
+    (0,0): anon16_Else
+    (0,0): anon17_Then
+    (0,0): anon18_Then
+    (0,0): anon19_Then
+    (0,0): anon7
+    (0,0): anon23_Then
+
+Dafny program verifier finished with 35 verified, 3 errors
+Command exited with non-zero status 4
+20.28user 0.49system 0:08.52elapsed 243%CPU (0avgtext+0avgdata 320612maxresident)k
+0inputs+0outputs (0major+102120minor)pagefaults 0swaps

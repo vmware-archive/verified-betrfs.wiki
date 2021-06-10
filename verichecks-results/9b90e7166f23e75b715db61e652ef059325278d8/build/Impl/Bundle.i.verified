@@ -1,0 +1,57 @@
+Overall: Fail
+
+Files failing with verification error
+	./Impl/SuccModel.i.dfy
+	./lib/Base/Arrays.i.dfy
+	./lib/Base/Multisets.i.dfy
+	./lib/Checksums/BitLemmas.i.dfy
+
+Files failing with untrusted file contains assumptions
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/BetreeInv.i.dfy
+	./Betree/Betree_Refines_Map.i.dfy
+	./Betree/Graph.i.dfy
+	./BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	./Impl/CloneModel.i.dfy
+	./Impl/DeallocImpl.i.dfy
+	./Impl/EvictImpl.i.dfy
+	./Impl/FlushImpl.i.dfy
+	./Impl/FlushModel.i.dfy
+	./Impl/FlushPolicyModel.i.dfy
+	./Impl/GrowImpl.i.dfy
+	./Impl/IOImpl.i.dfy
+	./Impl/LeafImpl.i.dfy
+	./Impl/MarshallingImpl.i.dfy
+	./Impl/NodeImpl.i.dfy
+	./Impl/QueryImpl.i.dfy
+	./Impl/SplitImpl.i.dfy
+	./Impl/SplitModel.i.dfy
+	./Impl/SuccImpl.i.dfy
+	./Impl/SyncImpl.i.dfy
+	./PivotBetree/PivotBetree.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	./lib/Base/BitsetLemmas.i.dfy
+	./lib/Buckets/BucketImpl.i.dfy
+	./lib/Buckets/LKMBPKVOps.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+	./lib/Buckets/TranslationLib.i.dfy
+	./lib/Checksums/CRC32CArrayImpl.i.dfy
+
+Total build time: 18496 seconds
+
+Slowest files:
+	3190.97	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1489.43	./Betree/BetreeInv.i.dfy
+	1480.1	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	854.77	./BlockCacheSystem/BlockSystem.i.dfy
+	680.4	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	398.78	./Impl/IndirectionTable.i.dfy
+	254.77	./Impl/CommitterImpl.i.dfy
+	251.57	./lib/Base/BitsetLemmas.i.dfy
+	246.27	./BlockCacheSystem/JournalSystem.i.dfy
+	245.34	./lib/Base/total_order.i.dfy

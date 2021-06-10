@@ -1,0 +1,11 @@
+./lib/Checksums/BitLemmas.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/BitLemmas.i.dfy(281,8): Error: the calculation step between the previous line and this line might not hold
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon11_Then
+	
+	Dafny program verifier finished with 39 verified, 1 error
+	Command exited with non-zero status 4
+	14.72user 0.56system 0:07.79elapsed 196%CPU (0avgtext+0avgdata 200836maxresident)k
+	0inputs+0outputs (0major+62539minor)pagefaults 0swaps
+

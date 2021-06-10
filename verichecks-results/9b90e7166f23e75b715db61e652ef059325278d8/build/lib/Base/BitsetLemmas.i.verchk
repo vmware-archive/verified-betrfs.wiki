@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/BitsetLemmas.i.dfy(23,34): Verification out of resource (Impl$$BitsetLemmas.__default.bit__comp__ne__expanded)
+
+Dafny program verifier finished with 64 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+251.57user 0.51system 2:09.32elapsed 194%CPU (0avgtext+0avgdata 160692maxresident)k
+0inputs+0outputs (0major+68386minor)pagefaults 0swaps
