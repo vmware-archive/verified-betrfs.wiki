@@ -1,0 +1,27 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/DataStructures/LinearDList.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./Impl/IOImpl.i.dfy
+	./Impl/MarshallingImpl.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./lib/Buckets/LKMBPKVOps.i.dfy
+	./lib/Checksums/CRC32CArrayImpl.i.dfy
+
+Total build time: 6862 seconds
+
+Slowest files:
+	999.47	./Impl/MarshallingImpl.i.dfy
+	396.95	./Impl/IndirectionTable.i.dfy
+	321.69	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	249.42	./Betree/BetreeInv.i.dfy
+	227.25	./lib/Base/BitsetLemmas.i.dfy
+	210.3	./Impl/BookkeepingModel.i.dfy
+	198.54	./lib/Base/total_order.i.dfy
+	192.75	./lib/Buckets/PackedKV.i.dfy
+	163.39	./Impl/IOImpl.i.dfy
+	145.59	./Impl/CacheImpl.i.dfy

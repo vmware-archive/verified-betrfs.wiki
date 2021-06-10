@@ -1,0 +1,49 @@
+./lib/Buckets/LKMBPKVOps.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(41,8): Verification inconclusive (Impl$$LKMBPKVOps.__default.IsKeyMessageTreeInheritance)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification inconclusive (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(491,9): Verification inconclusive (Impl$$LKMBPKVOps.__default.FromPkv)
+	
+	Dafny program verifier finished with 25 verified, 0 errors, 3 inconclusives
+	Command exited with non-zero status 4
+	81.56user 1.34system 0:37.07elapsed 223%CPU (0avgtext+0avgdata 840992maxresident)k
+	0inputs+0outputs (0major+335116minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1065,8): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitChildrenConsistent)
+	
+	Dafny program verifier finished with 105 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	321.69user 4.67system 2:04.45elapsed 262%CPU (0avgtext+0avgdata 1156236maxresident)k
+	0inputs+0outputs (0major+1077222minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(78,8): Verification out of resource (Impl$$Graph.__default.AcyclicGraphImpliesSimplePath)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 17 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	74.99user 0.67system 1:05.19elapsed 116%CPU (0avgtext+0avgdata 233808maxresident)k
+	0inputs+0outputs (0major+175617minor)pagefaults 0swaps
+
+./lib/DataStructures/LinearDList.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(249,4): Error: A postcondition might not hold on this return path.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(245,25): Related location: This is the postcondition that might not hold.
+	Execution trace:
+	    (0,0): anon0
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(252,19): anon39_Else
+	    (0,0): anon2
+	    (0,0): anon40_Then
+	    (0,0): anon5
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(264,53): anon41_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(266,53): anon47_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/DataStructures/LinearDList.i.dfy(268,43): anon53_Else
+	
+	Dafny program verifier finished with 22 verified, 1 error
+	Command exited with non-zero status 4
+	35.12user 0.47system 0:16.29elapsed 218%CPU (0avgtext+0avgdata 213804maxresident)k
+	0inputs+0outputs (0major+95872minor)pagefaults 0swaps
+

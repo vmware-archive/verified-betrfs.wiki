@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy(60,8): Verification out of resource (Impl$$StatesViewPivotBetree__Refines__StatesViewMap.__default.RefinesNextStep)
+
+Dafny program verifier finished with 8 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+46.57user 0.97system 0:36.23elapsed 131%CPU (0avgtext+0avgdata 742656maxresident)k
+0inputs+0outputs (0major+278828minor)pagefaults 0swaps

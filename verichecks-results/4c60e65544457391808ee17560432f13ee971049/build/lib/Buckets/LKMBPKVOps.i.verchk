@@ -1,0 +1,12 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(41,8): Verification inconclusive (Impl$$LKMBPKVOps.__default.IsKeyMessageTreeInheritance)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification inconclusive (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(491,9): Verification inconclusive (Impl$$LKMBPKVOps.__default.FromPkv)
+
+Dafny program verifier finished with 25 verified, 0 errors, 3 inconclusives
+Command exited with non-zero status 4
+81.56user 1.34system 0:37.07elapsed 223%CPU (0avgtext+0avgdata 840992maxresident)k
+0inputs+0outputs (0major+335116minor)pagefaults 0swaps

@@ -1,0 +1,5 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/../BlockCacheSystem/../MapSpec/../lib/Base/Sequences.i.dfy(589,18): Warning: /!\ No terms found to trigger on.
+
+Dafny program verifier finished with 14 verified, 0 errors
+13.38user 0.37system 0:06.90elapsed 199%CPU (0avgtext+0avgdata 278884maxresident)k
+0inputs+0outputs (0major+86630minor)pagefaults 0swaps
