@@ -1,0 +1,9 @@
+Overall: Success
+
+Total build time: 20 seconds
+
+Slowest files:
+	6.74	./lib/Marshalling/Util.i.dfy
+	6.07	./lib/Math/Math.i.dfy
+	3.93	./lib/Math/Nonlinear.i.dfy
+	3.48	./lib/Lang/NativeTypes.s.dfy

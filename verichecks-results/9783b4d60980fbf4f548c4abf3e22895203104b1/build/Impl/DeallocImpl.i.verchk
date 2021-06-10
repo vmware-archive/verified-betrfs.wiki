@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/DeallocImpl.i.dfy(29,9): Verification out of resource (Impl$$DeallocImpl.__default.Dealloc)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+69.54user 1.61system 0:52.72elapsed 134%CPU (0avgtext+0avgdata 1286892maxresident)k
+0inputs+0outputs (0major+466123minor)pagefaults 0swaps
