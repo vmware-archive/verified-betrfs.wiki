@@ -1,26 +1,3 @@
-./lib/Buckets/LKMBPKVOps.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification out of resource (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
-	
-	Dafny program verifier finished with 27 verified, 0 errors, 1 out of resource
-	Command exited with non-zero status 4
-	76.95user 1.36system 0:35.26elapsed 222%CPU (0avgtext+0avgdata 853460maxresident)k
-	0inputs+0outputs (0major+304284minor)pagefaults 0swaps
-
-./lib/Base/Arrays.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,4): Error: A postcondition might not hold on this return path.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(27,28): Related location: This is the postcondition that might not hold.
-	Execution trace:
-	    (0,0): anon0
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,5): anon23_LoopHead
-	    (0,0): anon23_LoopBody
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,5): anon24_Else
-	    (0,0): anon35_Then
-	
-	Dafny program verifier finished with 5 verified, 1 error
-	Command exited with non-zero status 4
-	6.57user 0.18system 0:04.37elapsed 154%CPU (0avgtext+0avgdata 172656maxresident)k
-	0inputs+0outputs (0major+52749minor)pagefaults 0swaps
-
 ./lib/Buckets/PackedStringArray.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
@@ -31,32 +8,16 @@
 	
 	Dafny program verifier finished with 96 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	114.02user 1.73system 0:49.17elapsed 235%CPU (0avgtext+0avgdata 540592maxresident)k
-	0inputs+0outputs (0major+245364minor)pagefaults 0swaps
+	113.88user 1.92system 0:48.43elapsed 239%CPU (0avgtext+0avgdata 528456maxresident)k
+	0inputs+0outputs (0major+272314minor)pagefaults 0swaps
 
-./lib/Base/Multisets.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(117,69): Error: value does not satisfy the subset constraints of 'A --> B' (possible cause: it may have read effects)
-	Execution trace:
-	    (0,0): anon0
-	    (0,0): anon4_Then
-	    (0,0): anon3
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(120,16): Error: A postcondition might not hold on this return path.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(117,35): Related location: This is the postcondition that might not hold.
-	Execution trace:
-	    (0,0): anon0
-	    (0,0): anon16_Then
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(136,57): Error: value does not satisfy the subset constraints of 'A --> B' (possible cause: it may have read effects)
-	Execution trace:
-	    (0,0): anon0
-	    (0,0): anon16_Else
-	    (0,0): anon17_Then
-	    (0,0): anon18_Then
-	    (0,0): anon19_Then
-	    (0,0): anon7
-	    (0,0): anon23_Then
+./lib/Buckets/LKMBPKVOps.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 	
-	Dafny program verifier finished with 35 verified, 3 errors
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification inconclusive (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	
+	Dafny program verifier finished with 27 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	20.64user 0.60system 0:08.41elapsed 252%CPU (0avgtext+0avgdata 285712maxresident)k
-	0inputs+0outputs (0major+94518minor)pagefaults 0swaps
+	81.61user 1.42system 0:37.15elapsed 223%CPU (0avgtext+0avgdata 837700maxresident)k
+	0inputs+0outputs (0major+319233minor)pagefaults 0swaps
 

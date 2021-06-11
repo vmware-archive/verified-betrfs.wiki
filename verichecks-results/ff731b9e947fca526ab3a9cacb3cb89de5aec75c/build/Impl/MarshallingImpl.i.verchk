@@ -7,12 +7,9 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(55,13): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1784,12): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(635,27): Verification out of resource (Impl$$MarshallingImpl.__default.nodeToVal)
 
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(635,27): Verification inconclusive (Impl$$MarshallingImpl.__default.nodeToVal)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(810,9): Verification inconclusive (CheckWellformed$$MarshallingImpl.__default.MarshallCheckedSectorIndirectionTable)
-
-Dafny program verifier finished with 51 verified, 0 errors, 2 inconclusives
+Dafny program verifier finished with 52 verified, 0 errors, 1 out of resource
 Command exited with non-zero status 4
-243.49user 4.43system 1:24.85elapsed 292%CPU (0avgtext+0avgdata 2265676maxresident)k
-0inputs+0outputs (0major+965675minor)pagefaults 0swaps
+251.58user 4.21system 1:29.08elapsed 287%CPU (0avgtext+0avgdata 2086880maxresident)k
+0inputs+0outputs (0major+931168minor)pagefaults 0swaps

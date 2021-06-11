@@ -1,6 +1,8 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/NodeImpl.i.dfy(547,18): Verification out of resource (Impl$$NodeImpl.Node.CloneNewRoot)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 34 verified, 0 errors, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/NodeImpl.i.dfy(547,18): Verification inconclusive (Impl$$NodeImpl.Node.CloneNewRoot)
+
+Dafny program verifier finished with 34 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-144.99user 2.66system 1:18.29elapsed 188%CPU (0avgtext+0avgdata 1285728maxresident)k
-0inputs+0outputs (0major+630923minor)pagefaults 0swaps
+140.56user 2.50system 1:17.81elapsed 183%CPU (0avgtext+0avgdata 1257716maxresident)k
+0inputs+0outputs (0major+629124minor)pagefaults 0swaps

@@ -68,7 +68,7 @@ build/deps: lib/Marshalling/Maps.i.dfy
 # deps from lib/Math/Nonlinear.i.dfy (via lib/Buckets/PackedKV.i.dfy:7)
 build/deps: lib/Math/Nonlinear.i.dfy
 
-# deps from Splinter/Allocation.i.dfy (via Splinter/CacheIfc.i.dfy:5)
+# deps from Splinter/Allocation.i.dfy (via Splinter/MsgSeq.i.dfy:7)
 build/Splinter/Allocation.i.dummydep: build/Splinter/DiskTypes.s.dummydep
 build/Splinter/Allocation.i.synchk: build/Splinter/DiskTypes.s.dummydep
 build/Splinter/Allocation.i.verchk: build/Splinter/DiskTypes.s.dummydep
@@ -416,7 +416,7 @@ build/PivotBetree/Bounds.i.syntax: build/lib/Base/KeyType.s.synchk
 build/PivotBetree/Bounds.i.lcreport: build/lib/Base/KeyType.s.lc
 build/deps: PivotBetree/Bounds.i.dfy
 
-# deps from Splinter/CacheIfc.i.dfy (via Splinter/CacheLemmas.i.dfy:1)
+# deps from Splinter/CacheIfc.i.dfy (via Splinter/MarshalledSnapshot.i.dfy:7)
 build/Splinter/CacheIfc.i.dummydep: build/lib/Base/Option.s.dummydep
 build/Splinter/CacheIfc.i.synchk: build/lib/Base/Option.s.dummydep
 build/Splinter/CacheIfc.i.verchk: build/lib/Base/Option.s.dummydep
@@ -887,7 +887,7 @@ build/MapSpec/UIStateMachine.s.syntax: build/MapSpec/UI.s.synchk
 build/MapSpec/UIStateMachine.s.lcreport: build/MapSpec/UI.s.lc
 build/deps: MapSpec/UIStateMachine.s.dfy
 
-# deps from Splinter/CacheLemmas.i.dfy (via Splinter/RefinementProof.i.dfy:6)
+# deps from Splinter/CacheLemmas.i.dfy (via Splinter/JournalInterp.i.dfy:5)
 build/Splinter/CacheLemmas.i.dummydep: build/Splinter/CacheIfc.i.dummydep
 build/Splinter/CacheLemmas.i.synchk: build/Splinter/CacheIfc.i.dummydep
 build/Splinter/CacheLemmas.i.verchk: build/Splinter/CacheIfc.i.dummydep
@@ -6912,21 +6912,6 @@ build/Splinter/RefinementProof.i.cpp: build/Splinter/SplinterTreeInvariants.i.o
 build/Splinter/RefinementProof.i.verified: build/Splinter/SplinterTreeInvariants.i.verchk
 build/Splinter/RefinementProof.i.syntax: build/Splinter/SplinterTreeInvariants.i.synchk
 build/Splinter/RefinementProof.i.lcreport: build/Splinter/SplinterTreeInvariants.i.lc
-build/Splinter/RefinementProof.i.dummydep: build/Splinter/CacheLemmas.i.dummydep
-build/Splinter/RefinementProof.i.synchk: build/Splinter/CacheLemmas.i.dummydep
-build/Splinter/RefinementProof.i.verchk: build/Splinter/CacheLemmas.i.dummydep
-build/Splinter/RefinementProof.i.cs: build/Splinter/CacheLemmas.i.dummydep
-build/Splinter/RefinementProof.i.lc: build/Splinter/CacheLemmas.i.dummydep
-build/Splinter/RefinementProof.i.cpp: build/Splinter/CacheLemmas.i.cpp
-build/Splinter/RefinementProof.i.verified: build/Splinter/CacheLemmas.i.verified
-build/Splinter/RefinementProof.i.syntax: build/Splinter/CacheLemmas.i.syntax
-build/Splinter/RefinementProof.i.okay: build/Splinter/CacheLemmas.i.okay
-build/Splinter/RefinementProof.i.lcreport: build/Splinter/CacheLemmas.i.lcreport
-build/Splinter/RefinementProof.i.o: build/Splinter/CacheLemmas.i.o
-build/Splinter/RefinementProof.i.cpp: build/Splinter/CacheLemmas.i.o
-build/Splinter/RefinementProof.i.verified: build/Splinter/CacheLemmas.i.verchk
-build/Splinter/RefinementProof.i.syntax: build/Splinter/CacheLemmas.i.synchk
-build/Splinter/RefinementProof.i.lcreport: build/Splinter/CacheLemmas.i.lc
 build/deps: Splinter/RefinementProof.i.dfy
 
 # deps from Versions/CompositeView_Refines_ThreeStateVersionedMap.i.dfy (via BlockCacheSystem/BetreeJournalSystem_Refines_ThreeStateVersionedMap.i.dfy:5)

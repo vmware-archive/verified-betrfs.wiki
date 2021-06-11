@@ -1,10 +1,38 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(334,8): Verification out of resource (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesWFNodes)
 Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(379,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesInvNodes)
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(672,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecWFNodes.__default.ValidCloneWritesInvNodes)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(254,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidSplitWritesWFNodes)
+Prover error: Invalid PING response from the prover: unsat
 
-Dafny program verifier finished with 50 verified, 0 errors, 2 inconclusives, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(334,8): Verification out of resource (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesWFNodes)
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(379,8): Verification out of resource (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesInvNodes)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(437,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.bucket__msgs__in__seq)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(449,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.bucket__msgs__equiv)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(462,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.bucket__keys__in__seq)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(486,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecWFNodes.__default.SplitMaps)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(521,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.InvApplyRepivot)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(564,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecWFNodes.__default.BucketInsertMaps)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(574,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidInsertWritesWFNodes)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(637,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidGrowWritesWFNodes)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(664,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidCloneWritesWFNodes)
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(700,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecWFNodes.__default.ValidStepWritesWFNodes)
+
+Dafny program verifier finished with 40 verified, 0 errors, 11 inconclusives, 2 out of resource
 Command exited with non-zero status 4
-157.59user 2.74system 0:59.87elapsed 267%CPU (0avgtext+0avgdata 1036572maxresident)k
-0inputs+0outputs (0major+680269minor)pagefaults 0swaps
+165.51user 2.93system 1:03.60elapsed 264%CPU (0avgtext+0avgdata 1089184maxresident)k
+0inputs+0outputs (0major+720577minor)pagefaults 0swaps

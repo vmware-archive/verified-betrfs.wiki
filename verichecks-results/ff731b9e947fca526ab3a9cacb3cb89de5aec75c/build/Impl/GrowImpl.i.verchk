@@ -1,8 +1,6 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/GrowImpl.i.dfy(32,9): Verification out of resource (Impl$$GrowImpl.__default.doGrow)
 
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/GrowImpl.i.dfy(32,9): Verification inconclusive (Impl$$GrowImpl.__default.doGrow)
-
-Dafny program verifier finished with 3 verified, 0 errors, 1 inconclusive
+Dafny program verifier finished with 3 verified, 0 errors, 1 out of resource
 Command exited with non-zero status 4
-75.05user 1.68system 0:56.41elapsed 136%CPU (0avgtext+0avgdata 1389692maxresident)k
-0inputs+0outputs (0major+501710minor)pagefaults 0swaps
+77.85user 1.73system 0:59.95elapsed 132%CPU (0avgtext+0avgdata 1374608maxresident)k
+0inputs+0outputs (0major+495621minor)pagefaults 0swaps

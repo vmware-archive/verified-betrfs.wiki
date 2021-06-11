@@ -1,21 +1,18 @@
 Overall: Fail
 
-Files failing with verification error
-	./lib/Base/Multisets.i.dfy
-
 Files failing with exceeded rlimit
 	./lib/Buckets/TranslationLib.i.dfy
 
 Total build time: 984 seconds
 
 Slowest files:
-	246.25	./lib/Base/total_order.i.dfy
-	133.55	./lib/Buckets/TranslationLib.i.dfy
-	113.22	./Impl/BucketGeneratorModel.i.dfy
-	79.78	./lib/Base/total_order_impl.i.dfy
-	75.89	./lib/Buckets/BucketsLib.i.dfy
-	47.66	./lib/Buckets/BoundedPivotsLib.i.dfy
-	45.71	./Impl/BucketSuccessorLoopModel.i.dfy
-	40.86	./Impl/BucketIteratorModel.i.dfy
-	40.07	./lib/Base/Sequences.i.dfy
-	35.14	./lib/Buckets/MapSeqs.i.dfy
+	248.0	./lib/Base/total_order.i.dfy
+	129.1	./lib/Buckets/TranslationLib.i.dfy
+	117.11	./Impl/BucketGeneratorModel.i.dfy
+	80.88	./lib/Base/total_order_impl.i.dfy
+	77.81	./lib/Buckets/BucketsLib.i.dfy
+	47.42	./lib/Buckets/BoundedPivotsLib.i.dfy
+	41.71	./Impl/BucketSuccessorLoopModel.i.dfy
+	41.38	./Impl/BucketIteratorModel.i.dfy
+	40.17	./lib/Base/Sequences.i.dfy
+	35.11	./lib/Buckets/MapSeqs.i.dfy

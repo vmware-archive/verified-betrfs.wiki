@@ -8,6 +8,6 @@
 	
 	Dafny program verifier finished with 96 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	114.02user 1.73system 0:49.17elapsed 235%CPU (0avgtext+0avgdata 540592maxresident)k
-	0inputs+0outputs (0major+245364minor)pagefaults 0swaps
+	113.88user 1.92system 0:48.43elapsed 239%CPU (0avgtext+0avgdata 528456maxresident)k
+	0inputs+0outputs (0major+272314minor)pagefaults 0swaps
 

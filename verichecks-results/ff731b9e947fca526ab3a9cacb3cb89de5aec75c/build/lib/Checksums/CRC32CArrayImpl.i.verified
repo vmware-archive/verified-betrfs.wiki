@@ -1,21 +1,18 @@
 Overall: Fail
 
-Files failing with verification error
-	./lib/Checksums/BitLemmas.i.dfy
-
 Files failing with exceeded rlimit
 	./lib/Checksums/CRC32CArrayImpl.i.dfy
 
-Total build time: 150 seconds
+Total build time: 153 seconds
 
 Slowest files:
-	27.0	./lib/Checksums/CRC32C_Lemmas.i.dfy
-	25.69	./lib/Checksums/F2_X_Lemmas.i.dfy
-	20.5	./lib/Checksums/CRC32CArrayImpl.i.dfy
-	14.82	./lib/Checksums/BitLemmas.i.dfy
-	10.98	./lib/Checksums/CRC32C_Lut.i.dfy
-	6.54	./lib/Lang/System/F2_X.s.dfy
-	5.84	./lib/Math/Math.i.dfy
-	5.39	./lib/Lang/LinearSequence.s.dfy
-	4.22	./lib/Lang/System/PackedInts.s.dfy
-	3.74	./lib/Math/Nonlinear.i.dfy
+	27.03	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.47	./lib/Checksums/F2_X_Lemmas.i.dfy
+	21.06	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	14.41	./lib/Checksums/BitLemmas.i.dfy
+	13.06	./lib/Checksums/CRC32C_Lut.i.dfy
+	6.25	./lib/Lang/System/F2_X.s.dfy
+	5.67	./lib/Math/Math.i.dfy
+	5.55	./lib/Lang/LinearSequence.s.dfy
+	4.26	./lib/Lang/System/PackedInts.s.dfy
+	3.94	./lib/Math/Nonlinear.i.dfy

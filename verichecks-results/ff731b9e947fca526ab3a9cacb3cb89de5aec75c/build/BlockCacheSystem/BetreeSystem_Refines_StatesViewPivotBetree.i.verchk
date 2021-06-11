@@ -1,6 +1,8 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(75,33): Verification out of resource (Impl$$BetreeSystem__Refines__StatesViewPivotBetree.__default.BlockCacheMoveStepRefines)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
-Dafny program verifier finished with 12 verified, 0 errors, 1 out of resource
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(75,33): Verification inconclusive (Impl$$BetreeSystem__Refines__StatesViewPivotBetree.__default.BlockCacheMoveStepRefines)
+
+Dafny program verifier finished with 12 verified, 0 errors, 1 inconclusive
 Command exited with non-zero status 4
-97.75user 1.72system 1:05.74elapsed 151%CPU (0avgtext+0avgdata 1127784maxresident)k
-0inputs+0outputs (0major+464584minor)pagefaults 0swaps
+101.54user 1.62system 1:09.23elapsed 149%CPU (0avgtext+0avgdata 1104296maxresident)k
+0inputs+0outputs (0major+450038minor)pagefaults 0swaps

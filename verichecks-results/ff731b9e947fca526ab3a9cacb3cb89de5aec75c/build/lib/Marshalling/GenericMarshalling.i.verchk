@@ -1,24 +1,7 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Marshalling/../Base/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Marshalling/../Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Marshalling/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Marshalling/GenericMarshalling.i.dfy(2094,46): Error: assertion violation
-Execution trace:
-    (0,0): anon0
-    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Marshalling/GenericMarshalling.i.dfy(2081,5): anon9_Else
-    (0,0): anon10_Then
-    (0,0): anon5
-    (0,0): anon11_Then
-    (0,0): anon7
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Marshalling/GenericMarshalling.i.dfy(2095,32): Error: assertion violation
-Execution trace:
-    (0,0): anon0
-    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Marshalling/GenericMarshalling.i.dfy(2081,5): anon9_Else
-    (0,0): anon10_Then
-    (0,0): anon5
-    (0,0): anon11_Then
-    (0,0): anon7
 
-Dafny program verifier finished with 135 verified, 2 errors
-Command exited with non-zero status 4
-88.21user 1.55system 0:31.11elapsed 288%CPU (0avgtext+0avgdata 487172maxresident)k
-0inputs+0outputs (0major+172152minor)pagefaults 0swaps
+Dafny program verifier finished with 136 verified, 0 errors
+88.79user 1.80system 0:31.74elapsed 285%CPU (0avgtext+0avgdata 477188maxresident)k
+0inputs+0outputs (0major+203139minor)pagefaults 0swaps

@@ -1,13 +1,4 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,4): Error: A postcondition might not hold on this return path.
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(27,28): Related location: This is the postcondition that might not hold.
-Execution trace:
-    (0,0): anon0
-    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,5): anon23_LoopHead
-    (0,0): anon23_LoopBody
-    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,5): anon24_Else
-    (0,0): anon35_Then
 
-Dafny program verifier finished with 5 verified, 1 error
-Command exited with non-zero status 4
-6.57user 0.18system 0:04.37elapsed 154%CPU (0avgtext+0avgdata 172656maxresident)k
-0inputs+0outputs (0major+52749minor)pagefaults 0swaps
+Dafny program verifier finished with 6 verified, 0 errors
+6.73user 0.24system 0:04.36elapsed 159%CPU (0avgtext+0avgdata 171612maxresident)k
+0inputs+0outputs (0major+52129minor)pagefaults 0swaps

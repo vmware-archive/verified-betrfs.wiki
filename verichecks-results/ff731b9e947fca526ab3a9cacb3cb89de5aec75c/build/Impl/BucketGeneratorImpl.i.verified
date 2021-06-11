@@ -1,9 +1,5 @@
 Overall: Fail
 
-Files failing with verification error
-	./lib/Base/Arrays.i.dfy
-	./lib/Base/Multisets.i.dfy
-
 Files failing with untrusted file contains assumptions
 	./lib/Buckets/TranslationImpl.i.dfy
 
@@ -13,16 +9,16 @@ Files failing with exceeded rlimit
 	./lib/Buckets/PackedStringArray.i.dfy
 	./lib/Buckets/TranslationLib.i.dfy
 
-Total build time: 2214 seconds
+Total build time: 2246 seconds
 
 Slowest files:
-	246.25	./lib/Base/total_order.i.dfy
-	194.09	./lib/Buckets/PackedKV.i.dfy
-	146.01	./lib/Buckets/BucketImpl.i.dfy
-	133.55	./lib/Buckets/TranslationLib.i.dfy
-	131.29	./lib/DataStructures/BtreeModel.i.dfy
-	131.23	./lib/Buckets/BucketFlushModel.i.dfy
-	130.16	./lib/Buckets/TranslationImpl.i.dfy
-	114.02	./lib/Buckets/PackedStringArray.i.dfy
-	113.22	./Impl/BucketGeneratorModel.i.dfy
-	98.93	./lib/DataStructures/KMBtree.i.dfy
+	248.0	./lib/Base/total_order.i.dfy
+	179.22	./lib/Buckets/PackedKV.i.dfy
+	161.06	./lib/Buckets/BucketImpl.i.dfy
+	141.6	./lib/Buckets/BucketFlushModel.i.dfy
+	136.51	./lib/Buckets/TranslationImpl.i.dfy
+	136.01	./lib/DataStructures/BtreeModel.i.dfy
+	129.1	./lib/Buckets/TranslationLib.i.dfy
+	117.11	./Impl/BucketGeneratorModel.i.dfy
+	113.88	./lib/Buckets/PackedStringArray.i.dfy
+	98.72	./lib/DataStructures/KMBtree.i.dfy

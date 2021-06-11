@@ -1,21 +1,18 @@
 Overall: Fail
 
-Files failing with verification error
-	./lib/Checksums/BitLemmas.i.dfy
-
 Files failing with exceeded rlimit
 	./lib/Checksums/CRC32CArrayImpl.i.dfy
 
-Total build time: 371 seconds
+Total build time: 375 seconds
 
 Slowest files:
-	44.44	./Impl/JournalistMarshallingModel.i.dfy
-	40.07	./lib/Base/Sequences.i.dfy
-	27.0	./lib/Checksums/CRC32C_Lemmas.i.dfy
-	25.69	./lib/Checksums/F2_X_Lemmas.i.dfy
-	20.5	./lib/Checksums/CRC32CArrayImpl.i.dfy
-	18.11	./BlockCacheSystem/JournalRange.i.dfy
-	16.61	./lib/Lang/LinearSequence.i.dfy
-	15.83	./Impl/JournalistMarshallingImpl.i.dfy
-	14.82	./lib/Checksums/BitLemmas.i.dfy
-	14.58	./ByteBlockCacheSystem/JournalBytes.i.dfy
+	44.68	./Impl/JournalistMarshallingModel.i.dfy
+	40.17	./lib/Base/Sequences.i.dfy
+	27.03	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.47	./lib/Checksums/F2_X_Lemmas.i.dfy
+	21.06	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	18.1	./BlockCacheSystem/JournalRange.i.dfy
+	16.55	./lib/Lang/LinearSequence.i.dfy
+	16.52	./Impl/JournalistMarshallingImpl.i.dfy
+	14.41	./lib/Checksums/BitLemmas.i.dfy
+	14.39	./ByteBlockCacheSystem/JournalBytes.i.dfy
