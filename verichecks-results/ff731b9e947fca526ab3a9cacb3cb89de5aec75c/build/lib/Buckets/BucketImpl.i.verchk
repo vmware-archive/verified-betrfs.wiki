@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/BucketImpl.i.dfy(954,18): Verification inconclusive (Impl$$BucketImpl.MutBucket.BucketListConcat3)
+
+Dafny program verifier finished with 70 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+146.01user 2.55system 0:52.36elapsed 283%CPU (0avgtext+0avgdata 1069988maxresident)k
+0inputs+0outputs (0major+494848minor)pagefaults 0swaps

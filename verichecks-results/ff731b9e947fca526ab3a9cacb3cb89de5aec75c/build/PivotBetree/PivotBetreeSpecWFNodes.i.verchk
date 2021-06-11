@@ -1,0 +1,10 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(334,8): Verification out of resource (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesWFNodes)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(379,8): Verification inconclusive (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesInvNodes)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(672,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecWFNodes.__default.ValidCloneWritesInvNodes)
+
+Dafny program verifier finished with 50 verified, 0 errors, 2 inconclusives, 1 out of resource
+Command exited with non-zero status 4
+157.59user 2.74system 0:59.87elapsed 267%CPU (0avgtext+0avgdata 1036572maxresident)k
+0inputs+0outputs (0major+680269minor)pagefaults 0swaps

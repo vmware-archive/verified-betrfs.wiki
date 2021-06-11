@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification inconclusive (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+
+Dafny program verifier finished with 138 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+3216.31user 41.73system 14:11.81elapsed 382%CPU (0avgtext+0avgdata 4657480maxresident)k
+0inputs+0outputs (0major+15820631minor)pagefaults 0swaps

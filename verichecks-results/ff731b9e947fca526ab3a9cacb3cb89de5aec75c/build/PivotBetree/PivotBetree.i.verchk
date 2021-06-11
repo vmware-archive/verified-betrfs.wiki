@@ -1,0 +1,15 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetree.i.dfy(125,8): Verification inconclusive (Impl$$PivotBetree.__default.OpRefines)
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetree.i.dfy(241,8): Verification inconclusive (Impl$$PivotBetree.__default.BetreeStepRefines)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetree.i.dfy(335,8): Verification inconclusive (CheckWellformed$$PivotBetree.__default.RefinesInit)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetree.i.dfy(347,8): Verification inconclusive (Impl$$PivotBetree.__default.RefinesNext)
+
+Dafny program verifier finished with 28 verified, 0 errors, 4 inconclusives
+Command exited with non-zero status 4
+104.12user 2.09system 0:48.51elapsed 218%CPU (0avgtext+0avgdata 949008maxresident)k
+0inputs+0outputs (0major+468168minor)pagefaults 0swaps

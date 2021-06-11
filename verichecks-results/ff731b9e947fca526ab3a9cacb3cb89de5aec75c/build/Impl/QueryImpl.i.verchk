@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/QueryImpl.i.dfy(45,36): Verification out of resource (Impl$$QueryImpl.__default.queryIterate)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+103.27user 1.95system 1:23.80elapsed 125%CPU (0avgtext+0avgdata 1414928maxresident)k
+0inputs+0outputs (0major+594002minor)pagefaults 0swaps

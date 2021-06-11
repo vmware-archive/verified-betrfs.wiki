@@ -1,0 +1,17 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Checksums/BitLemmas.i.dfy
+
+Total build time: 47 seconds
+
+Slowest files:
+	14.82	./lib/Checksums/BitLemmas.i.dfy
+	6.54	./lib/Lang/System/F2_X.s.dfy
+	5.84	./lib/Math/Math.i.dfy
+	4.22	./lib/Lang/System/PackedInts.s.dfy
+	3.74	./lib/Math/Nonlinear.i.dfy
+	3.7	./lib/Checksums/CRC32C.s.dfy
+	3.31	./lib/Lang/NativeTypes.s.dfy
+	2.97	./lib/Math/ModLemmas.i.dfy
+	2.76	./lib/Lang/System/Bits.s.dfy
