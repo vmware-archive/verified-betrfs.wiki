@@ -1,57 +1,3 @@
-./lib/Base/Arrays.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,4): Error: A postcondition might not hold on this return path.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(27,28): Related location: This is the postcondition that might not hold.
-	Execution trace:
-	    (0,0): anon0
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,5): anon23_LoopHead
-	    (0,0): anon23_LoopBody
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,5): anon24_Else
-	    (0,0): anon35_Then
-	
-	Dafny program verifier finished with 5 verified, 1 error
-	Command exited with non-zero status 4
-	6.76user 0.23system 0:04.49elapsed 155%CPU (0avgtext+0avgdata 172956maxresident)k
-	0inputs+0outputs (0major+52828minor)pagefaults 0swaps
-
-./lib/Buckets/BucketImpl.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/BucketImpl.i.dfy(954,18): Verification out of resource (Impl$$BucketImpl.MutBucket.BucketListConcat3)
-	
-	Dafny program verifier finished with 70 verified, 0 errors, 1 out of resource
-	Command exited with non-zero status 4
-	145.12user 2.83system 0:53.65elapsed 275%CPU (0avgtext+0avgdata 1112880maxresident)k
-	0inputs+0outputs (0major+539954minor)pagefaults 0swaps
-
-./lib/Buckets/TranslationLib.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(90,11): Verification out of resource (CheckWellformed$$TranslationLib.__default.SplitRightEdges)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(128,8): Verification out of resource (Impl$$TranslationLib.__default.WFConcatEdges)
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(768,8): Verification inconclusive (Impl$$TranslationLib.__default.TranslatePivotsEdgesPreserveTranslateKey)
-	
-	Dafny program verifier finished with 66 verified, 0 errors, 1 inconclusive, 2 out of resource
-	Command exited with non-zero status 4
-	128.52user 2.29system 0:50.36elapsed 259%CPU (0avgtext+0avgdata 654136maxresident)k
-	0inputs+0outputs (0major+469740minor)pagefaults 0swaps
-
-./lib/Buckets/TranslationImpl.i.dfy
-	
-	Dafny program verifier finished with 71 verified, 0 errors
-	133.36user 2.60system 0:52.67elapsed 258%CPU (0avgtext+0avgdata 1014700maxresident)k
-	0inputs+0outputs (0major+418515minor)pagefaults 0swaps
-
-./lib/Buckets/PackedStringArray.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedStringArray.i.dfy(525,34): Verification inconclusive (Impl$$PackedStringArray.__default.BinarySearchIndexOfFirstKeyGtePivot)
-	
-	Dafny program verifier finished with 96 verified, 0 errors, 1 inconclusive
-	Command exited with non-zero status 4
-	114.13user 1.97system 0:49.26elapsed 235%CPU (0avgtext+0avgdata 529080maxresident)k
-	0inputs+0outputs (0major+253653minor)pagefaults 0swaps
-
 ./lib/Base/Multisets.i.dfy
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(117,69): Error: value does not satisfy the subset constraints of 'A --> B' (possible cause: it may have read effects)
 	Execution trace:
@@ -75,14 +21,113 @@
 	
 	Dafny program verifier finished with 35 verified, 3 errors
 	Command exited with non-zero status 4
-	20.28user 0.49system 0:08.52elapsed 243%CPU (0avgtext+0avgdata 320612maxresident)k
-	0inputs+0outputs (0major+102120minor)pagefaults 0swaps
+	21.11user 0.62system 0:08.92elapsed 243%CPU (0avgtext+0avgdata 281260maxresident)k
+	0inputs+0outputs (0major+92021minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(81,47): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon19_Else
+	    (0,0): anon20_Then
+	    (0,0): anon21_Then
+	    (0,0): anon22_Else
+	    (0,0): anon24_Then
+	    (0,0): anon25_Then
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(90,11): Verification out of resource (CheckWellformed$$TranslationLib.__default.SplitRightEdges)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(128,8): Verification inconclusive (Impl$$TranslationLib.__default.WFConcatEdges)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(448,8): Verification inconclusive (Impl$$TranslationLib.__default.ComposePrefixSetCorrect)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(499,8): Verification inconclusive (Impl$$TranslationLib.__default.prefixIslcpright)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(524,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.PrefixLteProperties)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(609,8): Verification inconclusive (Impl$$TranslationLib.__default.KeyWithPrefixLt)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(657,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivotPairRangeProperty)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(768,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivotsEdgesPreserveTranslateKey)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(768,8): Verification inconclusive (Impl$$TranslationLib.__default.TranslatePivotsEdgesPreserveTranslateKey)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(833,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivotsSameRoute)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(862,22): Verification inconclusive (CheckWellformed$$TranslationLib.__default.WFTBucket)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(917,11): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslateBucket)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(943,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslateBucketSameMessage)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(982,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.SameLcpSubfix)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(982,8): Verification inconclusive (Impl$$TranslationLib.__default.SameLcpSubfix)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(1027,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.SameLcpLcprightSubfix)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(1054,8): Verification inconclusive (Impl$$TranslationLib.__default.SameLcpLcpSubfix)
+	
+	Dafny program verifier finished with 51 verified, 1 error, 16 inconclusives, 1 out of resource
+	Command exited with non-zero status 4
+	129.61user 2.19system 0:50.67elapsed 260%CPU (0avgtext+0avgdata 660264maxresident)k
+	0inputs+0outputs (0major+480048minor)pagefaults 0swaps
+
+./lib/Buckets/PackedStringArray.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedStringArray.i.dfy(525,34): Verification inconclusive (Impl$$PackedStringArray.__default.BinarySearchIndexOfFirstKeyGtePivot)
+	
+	Dafny program verifier finished with 96 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	115.81user 1.97system 0:51.12elapsed 230%CPU (0avgtext+0avgdata 527840maxresident)k
+	0inputs+0outputs (0major+279803minor)pagefaults 0swaps
 
 ./lib/Buckets/LKMBPKVOps.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification out of resource (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 	
-	Dafny program verifier finished with 27 verified, 0 errors, 1 out of resource
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,9): Verification inconclusive (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	
+	Dafny program verifier finished with 27 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	76.21user 1.40system 0:34.81elapsed 222%CPU (0avgtext+0avgdata 895596maxresident)k
-	0inputs+0outputs (0major+318718minor)pagefaults 0swaps
+	80.92user 1.35system 0:38.33elapsed 214%CPU (0avgtext+0avgdata 900448maxresident)k
+	0inputs+0outputs (0major+313851minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	131.02user 2.58system 0:54.89elapsed 243%CPU (0avgtext+0avgdata 983556maxresident)k
+	0inputs+0outputs (0major+433290minor)pagefaults 0swaps
+
+./lib/Base/Arrays.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,4): Error: A postcondition might not hold on this return path.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(27,28): Related location: This is the postcondition that might not hold.
+	Execution trace:
+	    (0,0): anon0
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,5): anon23_LoopHead
+	    (0,0): anon23_LoopBody
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Arrays.i.dfy(40,5): anon24_Else
+	    (0,0): anon35_Then
+	
+	Dafny program verifier finished with 5 verified, 1 error
+	Command exited with non-zero status 4
+	6.93user 0.20system 0:04.76elapsed 149%CPU (0avgtext+0avgdata 172668maxresident)k
+	0inputs+0outputs (0major+52771minor)pagefaults 0swaps
 

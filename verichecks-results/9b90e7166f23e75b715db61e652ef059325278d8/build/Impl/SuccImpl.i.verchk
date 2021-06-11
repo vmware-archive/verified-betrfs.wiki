@@ -1,11 +1,9 @@
-Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SuccImpl.i.dfy(89,9): Verification inconclusive (Impl$$SuccImpl.__default.getPathInternal)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SuccImpl.i.dfy(89,9): Verification out of resource (Impl$$SuccImpl.__default.getPathInternal)
 Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SuccImpl.i.dfy(216,9): Verification inconclusive (Impl$$SuccImpl.__default.getPath)
 
-Dafny program verifier finished with 7 verified, 0 errors, 2 inconclusives
+Dafny program verifier finished with 7 verified, 0 errors, 1 inconclusive, 1 out of resource
 Command exited with non-zero status 4
-122.65user 2.45system 1:08.32elapsed 183%CPU (0avgtext+0avgdata 1734192maxresident)k
-0inputs+0outputs (0major+651151minor)pagefaults 0swaps
+124.47user 2.20system 1:09.96elapsed 181%CPU (0avgtext+0avgdata 1695752maxresident)k
+0inputs+0outputs (0major+648614minor)pagefaults 0swaps

@@ -1,6 +1,4 @@
-/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/BucketImpl.i.dfy(954,18): Verification out of resource (Impl$$BucketImpl.MutBucket.BucketListConcat3)
 
-Dafny program verifier finished with 70 verified, 0 errors, 1 out of resource
-Command exited with non-zero status 4
-145.12user 2.83system 0:53.65elapsed 275%CPU (0avgtext+0avgdata 1112880maxresident)k
-0inputs+0outputs (0major+539954minor)pagefaults 0swaps
+Dafny program verifier finished with 71 verified, 0 errors
+150.77user 2.86system 0:54.06elapsed 284%CPU (0avgtext+0avgdata 968848maxresident)k
+0inputs+0outputs (0major+542698minor)pagefaults 0swaps

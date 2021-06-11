@@ -3,16 +3,16 @@ Overall: Fail
 Files failing with verification error
 	./lib/Base/Multisets.i.dfy
 
-Total build time: 743 seconds
+Total build time: 746 seconds
 
 Slowest files:
-	245.34	./lib/Base/total_order.i.dfy
-	89.51	./lib/Buckets/BucketWeights.i.dfy
-	80.47	./lib/Base/total_order_impl.i.dfy
-	74.97	./lib/Buckets/BucketsLib.i.dfy
-	46.78	./lib/Buckets/BoundedPivotsLib.i.dfy
-	39.8	./lib/Base/Sequences.i.dfy
+	243.78	./lib/Base/total_order.i.dfy
+	89.57	./lib/Buckets/BucketWeights.i.dfy
+	80.75	./lib/Base/total_order_impl.i.dfy
+	76.1	./lib/Buckets/BucketsLib.i.dfy
+	44.55	./lib/Buckets/BoundedPivotsLib.i.dfy
+	39.69	./lib/Base/Sequences.i.dfy
 	35.25	./lib/Buckets/MapSeqs.i.dfy
-	25.6	./lib/Buckets/BucketMap.i.dfy
-	20.28	./lib/Base/Multisets.i.dfy
-	16.33	./lib/Lang/LinearSequence.i.dfy
+	29.42	./lib/Buckets/BucketMap.i.dfy
+	21.11	./lib/Base/Multisets.i.dfy
+	16.8	./lib/Lang/LinearSequence.i.dfy

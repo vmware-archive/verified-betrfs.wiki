@@ -1,18 +1,21 @@
 Overall: Fail
 
+Files failing with verification error
+	./lib/Marshalling/GenericMarshalling.i.dfy
+
 Files failing with exceeded rlimit
 	./lib/Buckets/PackedStringArray.i.dfy
 
-Total build time: 664 seconds
+Total build time: 667 seconds
 
 Slowest files:
-	245.34	./lib/Base/total_order.i.dfy
-	114.13	./lib/Buckets/PackedStringArray.i.dfy
-	86.94	./lib/Marshalling/GenericMarshalling.i.dfy
-	80.47	./lib/Base/total_order_impl.i.dfy
-	39.8	./lib/Base/Sequences.i.dfy
-	18.56	./lib/Buckets/PackedStringArrayMarshalling.i.dfy
-	16.33	./lib/Lang/LinearSequence.i.dfy
-	9.51	./lib/Base/Maps.i.dfy
-	5.6	./lib/Lang/LinearSequence.s.dfy
-	5.51	./lib/Math/Math.i.dfy
+	243.78	./lib/Base/total_order.i.dfy
+	115.81	./lib/Buckets/PackedStringArray.i.dfy
+	88.65	./lib/Marshalling/GenericMarshalling.i.dfy
+	80.75	./lib/Base/total_order_impl.i.dfy
+	39.69	./lib/Base/Sequences.i.dfy
+	19.27	./lib/Buckets/PackedStringArrayMarshalling.i.dfy
+	16.8	./lib/Lang/LinearSequence.i.dfy
+	9.93	./lib/Base/Maps.i.dfy
+	5.43	./lib/Math/Math.i.dfy
+	5.33	./lib/Lang/LinearSequence.s.dfy

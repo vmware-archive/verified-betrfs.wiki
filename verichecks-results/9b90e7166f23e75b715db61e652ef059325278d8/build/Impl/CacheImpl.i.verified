@@ -3,6 +3,7 @@ Overall: Fail
 Files failing with verification error
 	./lib/Base/Arrays.i.dfy
 	./lib/Base/Multisets.i.dfy
+	./lib/Buckets/TranslationLib.i.dfy
 
 Files failing with untrusted file contains assumptions
 	./lib/Buckets/TranslationImpl.i.dfy
@@ -13,21 +14,20 @@ Files failing with exceeded rlimit
 	./Impl/NodeImpl.i.dfy
 	./PivotBetree/PivotBetree.i.dfy
 	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	./lib/Buckets/BucketImpl.i.dfy
+	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
 	./lib/Buckets/LKMBPKVOps.i.dfy
 	./lib/Buckets/PackedStringArray.i.dfy
-	./lib/Buckets/TranslationLib.i.dfy
 
-Total build time: 5521 seconds
+Total build time: 4264 seconds
 
 Slowest files:
-	1489.43	./Betree/BetreeInv.i.dfy
-	680.4	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	245.34	./lib/Base/total_order.i.dfy
-	189.33	./lib/Buckets/PackedKV.i.dfy
-	162.32	./Impl/CacheImpl.i.dfy
-	154.26	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
-	145.12	./lib/Buckets/BucketImpl.i.dfy
-	141.89	./Impl/NodeImpl.i.dfy
-	141.75	./PivotBetree/PivotBetreeSpec.i.dfy
-	134.48	./lib/DataStructures/BtreeModel.i.dfy
+	647.95	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	257.02	./Betree/BetreeInv.i.dfy
+	243.78	./lib/Base/total_order.i.dfy
+	193.43	./lib/Buckets/PackedKV.i.dfy
+	162.47	./Impl/CacheImpl.i.dfy
+	157.49	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	150.77	./lib/Buckets/BucketImpl.i.dfy
+	142.6	./Impl/NodeImpl.i.dfy
+	140.47	./lib/DataStructures/BtreeModel.i.dfy
+	133.82	./PivotBetree/PivotBetreeSpec.i.dfy

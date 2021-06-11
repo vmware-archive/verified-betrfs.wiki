@@ -3,13 +3,13 @@ Overall: Success
 Total build time: 149 seconds
 
 Slowest files:
-	39.8	./lib/Base/Sequences.i.dfy
-	22.86	./MapSpec/TSJ.i.dfy
-	16.33	./lib/Lang/LinearSequence.i.dfy
-	12.84	./lib/Base/Message.i.dfy
-	9.51	./lib/Base/Maps.i.dfy
-	9.24	./MapSpec/MapSpec.s.dfy
-	6.73	./MapSpec/Journal.i.dfy
-	6.29	./MapSpec/ThreeStateVersioned.s.dfy
-	5.6	./lib/Lang/LinearSequence.s.dfy
-	3.49	./lib/Lang/NativeTypes.s.dfy
+	39.69	./lib/Base/Sequences.i.dfy
+	22.97	./MapSpec/TSJ.i.dfy
+	16.8	./lib/Lang/LinearSequence.i.dfy
+	12.59	./lib/Base/Message.i.dfy
+	9.93	./lib/Base/Maps.i.dfy
+	9.4	./MapSpec/MapSpec.s.dfy
+	6.4	./MapSpec/ThreeStateVersioned.s.dfy
+	6.37	./MapSpec/Journal.i.dfy
+	5.33	./lib/Lang/LinearSequence.s.dfy
+	3.42	./lib/Lang/NativeTypes.s.dfy
