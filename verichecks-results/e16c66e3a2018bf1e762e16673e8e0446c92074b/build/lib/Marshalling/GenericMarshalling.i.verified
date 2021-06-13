@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 453 seconds
+
+Slowest files:
+	245.96	./lib/Base/total_order.i.dfy
+	87.82	./lib/Marshalling/GenericMarshalling.i.dfy
+	39.96	./lib/Base/Sequences.i.dfy
+	16.6	./lib/Lang/LinearSequence.i.dfy
+	9.84	./lib/Base/Maps.i.dfy
+	5.58	./lib/Marshalling/Util.i.dfy
+	5.52	./lib/Math/Math.i.dfy
+	5.3	./lib/Lang/LinearSequence.s.dfy
+	4.78	./lib/Marshalling/Seqs.i.dfy
+	4.18	./lib/Lang/System/PackedInts.s.dfy

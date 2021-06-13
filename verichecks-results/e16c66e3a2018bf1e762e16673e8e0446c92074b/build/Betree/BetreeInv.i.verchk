@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(454,8): Verification out of resource (Impl$$BetreeInv.__default.RedirectNewPathReachableFromOldPath)
+
+Dafny program verifier finished with 86 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+285.62user 3.17system 1:43.61elapsed 278%CPU (0avgtext+0avgdata 626048maxresident)k
+0inputs+0outputs (0major+599484minor)pagefaults 0swaps

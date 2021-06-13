@@ -1,0 +1,12 @@
+verification error:
+  PivotBetree/PivotBetreeSpec.i.dfy
+untrusted file contains assumptions:
+  PivotBetree/PivotBetreeSpecRefinement.i.dfy
+  lib/Buckets/TranslationLib.i.dfy
+  lib/Buckets/TranslationImpl.i.dfy
+exceeded rlimit:
+  Impl/FlushPolicyModel.i.dfy
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
+  Betree/Graph.i.dfy
+  Betree/BetreeInv.i.dfy
+  lib/Checksums/CRC32CArrayImpl.i.dfy

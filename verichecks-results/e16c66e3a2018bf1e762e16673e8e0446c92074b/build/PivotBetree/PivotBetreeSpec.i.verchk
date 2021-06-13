@@ -1,0 +1,17 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(276,27): Error: possible violation of function precondition
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(260,26): Related location
+Execution trace:
+    (0,0): anon0
+    (0,0): anon18_Then
+    (0,0): anon3
+    (0,0): anon19_Else
+    (0,0): anon6
+    (0,0): anon20_Then
+    (0,0): anon9
+    (0,0): anon21_Else
+    (0,0): anon23_Else
+
+Dafny program verifier finished with 72 verified, 1 error
+Command exited with non-zero status 4
+129.06user 2.24system 0:50.46elapsed 260%CPU (0avgtext+0avgdata 985328maxresident)k
+0inputs+0outputs (0major+420094minor)pagefaults 0swaps
