@@ -1,0 +1,28 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Buckets/TranslationLib.i.dfy
+
+Files failing with untrusted file contains assumptions
+	./Betree/BetreeInv.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./PivotBetree/PivotBetreeSpec.i.dfy
+
+Total build time: 7074 seconds
+
+Slowest files:
+	765.88	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	400.34	./Impl/IndirectionTable.i.dfy
+	264.54	./Betree/BetreeInv.i.dfy
+	263.57	./lib/Base/BitsetLemmas.i.dfy
+	246.08	./lib/Base/total_order.i.dfy
+	244.46	./Impl/SplitModel.i.dfy
+	235.81	./Impl/BookkeepingModel.i.dfy
+	213.24	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	190.59	./lib/Buckets/PackedKV.i.dfy
+	167.44	./lib/Buckets/BucketImpl.i.dfy

@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 468 seconds
+
+Slowest files:
+	246.08	./lib/Base/total_order.i.dfy
+	80.69	./lib/Base/total_order_impl.i.dfy
+	46.83	./lib/Buckets/BoundedPivotsLib.i.dfy
+	39.81	./lib/Base/Sequences.i.dfy
+	16.54	./lib/Lang/LinearSequence.i.dfy
+	9.75	./lib/Base/Maps.i.dfy
+	5.32	./lib/Lang/LinearSequence.s.dfy
+	3.48	./lib/Lang/NativeTypes.s.dfy
+	3.1	./lib/Base/KeyType.s.dfy
+	2.95	./lib/Lang/System/NativeArrays.s.dfy

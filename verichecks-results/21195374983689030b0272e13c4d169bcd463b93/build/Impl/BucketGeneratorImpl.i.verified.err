@@ -1,0 +1,22 @@
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(81,47): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon19_Else
+	    (0,0): anon20_Then
+	    (0,0): anon21_Then
+	    (0,0): anon22_Else
+	    (0,0): anon24_Then
+	    (0,0): anon25_Then
+	
+	Dafny program verifier finished with 68 verified, 1 error
+	Command exited with non-zero status 4
+	162.20user 2.78system 1:00.36elapsed 273%CPU (0avgtext+0avgdata 612944maxresident)k
+	0inputs+0outputs (0major+642023minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	134.93user 2.76system 0:59.25elapsed 232%CPU (0avgtext+0avgdata 1024700maxresident)k
+	0inputs+0outputs (0major+491457minor)pagefaults 0swaps
+

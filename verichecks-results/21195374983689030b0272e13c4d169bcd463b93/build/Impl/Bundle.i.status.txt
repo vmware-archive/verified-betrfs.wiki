@@ -1,0 +1,13 @@
+verification error:
+  lib/Buckets/TranslationLib.i.dfy
+untrusted file contains assumptions:
+  lib/Buckets/TranslationImpl.i.dfy
+  Betree/BetreeInv.i.dfy
+  PivotBetree/PivotBetreeSpecRefinement.i.dfy
+exceeded rlimit:
+  Impl/FlushPolicyModel.i.dfy
+  lib/Checksums/CRC32CArrayImpl.i.dfy
+  PivotBetree/PivotBetreeSpec.i.dfy
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
+  Betree/Graph.i.dfy
+  BlockCacheSystem/BlockJournalCache.i.dfy
