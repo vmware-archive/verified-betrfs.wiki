@@ -1,0 +1,13 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(4,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(7,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(14,16): Error: not resolving module 'FlushPolicyImpl' because there were errors in resolving its import 'FlushImpl'
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(6,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(21,16): Error: not resolving module 'InsertImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(8,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy(22,16): Error: not resolving module 'CloneImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(15,9): Error: not resolving module 'CoordinationImpl' because there were errors in resolving its import 'InsertImpl'
+9 resolution/type errors detected in CoordinationImpl.i.dfy
+Command exited with non-zero status 2
+18.54user 0.36system 0:18.49elapsed 102%CPU (0avgtext+0avgdata 390288maxresident)k
+0inputs+0outputs (0major+97553minor)pagefaults 0swaps

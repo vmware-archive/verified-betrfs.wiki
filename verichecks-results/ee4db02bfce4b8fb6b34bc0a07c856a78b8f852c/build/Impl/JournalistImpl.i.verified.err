@@ -1,0 +1,34 @@
+./lib/Checksums/CRC32CArrayImpl.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification inconclusive (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+	
+	Dafny program verifier finished with 11 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	20.61user 0.44system 0:21.03elapsed 100%CPU (0avgtext+0avgdata 219832maxresident)k
+	0inputs+0outputs (0major+86054minor)pagefaults 0swaps
+
+./Impl/JournalistMarshallingModel.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(653,10): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon71_Else
+	    (0,0): anon72_Else
+	    (0,0): anon6
+	    (0,0): anon73_Else
+	    (0,0): anon9
+	    (0,0): anon74_Else
+	    (0,0): anon12
+	    (0,0): anon75_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(572,5): anon82_Else
+	    (0,0): anon83_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(617,5): anon91_Else
+	    (0,0): anon99_Then
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(650,7): anon100_Else
+	    (0,0): anon101_Then
+	
+	Dafny program verifier finished with 58 verified, 1 error
+	Command exited with non-zero status 4
+	44.94user 1.21system 0:21.63elapsed 213%CPU (0avgtext+0avgdata 443416maxresident)k
+	0inputs+0outputs (0major+175188minor)pagefaults 0swaps
+

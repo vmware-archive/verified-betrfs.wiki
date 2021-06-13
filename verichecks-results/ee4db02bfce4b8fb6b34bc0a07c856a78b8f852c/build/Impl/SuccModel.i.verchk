@@ -1,0 +1,41 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SuccModel.i.dfy(109,31): Error: assertion violation
+Execution trace:
+    (0,0): anon0
+    (0,0): anon57_Else
+    (0,0): anon4
+    (0,0): anon58_Else
+    (0,0): anon59_Then
+    (0,0): anon10
+    (0,0): anon60_Else
+    (0,0): anon13
+    (0,0): anon61_Then
+    (0,0): anon62_Then
+    (0,0): anon63_Then
+    (0,0): anon64_Then
+    (0,0): anon65_Then
+    (0,0): anon66_Then
+    (0,0): anon67_Then
+    (0,0): anon24
+    (0,0): anon68_Else
+    (0,0): anon70_Else
+    (0,0): anon31
+    (0,0): anon71_Else
+    (0,0): anon34
+    (0,0): anon72_Else
+    (0,0): anon37
+    (0,0): anon73_Else
+    (0,0): anon74_Then
+    (0,0): anon45
+    (0,0): anon76_Then
+    (0,0): anon77_Else
+    (0,0): anon78_Then
+    (0,0): anon50
+    (0,0): anon79_Then
+    (0,0): anon52
+    (0,0): anon80_Then
+    (0,0): anon54
+
+Dafny program verifier finished with 11 verified, 1 error
+Command exited with non-zero status 4
+209.16user 3.36system 2:32.59elapsed 139%CPU (0avgtext+0avgdata 1891860maxresident)k
+0inputs+0outputs (0major+1115898minor)pagefaults 0swaps

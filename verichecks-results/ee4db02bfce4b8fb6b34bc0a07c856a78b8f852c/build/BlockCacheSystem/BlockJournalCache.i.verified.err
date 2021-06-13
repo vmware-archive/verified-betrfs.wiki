@@ -1,0 +1,69 @@
+./Betree/BetreeInv.i.dfy
+	
+	Dafny program verifier finished with 87 verified, 0 errors
+	265.01user 2.88system 1:32.44elapsed 289%CPU (0avgtext+0avgdata 629172maxresident)k
+	0inputs+0outputs (0major+558350minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1721,33): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.RestrictAndTranslateNodePreservesChildren)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1936,11): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.IOp)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1952,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.InsertRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1995,23): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.FlushRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1995,23): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.FlushRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2006,48): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.GrowRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2006,48): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.GrowRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2025,23): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2159,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.RepivotPreservesNode)
+	
+	Dafny program verifier finished with 140 verified, 0 errors, 9 inconclusives
+	Command exited with non-zero status 4
+	807.49user 11.36system 4:57.57elapsed 275%CPU (0avgtext+0avgdata 1540828maxresident)k
+	0inputs+0outputs (0major+3229321minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	83.01user 0.63system 1:17.41elapsed 108%CPU (0avgtext+0avgdata 252572maxresident)k
+	0inputs+0outputs (0major+179437minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpec.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(633,11): Verification out of resource (CheckWellformed$$PivotBetreeSpec.__default.RestrictAndTranslateChild)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(959,11): Verification out of resource (CheckWellformed$$PivotBetreeSpec.__default.CloneNewRoot)
+	
+	Dafny program verifier finished with 71 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	137.82user 2.44system 0:50.95elapsed 275%CPU (0avgtext+0avgdata 946568maxresident)k
+	0inputs+0outputs (0major+464081minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationLib.i.dfy
+	
+	Dafny program verifier finished with 69 verified, 0 errors
+	163.66user 2.66system 1:00.24elapsed 276%CPU (0avgtext+0avgdata 612632maxresident)k
+	0inputs+0outputs (0major+625380minor)pagefaults 0swaps
+
+./BlockCacheSystem/BlockJournalCache.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,8): Verification out of resource (Impl$$BlockJournalCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 5 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	48.26user 0.93system 0:48.92elapsed 100%CPU (0avgtext+0avgdata 826312maxresident)k
+	0inputs+0outputs (0major+278384minor)pagefaults 0swaps
+

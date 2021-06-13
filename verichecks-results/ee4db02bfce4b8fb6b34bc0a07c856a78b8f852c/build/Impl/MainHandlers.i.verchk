@@ -1,0 +1,15 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(4,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(7,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(14,16): Error: not resolving module 'FlushPolicyImpl' because there were errors in resolving its import 'FlushImpl'
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(6,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(21,16): Error: not resolving module 'InsertImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(8,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy(22,16): Error: not resolving module 'CloneImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MainHandlers.i.dfy(7,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(15,9): Error: not resolving module 'CoordinationImpl' because there were errors in resolving its import 'InsertImpl'
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MainHandlers.i.dfy(23,9): Error: not resolving module 'MainHandlers' because there were errors in resolving its import 'CoordinationImpl'
+11 resolution/type errors detected in MainHandlers.i.dfy
+Command exited with non-zero status 2
+22.67user 0.37system 0:22.30elapsed 103%CPU (0avgtext+0avgdata 437472maxresident)k
+0inputs+0outputs (0major+109658minor)pagefaults 0swaps

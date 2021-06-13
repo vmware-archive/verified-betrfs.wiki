@@ -1,0 +1,22 @@
+./lib/Buckets/TranslationLib.i.dfy
+	
+	Dafny program verifier finished with 69 verified, 0 errors
+	163.66user 2.66system 1:00.24elapsed 276%CPU (0avgtext+0avgdata 612632maxresident)k
+	0inputs+0outputs (0major+625380minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	138.49user 2.78system 1:00.95elapsed 231%CPU (0avgtext+0avgdata 1115580maxresident)k
+	0inputs+0outputs (0major+527550minor)pagefaults 0swaps
+
+./lib/Buckets/LKMBPKVOps.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,34): Verification inconclusive (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	
+	Dafny program verifier finished with 27 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	95.08user 1.90system 0:54.55elapsed 177%CPU (0avgtext+0avgdata 890864maxresident)k
+	0inputs+0outputs (0major+532096minor)pagefaults 0swaps
+

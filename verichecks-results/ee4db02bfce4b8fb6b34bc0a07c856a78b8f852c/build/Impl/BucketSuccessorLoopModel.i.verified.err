@@ -1,0 +1,6 @@
+./lib/Buckets/TranslationLib.i.dfy
+	
+	Dafny program verifier finished with 69 verified, 0 errors
+	163.66user 2.66system 1:00.24elapsed 276%CPU (0avgtext+0avgdata 612632maxresident)k
+	0inputs+0outputs (0major+625380minor)pagefaults 0swaps
+

@@ -1,0 +1,21 @@
+Overall: Fail
+
+Files failing with untrusted file contains assumptions
+	./Betree/BetreeInv.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+
+Total build time: 980 seconds
+
+Slowest files:
+	265.01	./Betree/BetreeInv.i.dfy
+	246.45	./lib/Base/total_order.i.dfy
+	94.05	./Betree/Betree_Refines_Map.i.dfy
+	83.01	./Betree/Graph.i.dfy
+	78.79	./Betree/BlockInterface.i.dfy
+	66.82	./Betree/BetreeSpec.i.dfy
+	40.23	./lib/Base/Sequences.i.dfy
+	16.72	./lib/Lang/LinearSequence.i.dfy
+	14.29	./Betree/Betree.i.dfy
+	12.62	./Betree/Transactable.i.dfy

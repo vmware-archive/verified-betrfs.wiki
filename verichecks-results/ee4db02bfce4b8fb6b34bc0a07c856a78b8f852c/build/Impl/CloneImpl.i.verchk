@@ -1,0 +1,9 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(4,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy(5,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy contains error(s)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(14,16): Error: not resolving module 'FlushPolicyImpl' because there were errors in resolving its import 'FlushImpl'
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy(22,16): Error: not resolving module 'CloneImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+5 resolution/type errors detected in CloneImpl.i.dfy
+Command exited with non-zero status 2
+17.78user 0.33system 0:18.28elapsed 99%CPU (0avgtext+0avgdata 357092maxresident)k
+0inputs+0outputs (0major+91729minor)pagefaults 0swaps

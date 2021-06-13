@@ -1,0 +1,253 @@
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	3073.12user 40.93system 13:53.66elapsed 373%CPU (0avgtext+0avgdata 4668552maxresident)k
+	0inputs+0outputs (0major+16152328minor)pagefaults 0swaps
+
+./Impl/CoordinationImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(4,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(7,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(14,16): Error: not resolving module 'FlushPolicyImpl' because there were errors in resolving its import 'FlushImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(6,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(21,16): Error: not resolving module 'InsertImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(8,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy(22,16): Error: not resolving module 'CloneImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(15,9): Error: not resolving module 'CoordinationImpl' because there were errors in resolving its import 'InsertImpl'
+	9 resolution/type errors detected in CoordinationImpl.i.dfy
+	Command exited with non-zero status 2
+	18.54user 0.36system 0:18.49elapsed 102%CPU (0avgtext+0avgdata 390288maxresident)k
+	0inputs+0outputs (0major+97553minor)pagefaults 0swaps
+
+./Impl/FlushPolicyModel.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(166,8): Verification inconclusive (Impl$$FlushPolicyModel.__default.getActionToSplitValidAction)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(196,8): Verification inconclusive (Impl$$FlushPolicyModel.__default.getActionToFlushValidAction)
+	
+	Dafny program verifier finished with 6 verified, 0 errors, 2 inconclusives
+	Command exited with non-zero status 4
+	109.45user 2.11system 1:02.53elapsed 178%CPU (0avgtext+0avgdata 1632352maxresident)k
+	0inputs+0outputs (0major+590454minor)pagefaults 0swaps
+
+./Impl/JournalistMarshallingModel.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(653,10): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon71_Else
+	    (0,0): anon72_Else
+	    (0,0): anon6
+	    (0,0): anon73_Else
+	    (0,0): anon9
+	    (0,0): anon74_Else
+	    (0,0): anon12
+	    (0,0): anon75_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(572,5): anon82_Else
+	    (0,0): anon83_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(617,5): anon91_Else
+	    (0,0): anon99_Then
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(650,7): anon100_Else
+	    (0,0): anon101_Then
+	
+	Dafny program verifier finished with 58 verified, 1 error
+	Command exited with non-zero status 4
+	44.94user 1.21system 0:21.63elapsed 213%CPU (0avgtext+0avgdata 443416maxresident)k
+	0inputs+0outputs (0major+175188minor)pagefaults 0swaps
+
+./Impl/FlushPolicyImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(4,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(14,16): Error: not resolving module 'FlushPolicyImpl' because there were errors in resolving its import 'FlushImpl'
+	3 resolution/type errors detected in FlushPolicyImpl.i.dfy
+	Command exited with non-zero status 2
+	14.57user 0.28system 0:14.35elapsed 103%CPU (0avgtext+0avgdata 370644maxresident)k
+	0inputs+0outputs (0major+92939minor)pagefaults 0swaps
+
+./Impl/MainHandlers.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(4,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(7,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(14,16): Error: not resolving module 'FlushPolicyImpl' because there were errors in resolving its import 'FlushImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(6,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(21,16): Error: not resolving module 'InsertImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(8,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy(22,16): Error: not resolving module 'CloneImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MainHandlers.i.dfy(7,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CoordinationImpl.i.dfy(15,9): Error: not resolving module 'CoordinationImpl' because there were errors in resolving its import 'InsertImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MainHandlers.i.dfy(23,9): Error: not resolving module 'MainHandlers' because there were errors in resolving its import 'CoordinationImpl'
+	11 resolution/type errors detected in MainHandlers.i.dfy
+	Command exited with non-zero status 2
+	22.67user 0.37system 0:22.30elapsed 103%CPU (0avgtext+0avgdata 437472maxresident)k
+	0inputs+0outputs (0major+109658minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1721,33): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.RestrictAndTranslateNodePreservesChildren)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1936,11): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.IOp)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1952,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.InsertRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1995,23): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.FlushRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1995,23): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.FlushRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2006,48): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.GrowRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2006,48): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.GrowRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2025,23): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2159,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.RepivotPreservesNode)
+	
+	Dafny program verifier finished with 140 verified, 0 errors, 9 inconclusives
+	Command exited with non-zero status 4
+	807.49user 11.36system 4:57.57elapsed 275%CPU (0avgtext+0avgdata 1540828maxresident)k
+	0inputs+0outputs (0major+3229321minor)pagefaults 0swaps
+
+./BlockCacheSystem/BlockJournalCache.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,8): Verification out of resource (Impl$$BlockJournalCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 5 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	48.26user 0.93system 0:48.92elapsed 100%CPU (0avgtext+0avgdata 826312maxresident)k
+	0inputs+0outputs (0major+278384minor)pagefaults 0swaps
+
+./Betree/BetreeInv.i.dfy
+	
+	Dafny program verifier finished with 87 verified, 0 errors
+	265.01user 2.88system 1:32.44elapsed 289%CPU (0avgtext+0avgdata 629172maxresident)k
+	0inputs+0outputs (0major+558350minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationLib.i.dfy
+	
+	Dafny program verifier finished with 69 verified, 0 errors
+	163.66user 2.66system 1:00.24elapsed 276%CPU (0avgtext+0avgdata 612632maxresident)k
+	0inputs+0outputs (0major+625380minor)pagefaults 0swaps
+
+./lib/Checksums/CRC32CArrayImpl.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification inconclusive (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+	
+	Dafny program verifier finished with 11 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	20.61user 0.44system 0:21.03elapsed 100%CPU (0avgtext+0avgdata 219832maxresident)k
+	0inputs+0outputs (0major+86054minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpec.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(633,11): Verification out of resource (CheckWellformed$$PivotBetreeSpec.__default.RestrictAndTranslateChild)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(959,11): Verification out of resource (CheckWellformed$$PivotBetreeSpec.__default.CloneNewRoot)
+	
+	Dafny program verifier finished with 71 verified, 0 errors, 2 out of resource
+	Command exited with non-zero status 4
+	137.82user 2.44system 0:50.95elapsed 275%CPU (0avgtext+0avgdata 946568maxresident)k
+	0inputs+0outputs (0major+464081minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	138.49user 2.78system 1:00.95elapsed 231%CPU (0avgtext+0avgdata 1115580maxresident)k
+	0inputs+0outputs (0major+527550minor)pagefaults 0swaps
+
+./Impl/FlushImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+	1 resolution/type errors detected in FlushImpl.i.dfy
+	Command exited with non-zero status 2
+	17.14user 0.31system 0:17.00elapsed 102%CPU (0avgtext+0avgdata 361596maxresident)k
+	0inputs+0outputs (0major+90175minor)pagefaults 0swaps
+
+./lib/Buckets/LKMBPKVOps.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(207,34): Verification inconclusive (Impl$$LKMBPKVOps.__default.IndexFillDpkv)
+	
+	Dafny program verifier finished with 27 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	95.08user 1.90system 0:54.55elapsed 177%CPU (0avgtext+0avgdata 890864maxresident)k
+	0inputs+0outputs (0major+532096minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	83.01user 0.63system 1:17.41elapsed 108%CPU (0avgtext+0avgdata 252572maxresident)k
+	0inputs+0outputs (0major+179437minor)pagefaults 0swaps
+
+./Impl/InsertImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(4,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(7,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(14,16): Error: not resolving module 'FlushPolicyImpl' because there were errors in resolving its import 'FlushImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/InsertImpl.i.dfy(21,16): Error: not resolving module 'InsertImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+	5 resolution/type errors detected in InsertImpl.i.dfy
+	Command exited with non-zero status 2
+	17.74user 0.30system 0:17.77elapsed 101%CPU (0avgtext+0avgdata 367936maxresident)k
+	0inputs+0outputs (0major+92318minor)pagefaults 0swaps
+
+./Impl/CloneImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(4,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(47,62): Error: unresolved identifier: childrefs
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy(5,8): Error: the included file /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy contains error(s)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyImpl.i.dfy(14,16): Error: not resolving module 'FlushPolicyImpl' because there were errors in resolving its import 'FlushImpl'
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/CloneImpl.i.dfy(22,16): Error: not resolving module 'CloneImpl' because there were errors in resolving its import 'FlushPolicyImpl'
+	5 resolution/type errors detected in CloneImpl.i.dfy
+	Command exited with non-zero status 2
+	17.78user 0.33system 0:18.28elapsed 99%CPU (0avgtext+0avgdata 357092maxresident)k
+	0inputs+0outputs (0major+91729minor)pagefaults 0swaps
+
+./Impl/SuccModel.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SuccModel.i.dfy(109,31): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon57_Else
+	    (0,0): anon4
+	    (0,0): anon58_Else
+	    (0,0): anon59_Then
+	    (0,0): anon10
+	    (0,0): anon60_Else
+	    (0,0): anon13
+	    (0,0): anon61_Then
+	    (0,0): anon62_Then
+	    (0,0): anon63_Then
+	    (0,0): anon64_Then
+	    (0,0): anon65_Then
+	    (0,0): anon66_Then
+	    (0,0): anon67_Then
+	    (0,0): anon24
+	    (0,0): anon68_Else
+	    (0,0): anon70_Else
+	    (0,0): anon31
+	    (0,0): anon71_Else
+	    (0,0): anon34
+	    (0,0): anon72_Else
+	    (0,0): anon37
+	    (0,0): anon73_Else
+	    (0,0): anon74_Then
+	    (0,0): anon45
+	    (0,0): anon76_Then
+	    (0,0): anon77_Else
+	    (0,0): anon78_Then
+	    (0,0): anon50
+	    (0,0): anon79_Then
+	    (0,0): anon52
+	    (0,0): anon80_Then
+	    (0,0): anon54
+	
+	Dafny program verifier finished with 11 verified, 1 error
+	Command exited with non-zero status 4
+	209.16user 3.36system 2:32.59elapsed 139%CPU (0avgtext+0avgdata 1891860maxresident)k
+	0inputs+0outputs (0major+1115898minor)pagefaults 0swaps
+
