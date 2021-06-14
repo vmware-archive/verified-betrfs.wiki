@@ -1,0 +1,16 @@
+./Betree/BetreeInv.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(454,8): Verification out of resource (Impl$$BetreeInv.__default.RedirectNewPathReachableFromOldPath)
+	
+	Dafny program verifier finished with 86 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	298.15user 3.03system 1:47.02elapsed 281%CPU (0avgtext+0avgdata 662388maxresident)k
+	0inputs+0outputs (0major+610938minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	84.94user 0.68system 1:18.76elapsed 108%CPU (0avgtext+0avgdata 251660maxresident)k
+	0inputs+0outputs (0major+178764minor)pagefaults 0swaps
+

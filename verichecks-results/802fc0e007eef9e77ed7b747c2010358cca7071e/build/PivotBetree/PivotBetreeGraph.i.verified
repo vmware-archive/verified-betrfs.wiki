@@ -1,0 +1,21 @@
+Overall: Fail
+
+Files failing with untrusted file contains assumptions
+	./lib/Buckets/TranslationLib.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+
+Total build time: 938 seconds
+
+Slowest files:
+	249.37	./lib/Base/total_order.i.dfy
+	169.17	./lib/Buckets/TranslationLib.i.dfy
+	84.94	./Betree/Graph.i.dfy
+	82.24	./lib/Base/total_order_impl.i.dfy
+	78.23	./lib/Buckets/BucketsLib.i.dfy
+	47.4	./lib/Buckets/BoundedPivotsLib.i.dfy
+	40.79	./lib/Base/Sequences.i.dfy
+	36.37	./lib/Buckets/MapSeqs.i.dfy
+	26.88	./lib/Buckets/BucketMap.i.dfy
+	21.93	./PivotBetree/PivotBetreeGraph.i.dfy

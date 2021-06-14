@@ -1,0 +1,14 @@
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	84.94user 0.68system 1:18.76elapsed 108%CPU (0avgtext+0avgdata 251660maxresident)k
+	0inputs+0outputs (0major+178764minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationLib.i.dfy
+	
+	Dafny program verifier finished with 69 verified, 0 errors
+	169.17user 2.77system 1:03.53elapsed 270%CPU (0avgtext+0avgdata 637888maxresident)k
+	0inputs+0outputs (0major+626571minor)pagefaults 0swaps
+
