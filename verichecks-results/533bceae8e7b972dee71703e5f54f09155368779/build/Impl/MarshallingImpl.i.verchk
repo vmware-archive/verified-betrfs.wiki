@@ -1,0 +1,15 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Marshalling/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1114,10): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1132,10): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(57,13): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(55,13): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1784,12): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(635,52): Verification out of resource (Impl$$MarshallingImpl.__default.nodeToVal)
+
+Dafny program verifier finished with 52 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+270.74user 4.62system 1:48.31elapsed 254%CPU (0avgtext+0avgdata 2278008maxresident)k
+0inputs+0outputs (0major+916332minor)pagefaults 0swaps

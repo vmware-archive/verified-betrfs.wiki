@@ -1,0 +1,16 @@
+./lib/Buckets/PackedKV.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(237,9): Verification out of resource (Impl$$PackedKV.__default.BinarySearchQuery)
+	
+	Dafny program verifier finished with 89 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	195.15user 2.67system 1:19.78elapsed 247%CPU (0avgtext+0avgdata 917624maxresident)k
+	0inputs+0outputs (0major+480773minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationImpl.i.dfy(594,9): Verification out of resource (Impl$$TranslationImpl.__default.ComputeTranslateBucket)
+	
+	Dafny program verifier finished with 70 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	143.34user 3.21system 1:00.74elapsed 241%CPU (0avgtext+0avgdata 1024984maxresident)k
+	0inputs+0outputs (0major+705378minor)pagefaults 0swaps
+

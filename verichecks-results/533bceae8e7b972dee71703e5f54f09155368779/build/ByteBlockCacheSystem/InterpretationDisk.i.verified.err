@@ -1,0 +1,24 @@
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	84.46user 0.66system 1:19.00elapsed 107%CPU (0avgtext+0avgdata 253528maxresident)k
+	0inputs+0outputs (0major+178316minor)pagefaults 0swaps
+
+./lib/Buckets/PackedKV.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedKV.i.dfy(237,9): Verification out of resource (Impl$$PackedKV.__default.BinarySearchQuery)
+	
+	Dafny program verifier finished with 89 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	195.15user 2.67system 1:19.78elapsed 247%CPU (0avgtext+0avgdata 917624maxresident)k
+	0inputs+0outputs (0major+480773minor)pagefaults 0swaps
+
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	3193.61user 40.21system 14:33.80elapsed 370%CPU (0avgtext+0avgdata 4665596maxresident)k
+	0inputs+0outputs (0major+15654309minor)pagefaults 0swaps
+

@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Checksums/CRC32CArrayImpl.i.dfy
+
+Total build time: 374 seconds
+
+Slowest files:
+	44.36	./Impl/JournalistMarshallingModel.i.dfy
+	39.79	./lib/Base/Sequences.i.dfy
+	27.05	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.76	./lib/Checksums/F2_X_Lemmas.i.dfy
+	20.58	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	18.01	./BlockCacheSystem/JournalRange.i.dfy
+	16.3	./lib/Lang/LinearSequence.i.dfy
+	15.05	./Impl/JournalistMarshallingImpl.i.dfy
+	14.85	./lib/Checksums/BitLemmas.i.dfy
+	14.76	./ByteBlockCacheSystem/JournalBytes.i.dfy

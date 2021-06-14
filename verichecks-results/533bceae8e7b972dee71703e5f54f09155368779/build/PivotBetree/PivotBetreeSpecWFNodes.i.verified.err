@@ -1,0 +1,16 @@
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	84.46user 0.66system 1:19.00elapsed 107%CPU (0avgtext+0avgdata 253528maxresident)k
+	0inputs+0outputs (0major+178316minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(379,33): Verification out of resource (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesInvNodes)
+	
+	Dafny program verifier finished with 52 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	193.22user 3.37system 1:41.84elapsed 193%CPU (0avgtext+0avgdata 1065468maxresident)k
+	0inputs+0outputs (0major+856526minor)pagefaults 0swaps
+

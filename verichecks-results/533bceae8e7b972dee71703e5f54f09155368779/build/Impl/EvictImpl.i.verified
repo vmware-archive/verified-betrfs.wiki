@@ -1,0 +1,29 @@
+Overall: Fail
+
+Files failing with verification error
+	./Impl/NodeImpl.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/BetreeInv.i.dfy
+	./Betree/Graph.i.dfy
+	./Impl/IOImpl.i.dfy
+	./Impl/MarshallingImpl.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	./lib/Buckets/PackedKV.i.dfy
+	./lib/Buckets/TranslationImpl.i.dfy
+	./lib/Checksums/CRC32CArrayImpl.i.dfy
+
+Total build time: 8281 seconds
+
+Slowest files:
+	814.14	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	409.32	./Impl/IndirectionTable.i.dfy
+	289.28	./Betree/BetreeInv.i.dfy
+	270.74	./Impl/MarshallingImpl.i.dfy
+	264.31	./lib/Base/BitsetLemmas.i.dfy
+	248.23	./lib/Base/total_order.i.dfy
+	239.7	./Impl/BookkeepingModel.i.dfy
+	208.74	./Impl/IOImpl.i.dfy
+	195.34	./Impl/EvictImpl.i.dfy
+	195.15	./lib/Buckets/PackedKV.i.dfy

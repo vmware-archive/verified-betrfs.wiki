@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecWFNodes.i.dfy(379,33): Verification out of resource (Impl$$PivotBetreeSpecWFNodes.__default.ValidMergeWritesInvNodes)
+
+Dafny program verifier finished with 52 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+193.22user 3.37system 1:41.84elapsed 193%CPU (0avgtext+0avgdata 1065468maxresident)k
+0inputs+0outputs (0major+856526minor)pagefaults 0swaps

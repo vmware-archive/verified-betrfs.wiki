@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+
+Total build time: 629 seconds
+
+Slowest files:
+	248.23	./lib/Base/total_order.i.dfy
+	84.46	./Betree/Graph.i.dfy
+	81.24	./Betree/BlockInterface.i.dfy
+	67.64	./Betree/BetreeSpec.i.dfy
+	39.79	./lib/Base/Sequences.i.dfy
+	16.3	./lib/Lang/LinearSequence.i.dfy
+	14.44	./Betree/Betree.i.dfy
+	13.19	./lib/Base/Message.i.dfy
+	12.57	./Betree/Transactable.i.dfy
+	9.82	./MapSpec/MapSpec.s.dfy
