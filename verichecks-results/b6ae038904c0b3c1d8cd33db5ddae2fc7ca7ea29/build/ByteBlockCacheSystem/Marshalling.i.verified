@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+
+Total build time: 2433 seconds
+
+Slowest files:
+	251.12	./lib/Base/total_order.i.dfy
+	185.8	./lib/Buckets/PackedKV.i.dfy
+	145.67	./PivotBetree/PivotBetreeSpec.i.dfy
+	144.35	./lib/Buckets/BucketFlushModel.i.dfy
+	144.07	./lib/Buckets/TranslationLib.i.dfy
+	125.42	./lib/Buckets/PackedStringArray.i.dfy
+	121.47	./BlockCacheSystem/BlockCache.i.dfy
+	106.2	./ByteBlockCacheSystem/Marshalling.i.dfy
+	91.29	./lib/Marshalling/GenericMarshalling.i.dfy
+	90.26	./lib/Buckets/BucketWeights.i.dfy

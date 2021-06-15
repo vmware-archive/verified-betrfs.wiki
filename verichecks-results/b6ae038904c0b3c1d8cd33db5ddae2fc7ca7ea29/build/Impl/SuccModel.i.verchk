@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SuccModel.i.dfy(323,33): Verification inconclusive (Impl$$SuccModel.__default.lemmaGetPathResult)
+
+Dafny program verifier finished with 12 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+178.08user 2.86system 2:00.83elapsed 149%CPU (0avgtext+0avgdata 1841444maxresident)k
+0inputs+0outputs (0major+861430minor)pagefaults 0swaps

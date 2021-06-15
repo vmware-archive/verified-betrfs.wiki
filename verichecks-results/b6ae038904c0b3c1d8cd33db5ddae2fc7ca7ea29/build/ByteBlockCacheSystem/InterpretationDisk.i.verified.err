@@ -1,0 +1,18 @@
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	85.88user 0.72system 1:20.42elapsed 107%CPU (0avgtext+0avgdata 255124maxresident)k
+	0inputs+0outputs (0major+179577minor)pagefaults 0swaps
+
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification inconclusive (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	3293.58user 40.83system 15:02.72elapsed 369%CPU (0avgtext+0avgdata 4664200maxresident)k
+	0inputs+0outputs (0major+15668397minor)pagefaults 0swaps
+

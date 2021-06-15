@@ -1,0 +1,8 @@
+Overall: Success
+
+Total build time: 13 seconds
+
+Slowest files:
+	9.96	./lib/Base/Maps.i.dfy
+	1.75	./lib/Base/Option.s.dfy
+	1.63	./lib/Base/MapRemove.s.dfy
