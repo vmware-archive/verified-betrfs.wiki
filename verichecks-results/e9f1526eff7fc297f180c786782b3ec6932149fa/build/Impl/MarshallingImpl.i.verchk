@@ -1,0 +1,17 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Marshalling/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1114,10): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1132,10): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(57,13): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(55,13): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1784,12): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown "Overflow encountered when expanding old_vector")
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(457,9): Verification inconclusive (Impl$$MarshallingImpl.__default.strictlySortedPivotsToVal)
+
+Dafny program verifier finished with 52 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+689.69user 6.74system 8:15.72elapsed 140%CPU (0avgtext+0avgdata 3872440maxresident)k
+0inputs+0outputs (0major+1854443minor)pagefaults 0swaps

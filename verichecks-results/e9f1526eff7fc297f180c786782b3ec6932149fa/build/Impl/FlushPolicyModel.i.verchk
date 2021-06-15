@@ -1,0 +1,11 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(166,8): Verification inconclusive (Impl$$FlushPolicyModel.__default.getActionToSplitValidAction)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(196,8): Verification inconclusive (Impl$$FlushPolicyModel.__default.getActionToFlushValidAction)
+
+Dafny program verifier finished with 6 verified, 0 errors, 2 inconclusives
+Command exited with non-zero status 4
+108.03user 2.12system 0:59.37elapsed 185%CPU (0avgtext+0avgdata 1631796maxresident)k
+0inputs+0outputs (0major+594068minor)pagefaults 0swaps

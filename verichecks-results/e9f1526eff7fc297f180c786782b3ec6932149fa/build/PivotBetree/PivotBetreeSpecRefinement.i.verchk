@@ -1,0 +1,10 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1523,33): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesWFRedirect)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1952,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.InsertRefinesOps)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2159,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.RepivotPreservesNode)
+
+Dafny program verifier finished with 146 verified, 0 errors, 2 inconclusives, 1 out of resource
+Command exited with non-zero status 4
+760.96user 11.56system 4:29.97elapsed 286%CPU (0avgtext+0avgdata 1553036maxresident)k
+0inputs+0outputs (0major+3334247minor)pagefaults 0swaps
