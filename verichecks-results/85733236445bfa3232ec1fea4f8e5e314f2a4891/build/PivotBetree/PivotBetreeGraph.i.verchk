@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/../Betree/Graph.i.dfy[PivotBetreeGraph](197,33): Verification out of resource (Impl$$PivotBetreeGraph.__default.LocalEditPreservesAcyclic)
+
+Dafny program verifier finished with 12 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+269.92user 1.82system 4:39.82elapsed 97%CPU (0avgtext+0avgdata 539500maxresident)k
+0inputs+0outputs (0major+590287minor)pagefaults 0swaps

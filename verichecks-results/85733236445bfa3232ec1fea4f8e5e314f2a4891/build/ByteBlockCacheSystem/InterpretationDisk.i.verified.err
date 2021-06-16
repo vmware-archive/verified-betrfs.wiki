@@ -1,0 +1,16 @@
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	3163.85user 41.71system 13:55.71elapsed 383%CPU (0avgtext+0avgdata 4745052maxresident)k
+	0inputs+0outputs (0major+15869088minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeGraph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/../Betree/Graph.i.dfy[PivotBetreeGraph](197,33): Verification out of resource (Impl$$PivotBetreeGraph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 12 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	269.92user 1.82system 4:39.82elapsed 97%CPU (0avgtext+0avgdata 539500maxresident)k
+	0inputs+0outputs (0major+590287minor)pagefaults 0swaps
+

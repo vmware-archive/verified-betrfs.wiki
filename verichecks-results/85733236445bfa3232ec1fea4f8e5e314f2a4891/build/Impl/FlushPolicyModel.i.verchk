@@ -1,0 +1,7 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(166,8): Verification out of resource (Impl$$FlushPolicyModel.__default.getActionToSplitValidAction)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushPolicyModel.i.dfy(196,8): Verification out of resource (Impl$$FlushPolicyModel.__default.getActionToFlushValidAction)
+
+Dafny program verifier finished with 6 verified, 0 errors, 2 out of resource
+Command exited with non-zero status 4
+112.53user 2.10system 1:03.63elapsed 180%CPU (0avgtext+0avgdata 1625740maxresident)k
+0inputs+0outputs (0major+590202minor)pagefaults 0swaps
