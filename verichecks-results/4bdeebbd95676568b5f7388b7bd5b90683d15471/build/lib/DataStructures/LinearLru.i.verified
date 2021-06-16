@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 286 seconds
+
+Slowest files:
+	96.28	./lib/DataStructures/LinearMutableMap.i.dfy
+	40.99	./lib/Base/Sequences.i.dfy
+	33.36	./lib/DataStructures/LinearDList.i.dfy
+	31.33	./lib/DataStructures/LinearMutableMapBase.i.dfy
+	16.98	./lib/Lang/LinearSequence.i.dfy
+	14.3	./lib/DataStructures/LinearLru.i.dfy
+	11.51	./lib/DataStructures/LruModel.i.dfy
+	9.96	./lib/Base/Maps.i.dfy
+	5.58	./lib/Lang/LinearSequence.s.dfy
+	3.59	./lib/Base/SetBijectivity.i.dfy
