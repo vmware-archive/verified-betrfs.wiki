@@ -1,0 +1,12 @@
+Overall: Success
+
+Total build time: 277 seconds
+
+Slowest files:
+	261.3	./lib/Base/BitsetLemmas.i.dfy
+	4.7	./lib/DataStructures/BitmapModel.i.dfy
+	3.28	./lib/Lang/NativeTypes.s.dfy
+	3.13	./lib/Lang/System/NativeArrays.s.dfy
+	1.81	./lib/Lang/System/SeqComparison.s.dfy
+	1.63	./lib/Base/Option.s.dfy
+	1.29	./lib/Base/MathAxioms.s.dfy

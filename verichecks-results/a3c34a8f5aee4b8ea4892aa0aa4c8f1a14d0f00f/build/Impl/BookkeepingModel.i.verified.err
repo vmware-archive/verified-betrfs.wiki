@@ -1,0 +1,28 @@
+./PivotBetree/PivotBetreeGraph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/../Betree/Graph.i.dfy[PivotBetreeGraph](197,33): Verification out of resource (Impl$$PivotBetreeGraph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 12 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	258.26user 1.69system 4:32.91elapsed 95%CPU (0avgtext+0avgdata 539668maxresident)k
+	0inputs+0outputs (0major+599322minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	132.58user 2.40system 0:58.97elapsed 228%CPU (0avgtext+0avgdata 966496maxresident)k
+	0inputs+0outputs (0major+436565minor)pagefaults 0swaps
+
+./Betree/BetreeInv.i.dfy
+	
+	Dafny program verifier finished with 87 verified, 0 errors
+	285.64user 2.77system 1:36.65elapsed 298%CPU (0avgtext+0avgdata 629108maxresident)k
+	0inputs+0outputs (0major+572279minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1523,33): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesWFRedirect)
+	
+	Dafny program verifier finished with 148 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	744.82user 11.75system 4:25.25elapsed 285%CPU (0avgtext+0avgdata 2084684maxresident)k
+	0inputs+0outputs (0major+3754386minor)pagefaults 0swaps
+
