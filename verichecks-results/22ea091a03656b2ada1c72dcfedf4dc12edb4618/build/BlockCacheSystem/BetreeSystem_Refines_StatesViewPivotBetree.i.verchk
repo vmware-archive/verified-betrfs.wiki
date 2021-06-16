@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BetreeSystem_Refines_StatesViewPivotBetree.i.dfy(75,33): Verification out of resource (Impl$$BetreeSystem__Refines__StatesViewPivotBetree.__default.BlockCacheMoveStepRefines)
+
+Dafny program verifier finished with 12 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+99.27user 1.64system 1:07.67elapsed 149%CPU (0avgtext+0avgdata 1135468maxresident)k
+0inputs+0outputs (0major+469240minor)pagefaults 0swaps

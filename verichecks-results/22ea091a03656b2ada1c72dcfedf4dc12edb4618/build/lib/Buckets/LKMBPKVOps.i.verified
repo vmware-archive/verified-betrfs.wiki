@@ -1,0 +1,23 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Base/Arrays.i.dfy
+	./lib/Base/Multisets.i.dfy
+
+Files failing with exceeded rlimit
+	./lib/Buckets/LKMBPKVOps.i.dfy
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 1560 seconds
+
+Slowest files:
+	246.41	./lib/Base/total_order.i.dfy
+	185.35	./lib/Buckets/PackedKV.i.dfy
+	133.65	./lib/DataStructures/BtreeModel.i.dfy
+	121.87	./lib/Buckets/BucketFlushModel.i.dfy
+	113.77	./lib/Buckets/PackedStringArray.i.dfy
+	99.55	./lib/DataStructures/KMBtree.i.dfy
+	89.34	./lib/Buckets/BucketWeights.i.dfy
+	80.02	./lib/Base/total_order_impl.i.dfy
+	79.71	./lib/Buckets/LKMBPKVOps.i.dfy
+	75.8	./lib/Buckets/BucketsLib.i.dfy

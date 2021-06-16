@@ -1,0 +1,96 @@
+./PivotBetree/PivotBetreeSpec.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(633,11): Verification inconclusive (CheckWellformed$$PivotBetreeSpec.__default.RestrictAndTranslateChild)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(1070,12): Verification inconclusive (CheckWellformed$$PivotBetreeSpec.__default.ValidBetreeStep)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(1101,11): Verification inconclusive (CheckWellformed$$PivotBetreeSpec.__default.BetreeStepOps)
+	
+	Dafny program verifier finished with 70 verified, 0 errors, 3 inconclusives
+	Command exited with non-zero status 4
+	146.36user 2.58system 0:55.27elapsed 269%CPU (0avgtext+0avgdata 1022620maxresident)k
+	0inputs+0outputs (0major+460023minor)pagefaults 0swaps
+
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	83.83user 0.62system 1:17.69elapsed 108%CPU (0avgtext+0avgdata 240900maxresident)k
+	0inputs+0outputs (0major+175452minor)pagefaults 0swaps
+
+./lib/Base/Multisets.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(117,69): Error: value does not satisfy the subset constraints of 'A --> B' (possible cause: it may have read effects)
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon4_Then
+	    (0,0): anon3
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(120,16): Error: A postcondition might not hold on this return path.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(117,35): Related location: This is the postcondition that might not hold.
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon16_Then
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Base/Multisets.i.dfy(136,57): Error: value does not satisfy the subset constraints of 'A --> B' (possible cause: it may have read effects)
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon16_Else
+	    (0,0): anon17_Then
+	    (0,0): anon18_Then
+	    (0,0): anon19_Then
+	    (0,0): anon7
+	    (0,0): anon23_Then
+	
+	Dafny program verifier finished with 35 verified, 3 errors
+	Command exited with non-zero status 4
+	20.49user 0.54system 0:08.60elapsed 244%CPU (0avgtext+0avgdata 322152maxresident)k
+	0inputs+0outputs (0major+103832minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(90,11): Verification out of resource (CheckWellformed$$TranslationLib.__default.SplitRightEdges)
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(128,8): Verification inconclusive (Impl$$TranslationLib.__default.WFConcatEdges)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(410,11): Verification inconclusive (CheckWellformed$$TranslationLib.__default.RevPrefixSet)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(448,8): Verification inconclusive (Impl$$TranslationLib.__default.ComposePrefixSetCorrect)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(508,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.prefixIslcp)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(524,8): Verification inconclusive (Impl$$TranslationLib.__default.PrefixLteProperties)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(568,11): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivotPairInternal)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(647,8): Verification inconclusive (Impl$$TranslationLib.__default.AllKeysLtPrefix)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(722,11): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivots)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(768,8): Verification inconclusive (Impl$$TranslationLib.__default.TranslatePivotsEdgesPreserveTranslateKey)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(833,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslatePivotsSameRoute)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(943,8): Verification inconclusive (CheckWellformed$$TranslationLib.__default.TranslateBucketSameMessage)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(982,8): Verification inconclusive (Impl$$TranslationLib.__default.SameLcpSubfix)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(1005,8): Verification inconclusive (Impl$$TranslationLib.__default.SameLcprightSubfix)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(1054,8): Verification inconclusive (Impl$$TranslationLib.__default.SameLcpLcpSubfix)
+	
+	Dafny program verifier finished with 54 verified, 0 errors, 14 inconclusives, 1 out of resource
+	Command exited with non-zero status 4
+	128.92user 2.37system 0:51.08elapsed 257%CPU (0avgtext+0avgdata 640020maxresident)k
+	0inputs+0outputs (0major+486894minor)pagefaults 0swaps
+

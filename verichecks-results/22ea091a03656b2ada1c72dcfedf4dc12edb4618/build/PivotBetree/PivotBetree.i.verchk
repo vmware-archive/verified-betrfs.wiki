@@ -1,0 +1,12 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetree.i.dfy(125,8): Verification inconclusive (Impl$$PivotBetree.__default.OpRefines)
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetree.i.dfy(241,8): Verification inconclusive (Impl$$PivotBetree.__default.BetreeStepRefines)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetree.i.dfy(347,8): Verification inconclusive (Impl$$PivotBetree.__default.RefinesNext)
+
+Dafny program verifier finished with 29 verified, 0 errors, 3 inconclusives
+Command exited with non-zero status 4
+105.00user 2.11system 0:50.96elapsed 210%CPU (0avgtext+0avgdata 970532maxresident)k
+0inputs+0outputs (0major+518662minor)pagefaults 0swaps

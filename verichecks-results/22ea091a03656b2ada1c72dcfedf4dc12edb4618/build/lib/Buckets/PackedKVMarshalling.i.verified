@@ -1,0 +1,22 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Base/Multisets.i.dfy
+	./lib/Marshalling/GenericMarshalling.i.dfy
+
+Files failing with exceeded rlimit
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 1342 seconds
+
+Slowest files:
+	246.41	./lib/Base/total_order.i.dfy
+	185.35	./lib/Buckets/PackedKV.i.dfy
+	121.87	./lib/Buckets/BucketFlushModel.i.dfy
+	113.77	./lib/Buckets/PackedStringArray.i.dfy
+	89.34	./lib/Buckets/BucketWeights.i.dfy
+	88.94	./lib/Marshalling/GenericMarshalling.i.dfy
+	80.02	./lib/Base/total_order_impl.i.dfy
+	75.8	./lib/Buckets/BucketsLib.i.dfy
+	47.86	./lib/Buckets/BoundedPivotsLib.i.dfy
+	39.99	./lib/Base/Sequences.i.dfy

@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/EvictImpl.i.dfy(89,9): Verification out of resource (Impl$$EvictImpl.__default.EvictOrDealloc)
+
+Dafny program verifier finished with 9 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+97.10user 2.24system 1:01.16elapsed 162%CPU (0avgtext+0avgdata 1766040maxresident)k
+0inputs+0outputs (0major+614046minor)pagefaults 0swaps

@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Checksums/BitLemmas.i.dfy
+
+Total build time: 149 seconds
+
+Slowest files:
+	26.47	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.63	./lib/Checksums/F2_X_Lemmas.i.dfy
+	18.56	./lib/Checksums/CRC32CImpl.i.dfy
+	14.8	./lib/Checksums/BitLemmas.i.dfy
+	12.09	./lib/Checksums/CRC32C_Lut.i.dfy
+	6.34	./lib/Lang/System/F2_X.s.dfy
+	5.58	./lib/Math/Math.i.dfy
+	5.49	./lib/Lang/LinearSequence.s.dfy
+	4.12	./lib/Lang/System/PackedInts.s.dfy
+	3.88	./lib/Math/Nonlinear.i.dfy

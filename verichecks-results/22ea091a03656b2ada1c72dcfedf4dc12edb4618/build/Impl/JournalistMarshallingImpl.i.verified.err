@@ -1,0 +1,43 @@
+./lib/Checksums/CRC32CArrayImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/CRC32CArrayImpl.i.dfy(97,4): Verification out of resource (Impl$$CRC32__C__Array__Impl.__default.compute__crc32__main)
+	
+	Dafny program verifier finished with 11 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	21.07user 0.39system 0:19.96elapsed 107%CPU (0avgtext+0avgdata 215184maxresident)k
+	0inputs+0outputs (0major+84453minor)pagefaults 0swaps
+
+./Impl/JournalistMarshallingModel.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(653,10): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon71_Else
+	    (0,0): anon72_Else
+	    (0,0): anon6
+	    (0,0): anon73_Else
+	    (0,0): anon9
+	    (0,0): anon74_Else
+	    (0,0): anon12
+	    (0,0): anon75_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(572,5): anon82_Else
+	    (0,0): anon83_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(617,5): anon91_Else
+	    (0,0): anon99_Then
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(650,7): anon100_Else
+	    (0,0): anon101_Then
+	
+	Dafny program verifier finished with 58 verified, 1 error
+	Command exited with non-zero status 4
+	44.65user 1.13system 0:21.23elapsed 215%CPU (0avgtext+0avgdata 430456maxresident)k
+	0inputs+0outputs (0major+138983minor)pagefaults 0swaps
+
+./lib/Checksums/BitLemmas.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Checksums/BitLemmas.i.dfy(281,8): Error: the calculation step between the previous line and this line might not hold
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon11_Then
+	
+	Dafny program verifier finished with 39 verified, 1 error
+	Command exited with non-zero status 4
+	14.80user 0.49system 0:07.75elapsed 197%CPU (0avgtext+0avgdata 215544maxresident)k
+	0inputs+0outputs (0major+66058minor)pagefaults 0swaps
+
