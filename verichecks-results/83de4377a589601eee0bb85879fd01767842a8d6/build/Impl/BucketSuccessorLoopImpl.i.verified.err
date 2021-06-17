@@ -1,0 +1,14 @@
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(774,8): Verification out of resource (Impl$$TranslationLib.__default.TranslatePivotsEdgesPreserveTranslateKey)
+	
+	Dafny program verifier finished with 68 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	142.78user 2.37system 0:51.42elapsed 282%CPU (0avgtext+0avgdata 633236maxresident)k
+	0inputs+0outputs (0major+539955minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	135.71user 2.47system 0:58.07elapsed 237%CPU (0avgtext+0avgdata 973252maxresident)k
+	0inputs+0outputs (0major+429089minor)pagefaults 0swaps
+

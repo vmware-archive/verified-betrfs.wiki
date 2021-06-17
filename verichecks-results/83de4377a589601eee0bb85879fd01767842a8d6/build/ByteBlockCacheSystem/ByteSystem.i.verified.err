@@ -1,0 +1,68 @@
+./PivotBetree/PivotBetreeGraph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/../Betree/Graph.i.dfy[PivotBetreeGraph](197,33): Verification out of resource (Impl$$PivotBetreeGraph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 12 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	267.38user 1.85system 4:39.60elapsed 96%CPU (0avgtext+0avgdata 539740maxresident)k
+	0inputs+0outputs (0major+612998minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1523,33): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesWFRedirect)
+	
+	Dafny program verifier finished with 148 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	731.13user 11.58system 4:24.46elapsed 280%CPU (0avgtext+0avgdata 2085212maxresident)k
+	0inputs+0outputs (0major+3360038minor)pagefaults 0swaps
+
+./Betree/BetreeInv.i.dfy
+	
+	Dafny program verifier finished with 87 verified, 0 errors
+	283.02user 2.70system 1:37.09elapsed 294%CPU (0avgtext+0avgdata 657812maxresident)k
+	0inputs+0outputs (0major+568252minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpec.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(276,28): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon20_Then
+	    (0,0): anon3
+	    (0,0): anon21_Else
+	    (0,0): anon6
+	    (0,0): anon22_Then
+	    (0,0): anon9
+	    (0,0): anon23_Else
+	    (0,0): anon25_Else
+	    (0,0): anon26_Then
+	    (0,0): anon18
+	
+	Dafny program verifier finished with 72 verified, 1 error
+	Command exited with non-zero status 4
+	142.41user 2.57system 0:55.70elapsed 260%CPU (0avgtext+0avgdata 870008maxresident)k
+	0inputs+0outputs (0major+478959minor)pagefaults 0swaps
+
+./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy(60,33): Verification inconclusive (Impl$$StatesViewPivotBetree__Refines__StatesViewMap.__default.RefinesNextStep)
+	
+	Dafny program verifier finished with 8 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	110.25user 2.69system 1:35.97elapsed 117%CPU (0avgtext+0avgdata 1839400maxresident)k
+	0inputs+0outputs (0major+1101681minor)pagefaults 0swaps
+
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	3086.44user 41.81system 13:38.25elapsed 382%CPU (0avgtext+0avgdata 4744976maxresident)k
+	0inputs+0outputs (0major+15860495minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(774,8): Verification out of resource (Impl$$TranslationLib.__default.TranslatePivotsEdgesPreserveTranslateKey)
+	
+	Dafny program verifier finished with 68 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	142.78user 2.37system 0:51.42elapsed 282%CPU (0avgtext+0avgdata 633236maxresident)k
+	0inputs+0outputs (0major+539955minor)pagefaults 0swaps
+

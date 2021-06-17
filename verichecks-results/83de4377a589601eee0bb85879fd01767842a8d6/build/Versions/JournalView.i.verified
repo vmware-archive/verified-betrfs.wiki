@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 154 seconds
+
+Slowest files:
+	40.06	./lib/Base/Sequences.i.dfy
+	16.17	./lib/Lang/LinearSequence.i.dfy
+	12.98	./lib/Base/Message.i.dfy
+	10.1	./Versions/JournalView.i.dfy
+	9.82	./MapSpec/MapSpec.s.dfy
+	9.42	./lib/Base/Maps.i.dfy
+	9.17	./BlockCacheSystem/DiskLayout.i.dfy
+	6.72	./MapSpec/Journal.i.dfy
+	6.43	./MapSpec/ThreeStateVersioned.s.dfy
+	5.91	./PivotBetree/Bounds.i.dfy
