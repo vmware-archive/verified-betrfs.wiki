@@ -1,0 +1,25 @@
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(77,44): Error: possible violation of postcondition of forall statement
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon24_Else
+	    (0,0): anon25_Then
+	    (0,0): anon26_Then
+	    (0,0): anon27_Else
+	    (0,0): anon29_Then
+	    (0,0): anon30_Else
+	    (0,0): anon19
+	
+	Dafny program verifier finished with 68 verified, 1 error
+	Command exited with non-zero status 4
+	138.83user 2.40system 0:54.15elapsed 260%CPU (0avgtext+0avgdata 668936maxresident)k
+	0inputs+0outputs (0major+551966minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeGraph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/../Betree/Graph.i.dfy[PivotBetreeGraph](197,33): Verification out of resource (Impl$$PivotBetreeGraph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 12 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	264.11user 1.86system 4:37.45elapsed 95%CPU (0avgtext+0avgdata 539612maxresident)k
+	0inputs+0outputs (0major+606577minor)pagefaults 0swaps
+

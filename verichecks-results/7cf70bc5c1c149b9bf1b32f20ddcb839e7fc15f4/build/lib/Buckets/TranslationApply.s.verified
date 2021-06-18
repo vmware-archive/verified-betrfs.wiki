@@ -1,0 +1,8 @@
+Overall: Success
+
+Total build time: 8 seconds
+
+Slowest files:
+	3.39	./lib/Lang/NativeTypes.s.dfy
+	3.02	./lib/Base/KeyType.s.dfy
+	2.07	./lib/Buckets/TranslationApply.s.dfy

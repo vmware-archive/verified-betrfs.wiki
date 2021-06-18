@@ -1,0 +1,23 @@
+Overall: Fail
+
+Files failing with verification error
+	./PivotBetree/PivotBetreeSpec.i.dfy
+	./lib/Buckets/TranslationLib.i.dfy
+
+Files failing with exceeded rlimit
+	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	./PivotBetree/PivotBetreeGraph.i.dfy
+
+Total build time: 5872 seconds
+
+Slowest files:
+	3100.75	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	264.11	./PivotBetree/PivotBetreeGraph.i.dfy
+	253.68	./lib/Base/total_order.i.dfy
+	174.89	./lib/Buckets/PackedKV.i.dfy
+	138.83	./lib/Buckets/TranslationLib.i.dfy
+	137.67	./lib/Buckets/BucketFlushModel.i.dfy
+	134.51	./PivotBetree/PivotBetreeSpec.i.dfy
+	123.49	./lib/Buckets/PackedStringArray.i.dfy
+	114.82	./BlockCacheSystem/BlockCache.i.dfy
+	103.95	./ByteBlockCacheSystem/InterpretationDiskOps.i.dfy
