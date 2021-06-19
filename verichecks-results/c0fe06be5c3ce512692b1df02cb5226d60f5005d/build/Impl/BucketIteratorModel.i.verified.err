@@ -1,0 +1,17 @@
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(77,44): Error: possible violation of postcondition of forall statement
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon24_Else
+	    (0,0): anon25_Then
+	    (0,0): anon26_Then
+	    (0,0): anon27_Else
+	    (0,0): anon29_Then
+	    (0,0): anon30_Else
+	    (0,0): anon19
+	
+	Dafny program verifier finished with 68 verified, 1 error
+	Command exited with non-zero status 4
+	137.57user 2.50system 0:52.18elapsed 268%CPU (0avgtext+0avgdata 645488maxresident)k
+	0inputs+0outputs (0major+539336minor)pagefaults 0swaps
+

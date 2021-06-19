@@ -1,0 +1,33 @@
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(77,44): Error: possible violation of postcondition of forall statement
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon24_Else
+	    (0,0): anon25_Then
+	    (0,0): anon26_Then
+	    (0,0): anon27_Else
+	    (0,0): anon29_Then
+	    (0,0): anon30_Else
+	    (0,0): anon19
+	
+	Dafny program verifier finished with 68 verified, 1 error
+	Command exited with non-zero status 4
+	137.57user 2.50system 0:52.18elapsed 268%CPU (0avgtext+0avgdata 645488maxresident)k
+	0inputs+0outputs (0major+539336minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationImpl.i.dfy(594,9): Verification out of resource (Impl$$TranslationImpl.__default.ComputeTranslateBucket)
+	
+	Dafny program verifier finished with 70 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	140.39user 3.34system 1:03.38elapsed 226%CPU (0avgtext+0avgdata 1068584maxresident)k
+	0inputs+0outputs (0major+744394minor)pagefaults 0swaps
+
+./lib/Buckets/BucketImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/BucketImpl.i.dfy(954,43): Verification out of resource (Impl$$BucketImpl.MutBucket.BucketListConcat3)
+	
+	Dafny program verifier finished with 70 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	151.97user 2.74system 1:05.45elapsed 236%CPU (0avgtext+0avgdata 947884maxresident)k
+	0inputs+0outputs (0major+599401minor)pagefaults 0swaps
+
