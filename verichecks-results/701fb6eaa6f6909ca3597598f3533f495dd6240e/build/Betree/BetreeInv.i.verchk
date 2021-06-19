@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(890,33): Verification out of resource (Impl$$BetreeInv.__default.RedirectPreservesLookups)
+
+Dafny program verifier finished with 90 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+377.32user 3.35system 2:29.87elapsed 254%CPU (0avgtext+0avgdata 642204maxresident)k
+0inputs+0outputs (0major+727502minor)pagefaults 0swaps

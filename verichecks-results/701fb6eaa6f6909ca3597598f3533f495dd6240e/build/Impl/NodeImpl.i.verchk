@@ -1,0 +1,17 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/NodeImpl.i.dfy(481,12): Error: assertion violation
+Execution trace:
+    (0,0): anon0
+    (0,0): anon17_Else
+    (0,0): anon19_Else
+    (0,0): anon20_Then
+    (0,0): anon9
+    (0,0): anon21_Then
+    (0,0): anon11
+    (0,0): anon22_Then
+    (0,0): anon13
+    (0,0): anon23_Then
+
+Dafny program verifier finished with 34 verified, 1 error
+Command exited with non-zero status 4
+157.53user 2.68system 1:32.97elapsed 172%CPU (0avgtext+0avgdata 1271400maxresident)k
+0inputs+0outputs (0major+696962minor)pagefaults 0swaps
