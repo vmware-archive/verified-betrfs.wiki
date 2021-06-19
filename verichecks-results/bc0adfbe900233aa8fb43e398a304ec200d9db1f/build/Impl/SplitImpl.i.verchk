@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SplitImpl.i.dfy(51,9): Verification out of resource (Impl$$SplitImpl.__default.splitBookkeeping)
+
+Dafny program verifier finished with 11 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+126.46user 2.52system 1:07.92elapsed 189%CPU (0avgtext+0avgdata 1932384maxresident)k
+0inputs+0outputs (0major+699749minor)pagefaults 0swaps

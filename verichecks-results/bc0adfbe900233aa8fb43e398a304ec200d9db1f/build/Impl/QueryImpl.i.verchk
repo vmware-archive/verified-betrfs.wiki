@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/QueryImpl.i.dfy(45,36): Verification inconclusive (Impl$$QueryImpl.__default.queryIterate)
+
+Dafny program verifier finished with 3 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+112.77user 1.97system 1:34.20elapsed 121%CPU (0avgtext+0avgdata 1412224maxresident)k
+0inputs+0outputs (0major+589703minor)pagefaults 0swaps

@@ -1,0 +1,22 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Base/Multisets.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/Graph.i.dfy
+	./lib/Buckets/TranslationLib.i.dfy
+
+Total build time: 1040 seconds
+
+Slowest files:
+	246.72	./lib/Base/total_order.i.dfy
+	129.44	./lib/Buckets/TranslationLib.i.dfy
+	83.74	./Betree/Graph.i.dfy
+	80.65	./lib/Base/total_order_impl.i.dfy
+	76.03	./lib/Buckets/BucketsLib.i.dfy
+	47.82	./lib/Buckets/BoundedPivotsLib.i.dfy
+	39.89	./lib/Base/Sequences.i.dfy
+	34.89	./lib/Buckets/MapSeqs.i.dfy
+	32.08	./BlockCacheSystem/JournalDisk.i.dfy
+	28.05	./BlockCacheSystem/BlockDisk.i.dfy

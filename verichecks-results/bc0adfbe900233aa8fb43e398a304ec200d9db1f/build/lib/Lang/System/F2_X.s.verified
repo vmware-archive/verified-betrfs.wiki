@@ -1,0 +1,8 @@
+Overall: Success
+
+Total build time: 13 seconds
+
+Slowest files:
+	6.56	./lib/Lang/System/F2_X.s.dfy
+	3.49	./lib/Lang/NativeTypes.s.dfy
+	3.01	./lib/Lang/System/Bits.s.dfy

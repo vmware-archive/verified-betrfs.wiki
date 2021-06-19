@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 332 seconds
+
+Slowest files:
+	61.3	./Versions/CompositeView_Refines_TSJMap.i.dfy
+	39.89	./lib/Base/Sequences.i.dfy
+	29.55	./Versions/CompositeView.i.dfy
+	22.79	./MapSpec/TSJ.i.dfy
+	21.32	./MapSpec/TSJMap_Refines_ThreeStateVersionedMap.i.dfy
+	16.9	./lib/Lang/LinearSequence.i.dfy
+	15.17	./MapSpec/TSJMap.i.dfy
+	12.62	./lib/Base/Message.i.dfy
+	12.24	./Versions/CompositeView_Refines_ThreeStateVersionedMap.i.dfy
+	11.97	./Versions/JournalView.i.dfy

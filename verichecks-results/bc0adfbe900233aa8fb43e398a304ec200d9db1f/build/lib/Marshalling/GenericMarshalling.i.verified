@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Marshalling/GenericMarshalling.i.dfy
+
+Total build time: 455 seconds
+
+Slowest files:
+	246.72	./lib/Base/total_order.i.dfy
+	88.74	./lib/Marshalling/GenericMarshalling.i.dfy
+	39.89	./lib/Base/Sequences.i.dfy
+	16.9	./lib/Lang/LinearSequence.i.dfy
+	9.56	./lib/Base/Maps.i.dfy
+	5.63	./lib/Marshalling/Util.i.dfy
+	5.56	./lib/Lang/LinearSequence.s.dfy
+	5.54	./lib/Math/Math.i.dfy
+	4.8	./lib/Marshalling/Seqs.i.dfy
+	4.17	./lib/Lang/System/PackedInts.s.dfy
