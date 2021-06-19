@@ -1,0 +1,16 @@
+./Betree/Graph.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Graph.i.dfy(161,8): Verification out of resource (Impl$$Graph.__default.LocalEditPreservesAcyclic)
+	
+	Dafny program verifier finished with 18 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	82.35user 0.68system 1:16.78elapsed 108%CPU (0avgtext+0avgdata 254756maxresident)k
+	0inputs+0outputs (0major+179677minor)pagefaults 0swaps
+
+./Betree/Betree_Refines_Map.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/Betree_Refines_Map.i.dfy(272,8): Verification out of resource (Impl$$Betree__Refines__Map.__default.SuccQueryStepRefinesMap)
+	
+	Dafny program verifier finished with 38 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	78.68user 1.83system 0:40.03elapsed 201%CPU (0avgtext+0avgdata 587496maxresident)k
+	0inputs+0outputs (0major+477049minor)pagefaults 0swaps
+

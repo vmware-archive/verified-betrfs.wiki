@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Base/Arrays.i.dfy
+
+Total build time: 737 seconds
+
+Slowest files:
+	245.34	./lib/Base/total_order.i.dfy
+	132.73	./lib/DataStructures/BtreeModel.i.dfy
+	99.2	./lib/DataStructures/KMBtree.i.dfy
+	80.19	./lib/Base/total_order_impl.i.dfy
+	50.5	./lib/DataStructures/MutableBtree.i.dfy
+	40.0	./lib/Base/Sequences.i.dfy
+	16.74	./lib/Lang/LinearSequence.i.dfy
+	12.72	./lib/Base/Message.i.dfy
+	9.57	./lib/Base/Maps.i.dfy
+	8.09	./lib/Lang/LinearBox.i.dfy

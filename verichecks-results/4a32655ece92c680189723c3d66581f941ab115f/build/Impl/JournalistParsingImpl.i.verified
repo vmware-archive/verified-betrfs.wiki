@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Checksums/BitLemmas.i.dfy
+
+Total build time: 307 seconds
+
+Slowest files:
+	40.0	./lib/Base/Sequences.i.dfy
+	26.39	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.36	./lib/Checksums/F2_X_Lemmas.i.dfy
+	18.77	./lib/Checksums/CRC32CImpl.i.dfy
+	18.17	./BlockCacheSystem/JournalRange.i.dfy
+	16.74	./lib/Lang/LinearSequence.i.dfy
+	14.77	./lib/Checksums/BitLemmas.i.dfy
+	14.55	./ByteBlockCacheSystem/JournalBytes.i.dfy
+	14.12	./Impl/JournalistParsingImpl.i.dfy
+	12.98	./ByteBlockCacheSystem/AsyncDiskModel.s.dfy

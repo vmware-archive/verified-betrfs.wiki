@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Base/Multisets.i.dfy
+
+Total build time: 105 seconds
+
+Slowest files:
+	40.0	./lib/Base/Sequences.i.dfy
+	20.89	./lib/Base/Multisets.i.dfy
+	16.74	./lib/Lang/LinearSequence.i.dfy
+	9.57	./lib/Base/Maps.i.dfy
+	5.22	./lib/Lang/LinearSequence.s.dfy
+	3.48	./lib/Lang/NativeTypes.s.dfy
+	2.58	./lib/Lang/LinearMaybe.s.dfy
+	2.27	./lib/Base/mathematics.i.dfy
+	1.72	./lib/Base/Option.s.dfy
+	1.67	./lib/Base/MapRemove.s.dfy

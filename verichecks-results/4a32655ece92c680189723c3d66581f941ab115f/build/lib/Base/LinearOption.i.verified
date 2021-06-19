@@ -1,0 +1,7 @@
+Overall: Success
+
+Total build time: 4 seconds
+
+Slowest files:
+	2.8	./lib/Base/LinearOption.i.dfy
+	1.72	./lib/Base/Option.s.dfy

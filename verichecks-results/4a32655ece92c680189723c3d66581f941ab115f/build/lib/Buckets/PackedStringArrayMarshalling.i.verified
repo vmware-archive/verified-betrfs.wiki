@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 665 seconds
+
+Slowest files:
+	245.34	./lib/Base/total_order.i.dfy
+	112.78	./lib/Buckets/PackedStringArray.i.dfy
+	87.47	./lib/Marshalling/GenericMarshalling.i.dfy
+	80.19	./lib/Base/total_order_impl.i.dfy
+	40.0	./lib/Base/Sequences.i.dfy
+	19.64	./lib/Buckets/PackedStringArrayMarshalling.i.dfy
+	16.74	./lib/Lang/LinearSequence.i.dfy
+	9.57	./lib/Base/Maps.i.dfy
+	5.65	./lib/Marshalling/Util.i.dfy
+	5.6	./lib/Math/Math.i.dfy
