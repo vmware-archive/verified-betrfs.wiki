@@ -1,0 +1,7 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+
+Dafny program verifier finished with 97 verified, 0 errors
+122.84user 1.89system 0:56.54elapsed 220%CPU (0avgtext+0avgdata 541548maxresident)k
+0inputs+0outputs (0major+291636minor)pagefaults 0swaps
