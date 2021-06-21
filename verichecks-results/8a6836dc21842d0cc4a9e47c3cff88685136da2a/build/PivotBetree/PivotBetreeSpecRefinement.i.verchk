@@ -1,0 +1,61 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(740,33): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.InterpretBucketStackEqInterpretLookupIter)
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1320,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.MergeRefinesWFRedirect)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1372,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.MergeRefinesRedirectNewParent)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1372,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.MergeRefinesRedirectNewParent)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1387,33): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.MergeRefinesRedirectNewChildren)
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1479,33): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.MergeRouteNewChild)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1523,33): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesWFRedirect)
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+Prover error: Invalid PING response from the prover: unsat
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1523,33): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesWFRedirect)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1544,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewParent)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1544,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewParent)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1558,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewChildren)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1558,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewChildren)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1608,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewGrandChildren)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1639,33): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.SplitRouteNewChild)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1672,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.RefinesValidSplit)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1995,23): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.FlushRefinesOps)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1995,23): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.FlushRefinesOps)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2006,48): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.GrowRefinesOps)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2025,23): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesOps)
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2159,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.RepivotPreservesNode)
+
+Dafny program verifier finished with 129 verified, 0 errors, 19 inconclusives, 1 out of resource
+Command exited with non-zero status 4
+755.42user 11.09system 4:36.10elapsed 277%CPU (0avgtext+0avgdata 2084780maxresident)k
+0inputs+0outputs (0major+3276349minor)pagefaults 0swaps

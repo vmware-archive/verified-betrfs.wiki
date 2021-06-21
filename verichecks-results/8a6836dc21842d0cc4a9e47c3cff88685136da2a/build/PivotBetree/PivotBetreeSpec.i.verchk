@@ -1,0 +1,18 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpec.i.dfy(276,28): Error: assertion violation
+Execution trace:
+    (0,0): anon0
+    (0,0): anon20_Then
+    (0,0): anon3
+    (0,0): anon21_Else
+    (0,0): anon6
+    (0,0): anon22_Then
+    (0,0): anon9
+    (0,0): anon23_Else
+    (0,0): anon25_Else
+    (0,0): anon26_Then
+    (0,0): anon18
+
+Dafny program verifier finished with 72 verified, 1 error
+Command exited with non-zero status 4
+143.00user 2.42system 0:52.92elapsed 274%CPU (0avgtext+0avgdata 926800maxresident)k
+0inputs+0outputs (0major+485153minor)pagefaults 0swaps
