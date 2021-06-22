@@ -1,0 +1,14 @@
+Overall: Success
+
+Total build time: 36 seconds
+
+Slowest files:
+	9.57	./BlockCacheSystem/DiskLayout.i.dfy
+	7.69	./Versions/StatesView.i.dfy
+	5.94	./PivotBetree/Bounds.i.dfy
+	3.6	./lib/Lang/NativeTypes.s.dfy
+	3.26	./lib/Base/KeyType.s.dfy
+	2.34	./Versions/VOp.i.dfy
+	1.86	./lib/Base/Option.s.dfy
+	1.18	./MapSpec/UIStateMachine.s.dfy
+	0.96	./MapSpec/UI.s.dfy

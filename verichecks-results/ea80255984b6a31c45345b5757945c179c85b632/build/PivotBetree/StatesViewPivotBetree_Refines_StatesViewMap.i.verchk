@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy(60,33): Verification inconclusive (Impl$$StatesViewPivotBetree__Refines__StatesViewMap.__default.RefinesNextStep)
+
+Dafny program verifier finished with 8 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+125.31user 2.81system 1:51.06elapsed 115%CPU (0avgtext+0avgdata 1837436maxresident)k
+0inputs+0outputs (0major+1116830minor)pagefaults 0swaps

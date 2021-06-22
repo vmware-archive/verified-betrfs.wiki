@@ -1,0 +1,26 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Buckets/TranslationLib.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/BetreeInv.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Total build time: 13923 seconds
+
+Slowest files:
+	3234.8	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1457.56	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	892.41	./BlockCacheSystem/BlockSystem.i.dfy
+	831.34	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	413.73	./Impl/IndirectionTable.i.dfy
+	403.52	./Betree/BetreeInv.i.dfy
+	271.21	./lib/Base/BitsetLemmas.i.dfy
+	269.41	./Impl/MarshallingImpl.i.dfy
+	257.9	./lib/Base/total_order.i.dfy
+	251.92	./BlockCacheSystem/JournalSystem.i.dfy

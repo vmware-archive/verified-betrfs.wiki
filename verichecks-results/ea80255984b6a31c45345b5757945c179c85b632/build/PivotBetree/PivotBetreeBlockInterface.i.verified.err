@@ -1,0 +1,17 @@
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(87,14): Error: the calculation step between the previous line and this line might not hold
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon24_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(62,32): anon25_Else
+	    (0,0): anon26_Then
+	    (0,0): anon27_Else
+	    (0,0): anon29_Then
+	    (0,0): anon30_Then
+	    (0,0): anon34_Then
+	
+	Dafny program verifier finished with 68 verified, 1 error
+	Command exited with non-zero status 4
+	138.96user 2.48system 0:52.83elapsed 267%CPU (0avgtext+0avgdata 649692maxresident)k
+	0inputs+0outputs (0major+535575minor)pagefaults 0swaps
+
