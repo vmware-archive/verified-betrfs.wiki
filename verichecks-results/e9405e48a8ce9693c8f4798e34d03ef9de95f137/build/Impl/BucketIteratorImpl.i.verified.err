@@ -1,0 +1,17 @@
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	137.58user 2.69system 1:03.17elapsed 222%CPU (0avgtext+0avgdata 1075080maxresident)k
+	0inputs+0outputs (0major+466937minor)pagefaults 0swaps
+
+./lib/Buckets/PackedStringArray.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/../Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/PackedStringArray.i.dfy(525,34): Verification out of resource (Impl$$PackedStringArray.__default.BinarySearchIndexOfFirstKeyGtePivot)
+	
+	Dafny program verifier finished with 96 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	129.67user 1.89system 1:01.02elapsed 215%CPU (0avgtext+0avgdata 537948maxresident)k
+	0inputs+0outputs (0major+257141minor)pagefaults 0swaps
+

@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Buckets/PackedStringArray.i.dfy
+
+Total build time: 3289 seconds
+
+Slowest files:
+	409.13	./Impl/IndirectionTable.i.dfy
+	270.67	./lib/Base/BitsetLemmas.i.dfy
+	257.15	./lib/Base/total_order.i.dfy
+	180.89	./lib/Buckets/PackedKV.i.dfy
+	144.97	./lib/Buckets/BucketFlushModel.i.dfy
+	143.37	./PivotBetree/PivotBetreeSpec.i.dfy
+	142.2	./lib/Buckets/TranslationLib.i.dfy
+	129.67	./lib/Buckets/PackedStringArray.i.dfy
+	117.6	./BlockCacheSystem/BlockCache.i.dfy
+	105.8	./ByteBlockCacheSystem/Marshalling.i.dfy
