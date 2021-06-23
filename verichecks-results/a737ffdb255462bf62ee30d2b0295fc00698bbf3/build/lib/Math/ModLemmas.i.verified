@@ -1,0 +1,8 @@
+Overall: Success
+
+Total build time: 11 seconds
+
+Slowest files:
+	5.39	./lib/Math/Math.i.dfy
+	3.67	./lib/Math/Nonlinear.i.dfy
+	2.87	./lib/Math/ModLemmas.i.dfy
