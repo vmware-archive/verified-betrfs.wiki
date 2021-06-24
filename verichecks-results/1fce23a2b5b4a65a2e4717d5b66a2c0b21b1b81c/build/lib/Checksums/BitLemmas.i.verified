@@ -1,0 +1,14 @@
+Overall: Success
+
+Total build time: 47 seconds
+
+Slowest files:
+	14.67	./lib/Checksums/BitLemmas.i.dfy
+	6.39	./lib/Lang/System/F2_X.s.dfy
+	5.54	./lib/Math/Math.i.dfy
+	4.03	./lib/Checksums/CRC32C.s.dfy
+	3.81	./lib/Math/Nonlinear.i.dfy
+	3.78	./lib/Lang/System/PackedInts.s.dfy
+	3.52	./lib/Lang/NativeTypes.s.dfy
+	2.99	./lib/Lang/System/Bits.s.dfy
+	2.98	./lib/Math/ModLemmas.i.dfy

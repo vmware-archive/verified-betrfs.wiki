@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 1471 seconds
+
+Slowest files:
+	255.25	./lib/Base/total_order.i.dfy
+	215.4	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	144.44	./PivotBetree/PivotBetreeSpec.i.dfy
+	140.75	./lib/Buckets/BucketFlushModel.i.dfy
+	140.18	./lib/Buckets/TranslationLib.i.dfy
+	89.55	./lib/Buckets/BucketWeights.i.dfy
+	80.7	./lib/Base/total_order_impl.i.dfy
+	77.65	./lib/Buckets/BucketsLib.i.dfy
+	49.94	./PivotBetree/PivotBetreeGraph.i.dfy
+	47.64	./lib/Buckets/BoundedPivotsLib.i.dfy
