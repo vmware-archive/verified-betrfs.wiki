@@ -1,0 +1,18 @@
+./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy(60,33): Verification inconclusive (Impl$$StatesViewPivotBetree__Refines__StatesViewMap.__default.RefinesNextStep)
+	
+	Dafny program verifier finished with 8 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	120.29user 2.85system 1:46.76elapsed 115%CPU (0avgtext+0avgdata 1837492maxresident)k
+	0inputs+0outputs (0major+1115364minor)pagefaults 0swaps
+
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1523,33): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesWFRedirect)
+	
+	Dafny program verifier finished with 148 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	764.03user 11.70system 4:46.54elapsed 270%CPU (0avgtext+0avgdata 2099656maxresident)k
+	0inputs+0outputs (0major+3631729minor)pagefaults 0swaps
+
