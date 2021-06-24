@@ -1,0 +1,123 @@
+./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(740,33): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.InterpretBucketStackEqInterpretLookupIter)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1276,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.RestrictAndTranslateKeyConsistency)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1320,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.MergeRefinesWFRedirect)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1372,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.MergeRefinesRedirectNewParent)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1502,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.RefinesValidMerge)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1502,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.RefinesValidMerge)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1523,33): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesWFRedirect)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1523,33): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesWFRedirect)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1544,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewParent)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1558,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewChildren)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1558,8): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewChildren)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1608,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesRedirectNewGrandChildren)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1639,33): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRouteNewChild)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1639,33): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.SplitRouteNewChild)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1672,8): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.RefinesValidSplit)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1880,33): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.RefinesValidBetreeStep)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2025,23): Verification inconclusive (CheckWellformed$$PivotBetreeSpecRefinement.__default.SplitRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2025,23): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.SplitRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2064,48): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.MergeRefinesOps)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2094,48): Verification inconclusive (Impl$$PivotBetreeSpecRefinement.__default.RefinesOps)
+	
+	Dafny program verifier finished with 129 verified, 0 errors, 18 inconclusives, 2 out of resource
+	Command exited with non-zero status 4
+	833.67user 12.43system 5:00.83elapsed 281%CPU (0avgtext+0avgdata 2099628maxresident)k
+	0inputs+0outputs (0major+3787327minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	137.19user 2.60system 1:02.26elapsed 224%CPU (0avgtext+0avgdata 974728maxresident)k
+	0inputs+0outputs (0major+473545minor)pagefaults 0swaps
+
+./BlockCacheSystem/BlockJournalCache.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,33): Verification inconclusive (Impl$$BlockJournalCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 5 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	162.83user 1.17system 2:50.82elapsed 96%CPU (0avgtext+0avgdata 792652maxresident)k
+	0inputs+0outputs (0major+391792minor)pagefaults 0swaps
+
+./Impl/MarshallingImpl.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Lang/LinearSequence.i.dfy(250,16): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Base/Sequences.i.dfy(760,18): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Marshalling/../Base/Sets.i.dfy(37,4): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1114,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/Buckets/PackedKV.i.dfy(1132,10): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(57,13): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../lib/DataStructures/BitmapModel.i.dfy(55,13): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1784,12): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(549,23): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(532,5): anon27_LoopHead
+	    (0,0): anon27_LoopBody
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(532,5): anon28_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/MarshallingImpl.i.dfy(532,5): anon39_Else
+	    (0,0): anon40_Else
+	    (0,0): anon25
+	
+	Dafny program verifier finished with 52 verified, 1 error
+	Command exited with non-zero status 4
+	263.82user 4.12system 1:41.58elapsed 263%CPU (0avgtext+0avgdata 2057988maxresident)k
+	0inputs+0outputs (0major+924985minor)pagefaults 0swaps
+
+./Betree/BetreeInv.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(857,8): Verification inconclusive (Impl$$BetreeInv.__default.RedirectUnmovedKeysSameLookup)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(890,33): Verification out of resource (Impl$$BetreeInv.__default.RedirectPreservesLookups)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1047,8): Verification inconclusive (Impl$$BetreeInv.__default.InsertMessagePreservesAcyclicAndReachablePointersValid)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1057,8): Verification inconclusive (Impl$$BetreeInv.__default.InsertMessagePreservesLookupsPut)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1124,8): Verification inconclusive (Impl$$BetreeInv.__default.ClonePreservesNonrootLookups)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1227,8): Verification inconclusive (Impl$$BetreeInv.__default.GCStepPreservesLookups)
+	
+	Dafny program verifier finished with 85 verified, 0 errors, 5 inconclusives, 1 out of resource
+	Command exited with non-zero status 4
+	392.44user 3.48system 2:32.34elapsed 259%CPU (0avgtext+0avgdata 638140maxresident)k
+	0inputs+0outputs (0major+691515minor)pagefaults 0swaps
+
