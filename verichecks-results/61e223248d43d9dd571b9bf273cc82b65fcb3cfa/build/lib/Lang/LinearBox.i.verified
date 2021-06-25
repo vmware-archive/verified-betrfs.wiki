@@ -1,0 +1,10 @@
+Overall: Success
+
+Total build time: 18 seconds
+
+Slowest files:
+	7.77	./lib/Lang/LinearBox.i.dfy
+	3.64	./lib/Lang/LinearBox.s.dfy
+	3.03	./lib/Base/LinearOption.i.dfy
+	2.56	./lib/Lang/LinearMaybe.s.dfy
+	1.68	./lib/Base/Option.s.dfy
