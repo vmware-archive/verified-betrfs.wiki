@@ -1,0 +1,9 @@
+Overall: Success
+
+Total build time: 16 seconds
+
+Slowest files:
+	6.47	./lib/Lang/System/F2_X.s.dfy
+	3.82	./lib/Checksums/CRC32C.s.dfy
+	3.54	./lib/Lang/NativeTypes.s.dfy
+	3.05	./lib/Lang/System/Bits.s.dfy
