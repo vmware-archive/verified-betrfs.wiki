@@ -1,0 +1,10 @@
+verification error:
+  Impl/JournalistMarshallingModel.i.dfy
+  Impl/MarshallingImpl.i.dfy
+exceeded rlimit:
+  Betree/BetreeInv.i.dfy
+  PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+  BlockCacheSystem/BlockJournalCache.i.dfy
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
+  lib/Buckets/TranslationImpl.i.dfy
+  PivotBetree/PivotBetreeSpecRefinement.i.dfy
