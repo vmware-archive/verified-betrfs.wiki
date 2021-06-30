@@ -1,0 +1,24 @@
+Overall: Fail
+
+Files failing with untrusted file contains assumptions
+	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+
+Files failing with exceeded rlimit
+	./Betree/BetreeInv.i.dfy
+	./BlockCacheSystem/BlockJournalCache.i.dfy
+	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	./PivotBetree/StatesViewPivotBetree_Refines_StatesViewMap.i.dfy
+
+Total build time: 10645 seconds
+
+Slowest files:
+	3139.97	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1393.22	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	837.39	./BlockCacheSystem/BlockSystem.i.dfy
+	740.38	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	390.35	./Betree/BetreeInv.i.dfy
+	252.6	./lib/Base/total_order.i.dfy
+	245.73	./BlockCacheSystem/JournalSystem.i.dfy
+	188.41	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	164.38	./lib/Buckets/PackedKV.i.dfy
+	156.76	./BlockCacheSystem/BlockJournalCache.i.dfy
