@@ -1,0 +1,5 @@
+untrusted file contains assumptions:
+  lib/Buckets/TranslationImpl.i.dfy
+exceeded rlimit:
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
+  BlockCacheSystem/BlockJournalCache.i.dfy
