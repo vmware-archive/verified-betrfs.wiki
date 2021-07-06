@@ -1,50 +1,8 @@
-./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(2108,48): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.RefinesOps)
+./lib/Buckets/TranslationImpl.i.dfy
 	
-	Dafny program verifier finished with 151 verified, 0 errors, 1 out of resource
-	Command exited with non-zero status 4
-	881.33user 12.50system 5:43.49elapsed 260%CPU (0avgtext+0avgdata 1554124maxresident)k
-	0inputs+0outputs (0major+3560616minor)pagefaults 0swaps
-
-./BlockCacheSystem/BlockJournalCache.i.dfy
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,33): Verification inconclusive (Impl$$BlockJournalCache.__default.NextPreservesInv)
-	
-	Dafny program verifier finished with 5 verified, 0 errors, 1 inconclusive
-	Command exited with non-zero status 4
-	162.51user 1.31system 2:38.50elapsed 103%CPU (0avgtext+0avgdata 814732maxresident)k
-	0inputs+0outputs (0major+392905minor)pagefaults 0swaps
-
-./lib/Buckets/LKMBPKVOps.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(330,34): Error: assertion violation
-	Execution trace:
-	    (0,0): anon0
-	    (0,0): anon65_Then
-	    (0,0): anon66_Then
-	    (0,0): anon67_Then
-	    (0,0): anon5
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(225,5): anon68_Else
-	    (0,0): anon69_Then
-	    (0,0): anon70_Then
-	    (0,0): anon71_Then
-	    (0,0): anon12
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(228,5): anon72_Else
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(232,5): anon73_Else
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(235,5): anon74_Else
-	    (0,0): anon75_Else
-	    (0,0): anon79_Else
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(269,5): anon81_LoopHead
-	    (0,0): anon81_LoopBody
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(269,5): anon82_Else
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(269,5): anon83_Else
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(298,7): anon91_Else
-	    (0,0): anon100_Then
-	
-	Dafny program verifier finished with 27 verified, 1 error
-	Command exited with non-zero status 4
-	106.55user 1.34system 1:02.61elapsed 172%CPU (0avgtext+0avgdata 881076maxresident)k
-	0inputs+0outputs (0major+357070minor)pagefaults 0swaps
+	Dafny program verifier finished with 71 verified, 0 errors
+	135.26user 2.77system 1:01.40elapsed 224%CPU (0avgtext+0avgdata 1069752maxresident)k
+	0inputs+0outputs (0major+457616minor)pagefaults 0swaps
 
 ./Betree/BetreeInv.i.dfy
 	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
@@ -54,29 +12,23 @@
 	
 	Prover error: Invalid PING response from the prover: unsat
 	
-	Prover error: Invalid PING response from the prover: unsat
-	
-	Prover error: Invalid PING response from the prover: unsat
-	
-	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
-	
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(890,33): Verification inconclusive (Impl$$BetreeInv.__default.RedirectPreservesLookups)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1040,8): Verification inconclusive (Impl$$BetreeInv.__default.QueryStepPreservesInvariant)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1057,8): Verification inconclusive (CheckWellformed$$BetreeInv.__default.InsertMessagePreservesLookupsPut)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(890,33): Verification out of resource (Impl$$BetreeInv.__default.RedirectPreservesLookups)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1047,8): Verification inconclusive (Impl$$BetreeInv.__default.InsertMessagePreservesAcyclicAndReachablePointersValid)
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1057,8): Verification inconclusive (Impl$$BetreeInv.__default.InsertMessagePreservesLookupsPut)
 	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1124,8): Verification inconclusive (Impl$$BetreeInv.__default.ClonePreservesNonrootLookups)
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1253,8): Verification inconclusive (Impl$$BetreeInv.__default.BetreeStepPreservesInvariant)
 	
-	Dafny program verifier finished with 84 verified, 0 errors, 7 inconclusives
+	Dafny program verifier finished with 86 verified, 0 errors, 4 inconclusives, 1 out of resource
 	Command exited with non-zero status 4
-	406.18user 3.31system 2:36.60elapsed 261%CPU (0avgtext+0avgdata 632348maxresident)k
-	0inputs+0outputs (0major+755882minor)pagefaults 0swaps
+	395.04user 3.60system 2:36.04elapsed 255%CPU (0avgtext+0avgdata 663584maxresident)k
+	0inputs+0outputs (0major+810725minor)pagefaults 0swaps
 
-./lib/Buckets/TranslationImpl.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationImpl.i.dfy(594,9): Verification out of resource (Impl$$TranslationImpl.__default.ComputeTranslateBucket)
+./BlockCacheSystem/BlockJournalCache.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
 	
-	Dafny program verifier finished with 70 verified, 0 errors, 1 out of resource
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,33): Verification inconclusive (Impl$$BlockJournalCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 5 verified, 0 errors, 1 inconclusive
 	Command exited with non-zero status 4
-	144.60user 3.16system 1:03.81elapsed 231%CPU (0avgtext+0avgdata 1070876maxresident)k
-	0inputs+0outputs (0major+746540minor)pagefaults 0swaps
+	163.23user 1.29system 2:51.69elapsed 95%CPU (0avgtext+0avgdata 794516maxresident)k
+	0inputs+0outputs (0major+391561minor)pagefaults 0swaps
 
