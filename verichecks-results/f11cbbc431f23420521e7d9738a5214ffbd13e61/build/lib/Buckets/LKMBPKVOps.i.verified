@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 1574 seconds
+
+Slowest files:
+	256.18	./lib/Base/total_order.i.dfy
+	178.86	./lib/Buckets/PackedKV.i.dfy
+	139.04	./lib/DataStructures/BtreeModel.i.dfy
+	137.76	./lib/Buckets/BucketFlushModel.i.dfy
+	100.45	./lib/DataStructures/KMBtree.i.dfy
+	89.7	./lib/Buckets/BucketWeights.i.dfy
+	87.22	./lib/Buckets/LKMBPKVOps.i.dfy
+	85.1	./lib/Buckets/PackedStringArray.i.dfy
+	81.64	./lib/Base/total_order_impl.i.dfy
+	76.65	./lib/Buckets/BucketsLib.i.dfy

@@ -1,0 +1,10 @@
+Overall: Success
+
+Total build time: 41 seconds
+
+Slowest files:
+	25.62	./lib/Checksums/F2_X_Lemmas.i.dfy
+	6.64	./lib/Lang/System/F2_X.s.dfy
+	3.4	./lib/Base/SetBijectivity.i.dfy
+	3.36	./lib/Lang/NativeTypes.s.dfy
+	2.93	./lib/Lang/System/Bits.s.dfy
