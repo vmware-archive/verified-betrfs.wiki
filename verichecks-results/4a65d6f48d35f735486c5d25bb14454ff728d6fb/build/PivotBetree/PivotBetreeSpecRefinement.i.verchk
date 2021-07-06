@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/PivotBetree/PivotBetreeSpecRefinement.i.dfy(1334,8): Verification out of resource (Impl$$PivotBetreeSpecRefinement.__default.MergeRefinesWFRedirect)
+
+Dafny program verifier finished with 151 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+871.49user 12.47system 5:24.69elapsed 272%CPU (0avgtext+0avgdata 1552776maxresident)k
+0inputs+0outputs (0major+3730922minor)pagefaults 0swaps

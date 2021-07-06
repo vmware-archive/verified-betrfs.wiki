@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 327 seconds
+
+Slowest files:
+	271.04	./lib/Base/BitsetLemmas.i.dfy
+	9.85	./Impl/BlockAllocatorImpl.i.dfy
+	9.11	./lib/DataStructures/BitmapImpl.i.dfy
+	6.01	./PivotBetree/Bounds.i.dfy
+	6.0	./Impl/BlockAllocatorModel.i.dfy
+	4.88	./lib/DataStructures/BitmapModel.i.dfy
+	3.57	./lib/Lang/NativeTypes.s.dfy
+	3.28	./lib/Base/KeyType.s.dfy
+	3.12	./lib/Lang/System/NativeArrays.s.dfy
+	3.0	./lib/Base/LinearOption.i.dfy

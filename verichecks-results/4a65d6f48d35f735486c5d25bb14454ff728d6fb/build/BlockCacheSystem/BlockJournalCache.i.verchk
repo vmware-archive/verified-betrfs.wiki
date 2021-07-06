@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,33): Verification inconclusive (Impl$$BlockJournalCache.__default.NextPreservesInv)
+
+Dafny program verifier finished with 5 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+173.15user 1.23system 3:02.84elapsed 95%CPU (0avgtext+0avgdata 792964maxresident)k
+0inputs+0outputs (0major+390136minor)pagefaults 0swaps

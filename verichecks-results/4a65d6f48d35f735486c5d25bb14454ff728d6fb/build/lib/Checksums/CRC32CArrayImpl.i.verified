@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 164 seconds
+
+Slowest files:
+	28.36	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	27.62	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	26.13	./lib/Checksums/F2_X_Lemmas.i.dfy
+	15.14	./lib/Checksums/BitLemmas.i.dfy
+	13.73	./lib/Checksums/CRC32C_Lut.i.dfy
+	6.68	./lib/Lang/System/F2_X.s.dfy
+	5.57	./lib/Math/Math.i.dfy
+	5.54	./lib/Lang/LinearSequence.s.dfy
+	4.07	./lib/Checksums/CRC32C.s.dfy
+	4.02	./lib/Lang/System/PackedInts.s.dfy
