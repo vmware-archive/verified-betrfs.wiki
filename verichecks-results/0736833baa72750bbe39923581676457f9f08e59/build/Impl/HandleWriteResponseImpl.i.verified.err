@@ -1,0 +1,63 @@
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	136.46user 2.58system 0:58.83elapsed 236%CPU (0avgtext+0avgdata 1016396maxresident)k
+	0inputs+0outputs (0major+428718minor)pagefaults 0swaps
+
+./BlockCacheSystem/BlockJournalCache.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/BlockCacheSystem/BlockJournalCache.i.dfy(60,33): Verification inconclusive (Impl$$BlockJournalCache.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 5 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	162.83user 1.29system 2:52.50elapsed 95%CPU (0avgtext+0avgdata 794752maxresident)k
+	0inputs+0outputs (0major+393575minor)pagefaults 0swaps
+
+./Impl/JournalistMarshallingModel.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(653,10): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon71_Else
+	    (0,0): anon72_Else
+	    (0,0): anon6
+	    (0,0): anon73_Else
+	    (0,0): anon9
+	    (0,0): anon74_Else
+	    (0,0): anon12
+	    (0,0): anon75_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(572,5): anon82_Else
+	    (0,0): anon83_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(617,5): anon91_Else
+	    (0,0): anon99_Then
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(650,7): anon100_Else
+	    (0,0): anon101_Then
+	
+	Dafny program verifier finished with 58 verified, 1 error
+	Command exited with non-zero status 4
+	43.21user 1.10system 0:16.98elapsed 260%CPU (0avgtext+0avgdata 427084maxresident)k
+	0inputs+0outputs (0major+143136minor)pagefaults 0swaps
+
+./Betree/BetreeInv.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(857,8): Verification inconclusive (Impl$$BetreeInv.__default.RedirectUnmovedKeysSameLookup)
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Invalid PING response from the prover: unsat
+	
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(890,33): Verification inconclusive (Impl$$BetreeInv.__default.RedirectPreservesLookups)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1057,8): Verification inconclusive (CheckWellformed$$BetreeInv.__default.InsertMessagePreservesLookupsPut)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1057,8): Verification inconclusive (Impl$$BetreeInv.__default.InsertMessagePreservesLookupsPut)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1124,8): Verification inconclusive (Impl$$BetreeInv.__default.ClonePreservesNonrootLookups)
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Betree/BetreeInv.i.dfy(1281,8): Verification inconclusive (Impl$$BetreeInv.__default.NextPreservesInv)
+	
+	Dafny program verifier finished with 85 verified, 0 errors, 6 inconclusives
+	Command exited with non-zero status 4
+	385.18user 3.46system 2:30.49elapsed 258%CPU (0avgtext+0avgdata 634636maxresident)k
+	0inputs+0outputs (0major+746232minor)pagefaults 0swaps
+
