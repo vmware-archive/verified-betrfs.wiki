@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 3237 seconds
+
+Slowest files:
+	412.27	./Impl/IndirectionTable.i.dfy
+	270.92	./lib/Base/BitsetLemmas.i.dfy
+	258.46	./lib/Base/total_order.i.dfy
+	181.83	./lib/Buckets/PackedKV.i.dfy
+	144.62	./lib/Buckets/TranslationLib.i.dfy
+	142.93	./lib/Buckets/BucketFlushModel.i.dfy
+	135.93	./PivotBetree/PivotBetreeSpec.i.dfy
+	117.52	./BlockCacheSystem/BlockCache.i.dfy
+	106.85	./ByteBlockCacheSystem/Marshalling.i.dfy
+	95.56	./lib/DataStructures/LinearMutableMap.i.dfy

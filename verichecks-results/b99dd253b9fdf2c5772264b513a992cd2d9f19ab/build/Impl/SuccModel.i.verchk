@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/SuccModel.i.dfy(323,33): Verification out of resource (Impl$$SuccModel.__default.lemmaGetPathResult)
+
+Dafny program verifier finished with 12 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+310.69user 3.57system 4:13.89elapsed 123%CPU (0avgtext+0avgdata 1924768maxresident)k
+0inputs+0outputs (0major+1002829minor)pagefaults 0swaps

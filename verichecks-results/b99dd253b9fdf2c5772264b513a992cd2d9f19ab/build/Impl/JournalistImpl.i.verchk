@@ -1,0 +1,8 @@
+Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistImpl.i.dfy(382,24): Verification inconclusive (Impl$$JournalistImpl.Journalist.append)
+
+Dafny program verifier finished with 49 verified, 0 errors, 1 inconclusive
+Command exited with non-zero status 4
+1140.89user 2.80system 19:18.94elapsed 98%CPU (0avgtext+0avgdata 1786788maxresident)k
+0inputs+0outputs (0major+625501minor)pagefaults 0swaps
