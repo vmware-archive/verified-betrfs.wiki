@@ -10,5 +10,5 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/../ByteBlockCacheSystem/../BlockCacheSystem/JournalSystem.i.dfy(288,4): Warning: /!\ No terms found to trigger on.
 
 Dafny program verifier finished with 1 verified, 0 errors
-42.28user 0.94system 0:42.19elapsed 102%CPU (0avgtext+0avgdata 911368maxresident)k
-0inputs+0outputs (0major+269881minor)pagefaults 0swaps
+42.27user 0.91system 0:41.85elapsed 103%CPU (0avgtext+0avgdata 901764maxresident)k
+0inputs+0outputs (0major+268121minor)pagefaults 0swaps

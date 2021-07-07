@@ -1,15 +1,18 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 1066 seconds
+Files failing with verification error
+	./lib/Buckets/TranslationLib.i.dfy
+
+Total build time: 1062 seconds
 
 Slowest files:
-	253.52	./lib/Base/total_order.i.dfy
-	138.06	./lib/Buckets/TranslationLib.i.dfy
-	84.98	./BlockCacheSystem/JournalCache.i.dfy
-	79.91	./lib/Base/total_order_impl.i.dfy
-	75.88	./lib/Buckets/BucketsLib.i.dfy
-	49.86	./PivotBetree/PivotBetreeGraph.i.dfy
-	48.04	./lib/Buckets/BoundedPivotsLib.i.dfy
-	39.77	./lib/Base/Sequences.i.dfy
-	35.34	./lib/Buckets/MapSeqs.i.dfy
-	31.75	./BlockCacheSystem/JournalDisk.i.dfy
+	252.65	./lib/Base/total_order.i.dfy
+	138.64	./lib/Buckets/TranslationLib.i.dfy
+	83.25	./BlockCacheSystem/JournalCache.i.dfy
+	80.08	./lib/Base/total_order_impl.i.dfy
+	76.25	./lib/Buckets/BucketsLib.i.dfy
+	47.63	./PivotBetree/PivotBetreeGraph.i.dfy
+	47.48	./lib/Buckets/BoundedPivotsLib.i.dfy
+	39.52	./lib/Base/Sequences.i.dfy
+	35.29	./lib/Buckets/MapSeqs.i.dfy
+	31.71	./BlockCacheSystem/JournalDisk.i.dfy

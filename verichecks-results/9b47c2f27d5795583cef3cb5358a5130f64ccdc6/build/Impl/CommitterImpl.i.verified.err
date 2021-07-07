@@ -3,30 +3,23 @@
 	
 	Dafny program verifier finished with 70 verified, 0 errors, 1 out of resource
 	Command exited with non-zero status 4
-	143.75user 3.27system 1:04.05elapsed 229%CPU (0avgtext+0avgdata 992644maxresident)k
-	0inputs+0outputs (0major+717739minor)pagefaults 0swaps
+	142.53user 3.17system 1:05.60elapsed 222%CPU (0avgtext+0avgdata 1079952maxresident)k
+	0inputs+0outputs (0major+760287minor)pagefaults 0swaps
 
-./Impl/JournalistMarshallingModel.i.dfy
-	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(653,10): Error: assertion violation
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(77,44): Error: possible violation of postcondition of forall statement
 	Execution trace:
 	    (0,0): anon0
-	    (0,0): anon71_Else
-	    (0,0): anon72_Else
-	    (0,0): anon6
-	    (0,0): anon73_Else
-	    (0,0): anon9
-	    (0,0): anon74_Else
-	    (0,0): anon12
-	    (0,0): anon75_Else
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(572,5): anon82_Else
-	    (0,0): anon83_Else
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(617,5): anon91_Else
-	    (0,0): anon99_Then
-	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(650,7): anon100_Else
-	    (0,0): anon101_Then
+	    (0,0): anon24_Else
+	    (0,0): anon25_Then
+	    (0,0): anon26_Then
+	    (0,0): anon27_Else
+	    (0,0): anon29_Then
+	    (0,0): anon30_Else
+	    (0,0): anon19
 	
-	Dafny program verifier finished with 58 verified, 1 error
+	Dafny program verifier finished with 68 verified, 1 error
 	Command exited with non-zero status 4
-	44.14user 1.22system 0:19.67elapsed 230%CPU (0avgtext+0avgdata 487188maxresident)k
-	0inputs+0outputs (0major+164110minor)pagefaults 0swaps
+	138.64user 2.68system 0:53.82elapsed 262%CPU (0avgtext+0avgdata 629400maxresident)k
+	0inputs+0outputs (0major+535317minor)pagefaults 0swaps
 

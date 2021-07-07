@@ -1,15 +1,18 @@
-Overall: Success
+Overall: Fail
 
-Total build time: 2427 seconds
+Files failing with verification error
+	./lib/Buckets/TranslationLib.i.dfy
+
+Total build time: 2424 seconds
 
 Slowest files:
-	841.13	./BlockCacheSystem/BlockSystem.i.dfy
-	253.52	./lib/Base/total_order.i.dfy
-	142.1	./PivotBetree/PivotBetreeSpec.i.dfy
-	140.3	./lib/Buckets/BucketFlushModel.i.dfy
-	138.06	./lib/Buckets/TranslationLib.i.dfy
-	118.33	./BlockCacheSystem/BlockCache.i.dfy
-	88.87	./lib/Buckets/BucketWeights.i.dfy
-	79.91	./lib/Base/total_order_impl.i.dfy
-	75.88	./lib/Buckets/BucketsLib.i.dfy
-	73.24	./Betree/BetreeSpec.i.dfy
+	837.25	./BlockCacheSystem/BlockSystem.i.dfy
+	252.65	./lib/Base/total_order.i.dfy
+	142.87	./PivotBetree/PivotBetreeSpec.i.dfy
+	141.62	./lib/Buckets/BucketFlushModel.i.dfy
+	138.64	./lib/Buckets/TranslationLib.i.dfy
+	119.08	./BlockCacheSystem/BlockCache.i.dfy
+	88.93	./lib/Buckets/BucketWeights.i.dfy
+	80.08	./lib/Base/total_order_impl.i.dfy
+	76.25	./lib/Buckets/BucketsLib.i.dfy
+	73.17	./Betree/BlockInterface.i.dfy

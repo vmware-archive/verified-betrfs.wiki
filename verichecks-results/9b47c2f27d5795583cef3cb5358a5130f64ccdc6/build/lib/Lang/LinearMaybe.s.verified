@@ -3,4 +3,4 @@ Overall: Success
 Total build time: 2 seconds
 
 Slowest files:
-	2.59	./lib/Lang/LinearMaybe.s.dfy
+	2.53	./lib/Lang/LinearMaybe.s.dfy
