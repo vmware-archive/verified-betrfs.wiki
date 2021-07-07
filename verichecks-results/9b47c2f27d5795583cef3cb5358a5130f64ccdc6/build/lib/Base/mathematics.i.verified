@@ -1,0 +1,6 @@
+Overall: Success
+
+Total build time: 2 seconds
+
+Slowest files:
+	2.39	./lib/Base/mathematics.i.dfy

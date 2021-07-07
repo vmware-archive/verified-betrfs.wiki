@@ -1,0 +1,24 @@
+./Impl/JournalistMarshallingModel.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(653,10): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon71_Else
+	    (0,0): anon72_Else
+	    (0,0): anon6
+	    (0,0): anon73_Else
+	    (0,0): anon9
+	    (0,0): anon74_Else
+	    (0,0): anon12
+	    (0,0): anon75_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(572,5): anon82_Else
+	    (0,0): anon83_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(617,5): anon91_Else
+	    (0,0): anon99_Then
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(650,7): anon100_Else
+	    (0,0): anon101_Then
+	
+	Dafny program verifier finished with 58 verified, 1 error
+	Command exited with non-zero status 4
+	44.14user 1.22system 0:19.67elapsed 230%CPU (0avgtext+0avgdata 487188maxresident)k
+	0inputs+0outputs (0major+164110minor)pagefaults 0swaps
+
