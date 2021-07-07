@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./Impl/JournalistMarshallingModel.i.dfy
+
+Total build time: 375 seconds
+
+Slowest files:
+	42.01	./Impl/JournalistMarshallingModel.i.dfy
+	39.71	./lib/Base/Sequences.i.dfy
+	26.38	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.5	./lib/Checksums/F2_X_Lemmas.i.dfy
+	25.26	./lib/Checksums/CRC32CArrayImpl.i.dfy
+	18.17	./BlockCacheSystem/JournalRange.i.dfy
+	16.4	./lib/Lang/LinearSequence.i.dfy
+	16.05	./Impl/JournalistMarshallingImpl.i.dfy
+	14.72	./lib/Checksums/BitLemmas.i.dfy
+	14.57	./ByteBlockCacheSystem/JournalBytes.i.dfy

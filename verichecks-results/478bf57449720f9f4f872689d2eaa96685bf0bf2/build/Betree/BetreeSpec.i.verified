@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 562 seconds
+
+Slowest files:
+	253.44	./lib/Base/total_order.i.dfy
+	84.74	./Betree/BlockInterface.i.dfy
+	73.4	./Betree/BetreeSpec.i.dfy
+	39.71	./lib/Base/Sequences.i.dfy
+	19.54	./Betree/Graph.i.dfy
+	16.4	./lib/Lang/LinearSequence.i.dfy
+	12.51	./lib/Base/Message.i.dfy
+	12.17	./Betree/Transactable.i.dfy
+	9.74	./MapSpec/MapSpec.s.dfy
+	9.58	./lib/Base/Maps.i.dfy

@@ -1,0 +1,47 @@
+./lib/Buckets/TranslationImpl.i.dfy
+	
+	Dafny program verifier finished with 71 verified, 0 errors
+	136.42user 2.64system 1:04.33elapsed 216%CPU (0avgtext+0avgdata 1113984maxresident)k
+	0inputs+0outputs (0major+461022minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(77,44): Error: possible violation of postcondition of forall statement
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon24_Else
+	    (0,0): anon25_Then
+	    (0,0): anon26_Then
+	    (0,0): anon27_Else
+	    (0,0): anon29_Then
+	    (0,0): anon30_Else
+	    (0,0): anon19
+	
+	Dafny program verifier finished with 68 verified, 1 error
+	Command exited with non-zero status 4
+	138.37user 2.49system 0:52.98elapsed 265%CPU (0avgtext+0avgdata 645596maxresident)k
+	0inputs+0outputs (0major+479470minor)pagefaults 0swaps
+
+./Impl/JournalistMarshallingModel.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(653,10): Error: assertion violation
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon71_Else
+	    (0,0): anon72_Else
+	    (0,0): anon6
+	    (0,0): anon73_Else
+	    (0,0): anon9
+	    (0,0): anon74_Else
+	    (0,0): anon12
+	    (0,0): anon75_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(572,5): anon82_Else
+	    (0,0): anon83_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(617,5): anon91_Else
+	    (0,0): anon99_Then
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/JournalistMarshallingModel.i.dfy(650,7): anon100_Else
+	    (0,0): anon101_Then
+	
+	Dafny program verifier finished with 58 verified, 1 error
+	Command exited with non-zero status 4
+	42.01user 1.07system 0:16.76elapsed 257%CPU (0avgtext+0avgdata 488320maxresident)k
+	0inputs+0outputs (0major+164112minor)pagefaults 0swaps
+
