@@ -1,0 +1,21 @@
+Overall: Fail
+
+Files failing with verification error
+	./Impl/JournalistMarshallingModel.i.dfy
+
+Files failing with untrusted file contains assumptions
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Total build time: 7932 seconds
+
+Slowest files:
+	805.84	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	401.79	./Impl/IndirectionTable.i.dfy
+	392.06	./Betree/BetreeInv.i.dfy
+	269.24	./Impl/MarshallingImpl.i.dfy
+	266.64	./lib/Base/BitsetLemmas.i.dfy
+	258.75	./Impl/CommitterImpl.i.dfy
+	252.66	./lib/Base/total_order.i.dfy
+	207.88	./Impl/IOImpl.i.dfy
+	193.29	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	183.38	./lib/Buckets/PackedKV.i.dfy
