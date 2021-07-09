@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Buckets/TranslationLib.i.dfy
+
+Total build time: 3199 seconds
+
+Slowest files:
+	399.85	./Impl/IndirectionTable.i.dfy
+	269.53	./lib/Base/BitsetLemmas.i.dfy
+	254.22	./lib/Base/total_order.i.dfy
+	183.08	./lib/Buckets/PackedKV.i.dfy
+	143.8	./PivotBetree/PivotBetreeSpec.i.dfy
+	140.67	./lib/Buckets/BucketFlushModel.i.dfy
+	138.47	./lib/Buckets/TranslationLib.i.dfy
+	119.61	./BlockCacheSystem/BlockCache.i.dfy
+	104.2	./ByteBlockCacheSystem/Marshalling.i.dfy
+	89.75	./lib/DataStructures/LinearMutableMap.i.dfy

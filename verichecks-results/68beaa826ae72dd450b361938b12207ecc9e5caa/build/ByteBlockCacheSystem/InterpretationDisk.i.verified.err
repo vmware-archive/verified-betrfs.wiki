@@ -1,0 +1,25 @@
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,39): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	3116.32user 40.31system 14:00.22elapsed 375%CPU (0avgtext+0avgdata 4648204maxresident)k
+	0inputs+0outputs (0major+15634382minor)pagefaults 0swaps
+
+./lib/Buckets/TranslationLib.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(87,14): Error: the calculation step between the previous line and this line might not hold
+	Execution trace:
+	    (0,0): anon0
+	    (0,0): anon24_Else
+	    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationLib.i.dfy(62,32): anon25_Else
+	    (0,0): anon26_Then
+	    (0,0): anon27_Else
+	    (0,0): anon29_Then
+	    (0,0): anon30_Then
+	    (0,0): anon34_Then
+	
+	Dafny program verifier finished with 68 verified, 1 error
+	Command exited with non-zero status 4
+	138.47user 2.58system 0:53.01elapsed 266%CPU (0avgtext+0avgdata 630284maxresident)k
+	0inputs+0outputs (0major+543573minor)pagefaults 0swaps
+
