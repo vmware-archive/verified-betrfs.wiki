@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 108 seconds
+
+Slowest files:
+	40.18	./lib/Base/Sequences.i.dfy
+	29.76	./lib/DataStructures/LinearMutableMapBase.i.dfy
+	16.24	./lib/Lang/LinearSequence.i.dfy
+	5.62	./lib/Lang/LinearSequence.s.dfy
+	3.48	./lib/Lang/NativeTypes.s.dfy
+	3.34	./lib/Base/SetBijectivity.i.dfy
+	2.57	./lib/Lang/LinearMaybe.s.dfy
+	2.34	./lib/Base/mathematics.i.dfy
+	1.67	./lib/Base/Option.s.dfy
+	1.59	./lib/Base/SequencesLite.s.dfy

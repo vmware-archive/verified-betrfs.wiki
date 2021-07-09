@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+
+Total build time: 10611 seconds
+
+Slowest files:
+	3073.99	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1446.9	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	830.27	./BlockCacheSystem/BlockSystem.i.dfy
+	777.15	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	390.69	./Betree/BetreeInv.i.dfy
+	253.23	./lib/Base/total_order.i.dfy
+	247.7	./BlockCacheSystem/JournalSystem.i.dfy
+	218.71	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	167.49	./lib/Buckets/PackedKV.i.dfy
+	167.08	./BlockCacheSystem/BlockJournalCache.i.dfy
