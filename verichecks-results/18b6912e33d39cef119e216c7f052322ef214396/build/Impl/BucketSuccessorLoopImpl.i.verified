@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with untrusted file contains assumptions
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Total build time: 2304 seconds
+
+Slowest files:
+	254.06	./lib/Base/total_order.i.dfy
+	186.88	./lib/Buckets/PackedKV.i.dfy
+	160.72	./lib/Buckets/BucketImpl.i.dfy
+	138.97	./lib/DataStructures/BtreeModel.i.dfy
+	137.57	./lib/Buckets/TranslationLib.i.dfy
+	133.92	./lib/Buckets/TranslationImpl.i.dfy
+	128.85	./lib/Buckets/BucketFlushModel.i.dfy
+	112.5	./Impl/BucketGeneratorModel.i.dfy
+	100.73	./lib/DataStructures/KMBtree.i.dfy
+	90.65	./lib/Buckets/LKMBPKVOps.i.dfy
