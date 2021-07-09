@@ -1,0 +1,21 @@
+Overall: Fail
+
+Files failing with verification error
+	./Impl/JournalistMarshallingModel.i.dfy
+
+Files failing with exceeded rlimit
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Total build time: 7886 seconds
+
+Slowest files:
+	813.88	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	402.59	./Impl/IndirectionTable.i.dfy
+	391.63	./Betree/BetreeInv.i.dfy
+	270.36	./Impl/MarshallingImpl.i.dfy
+	267.79	./lib/Base/BitsetLemmas.i.dfy
+	257.57	./Impl/CommitterImpl.i.dfy
+	255.15	./lib/Base/total_order.i.dfy
+	205.93	./Impl/IOImpl.i.dfy
+	191.82	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	174.99	./lib/Buckets/PackedKV.i.dfy
