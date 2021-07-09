@@ -1,0 +1,8 @@
+./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/ByteBlockCacheSystem/InterpretationDisk.i.dfy(1680,33): Verification out of resource (Impl$$InterpretationDisk.__default.RefinesProcessWrite)
+	
+	Dafny program verifier finished with 138 verified, 0 errors, 1 out of resource
+	Command exited with non-zero status 4
+	3070.50user 41.96system 13:48.37elapsed 375%CPU (0avgtext+0avgdata 4674448maxresident)k
+	0inputs+0outputs (0major+16164252minor)pagefaults 0swaps
+

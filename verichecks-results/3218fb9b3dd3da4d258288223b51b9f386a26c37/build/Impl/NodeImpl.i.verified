@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Total build time: 4082 seconds
+
+Slowest files:
+	784.22	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	394.03	./Betree/BetreeInv.i.dfy
+	253.06	./lib/Base/total_order.i.dfy
+	192.97	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	183.56	./lib/Buckets/PackedKV.i.dfy
+	159.88	./lib/Buckets/BucketImpl.i.dfy
+	146.77	./Impl/NodeImpl.i.dfy
+	142.66	./PivotBetree/PivotBetreeSpec.i.dfy
+	140.73	./lib/Buckets/TranslationImpl.i.dfy
+	138.86	./lib/Buckets/TranslationLib.i.dfy
