@@ -1,0 +1,3 @@
+exceeded rlimit:
+  lib/Buckets/TranslationImpl.i.dfy
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
