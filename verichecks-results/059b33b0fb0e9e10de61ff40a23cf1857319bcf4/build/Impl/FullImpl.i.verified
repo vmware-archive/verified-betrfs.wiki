@@ -1,0 +1,21 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Buckets/LKMBPKVOps.i.dfy
+
+Files failing with untrusted file contains assumptions
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Total build time: 7900 seconds
+
+Slowest files:
+	783.4	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	404.39	./Impl/IndirectionTable.i.dfy
+	397.51	./Betree/BetreeInv.i.dfy
+	270.11	./Impl/MarshallingImpl.i.dfy
+	267.98	./lib/Base/BitsetLemmas.i.dfy
+	260.14	./Impl/CommitterImpl.i.dfy
+	252.92	./lib/Base/total_order.i.dfy
+	205.66	./Impl/IOImpl.i.dfy
+	192.43	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	183.69	./lib/Buckets/PackedKV.i.dfy

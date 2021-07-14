@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 5106 seconds
+
+Slowest files:
+	838.16	./BlockCacheSystem/BlockSystem.i.dfy
+	783.4	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	397.51	./Betree/BetreeInv.i.dfy
+	252.92	./lib/Base/total_order.i.dfy
+	248.08	./BlockCacheSystem/JournalSystem.i.dfy
+	192.43	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	144.65	./PivotBetree/PivotBetreeSpec.i.dfy
+	144.06	./lib/Buckets/BucketFlushModel.i.dfy
+	141.61	./lib/Buckets/TranslationLib.i.dfy
+	129.14	./PivotBetree/PivotBetree.i.dfy
