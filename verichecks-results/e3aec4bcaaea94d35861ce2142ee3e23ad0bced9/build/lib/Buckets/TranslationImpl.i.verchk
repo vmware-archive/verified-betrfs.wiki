@@ -1,0 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationImpl.i.dfy(594,9): Verification out of resource (Impl$$TranslationImpl.__default.ComputeTranslateBucket)
+
+Dafny program verifier finished with 70 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+140.09user 3.26system 1:01.99elapsed 231%CPU (0avgtext+0avgdata 1114692maxresident)k
+0inputs+0outputs (0major+797635minor)pagefaults 0swaps

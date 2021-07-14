@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 632 seconds
+
+Slowest files:
+	245.36	./lib/Base/total_order.i.dfy
+	141.41	./lib/DataStructures/BtreeModel.i.dfy
+	80.32	./lib/Base/total_order_impl.i.dfy
+	51.8	./lib/DataStructures/MutableBtree.i.dfy
+	40.24	./lib/Base/Sequences.i.dfy
+	16.64	./lib/Lang/LinearSequence.i.dfy
+	9.41	./lib/Base/Maps.i.dfy
+	7.82	./lib/Lang/LinearBox.i.dfy
+	6.85	./lib/Base/Arrays.i.dfy
+	5.45	./lib/Lang/LinearSequence.s.dfy

@@ -1,0 +1,6 @@
+verification error:
+  Impl/MarshallingImpl.i.dfy
+  Impl/JournalistMarshallingModel.i.dfy
+exceeded rlimit:
+  lib/Buckets/TranslationImpl.i.dfy
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy

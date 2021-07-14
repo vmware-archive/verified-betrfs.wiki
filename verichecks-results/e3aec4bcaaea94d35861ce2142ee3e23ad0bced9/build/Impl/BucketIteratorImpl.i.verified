@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with exceeded rlimit
+	./lib/Buckets/TranslationImpl.i.dfy
+
+Total build time: 2087 seconds
+
+Slowest files:
+	245.36	./lib/Base/total_order.i.dfy
+	184.79	./lib/Buckets/PackedKV.i.dfy
+	160.28	./lib/Buckets/BucketImpl.i.dfy
+	141.41	./lib/DataStructures/BtreeModel.i.dfy
+	140.09	./lib/Buckets/TranslationImpl.i.dfy
+	138.14	./lib/Buckets/TranslationLib.i.dfy
+	137.38	./lib/Buckets/BucketFlushModel.i.dfy
+	103.63	./lib/DataStructures/KMBtree.i.dfy
+	91.52	./lib/Buckets/LKMBPKVOps.i.dfy
+	88.69	./lib/Buckets/BucketWeights.i.dfy
