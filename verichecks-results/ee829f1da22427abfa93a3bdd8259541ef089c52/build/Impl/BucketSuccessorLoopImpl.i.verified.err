@@ -1,0 +1,10 @@
+./lib/Buckets/TranslationImpl.i.dfy
+	Prover error: Unexpected prover response (getting info about 'unknown' response): (:reason-unknown unknown)
+	
+	/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/TranslationImpl.i.dfy(778,9): Verification inconclusive (Impl$$TranslationImpl.__default.ComputeTranslateBucket)
+	
+	Dafny program verifier finished with 79 verified, 0 errors, 1 inconclusive
+	Command exited with non-zero status 4
+	170.26user 3.17system 1:16.41elapsed 226%CPU (0avgtext+0avgdata 1009604maxresident)k
+	0inputs+0outputs (0major+656246minor)pagefaults 0swaps
+
