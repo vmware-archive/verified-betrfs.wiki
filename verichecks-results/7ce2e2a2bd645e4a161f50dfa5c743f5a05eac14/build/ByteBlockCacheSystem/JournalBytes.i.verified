@@ -4,12 +4,12 @@ Total build time: 173 seconds
 
 Slowest files:
 	39.76	./lib/Base/Sequences.i.dfy
-	18.1	./BlockCacheSystem/JournalRange.i.dfy
-	16.37	./lib/Lang/LinearSequence.i.dfy
-	14.76	./ByteBlockCacheSystem/JournalBytes.i.dfy
-	12.94	./ByteBlockCacheSystem/AsyncDiskModel.s.dfy
-	12.52	./lib/Base/Message.i.dfy
-	9.52	./MapSpec/MapSpec.s.dfy
-	6.68	./lib/Lang/System/F2_X.s.dfy
-	6.61	./MapSpec/Journal.i.dfy
-	5.2	./lib/Lang/LinearSequence.s.dfy
+	18.12	./BlockCacheSystem/JournalRange.i.dfy
+	16.22	./lib/Lang/LinearSequence.i.dfy
+	14.61	./ByteBlockCacheSystem/JournalBytes.i.dfy
+	13.06	./lib/Base/Message.i.dfy
+	12.9	./ByteBlockCacheSystem/AsyncDiskModel.s.dfy
+	9.67	./MapSpec/MapSpec.s.dfy
+	6.72	./MapSpec/Journal.i.dfy
+	6.58	./lib/Lang/System/F2_X.s.dfy
+	5.21	./lib/Lang/LinearSequence.s.dfy

@@ -1,7 +1,7 @@
 Overall: Success
 
-Total build time: 5 seconds
+Total build time: 6 seconds
 
 Slowest files:
-	3.33	./lib/Lang/NativeTypes.s.dfy
-	2.65	./lib/Base/DebugAccumulator.i.dfy
+	3.49	./lib/Lang/NativeTypes.s.dfy
+	2.66	./lib/Base/DebugAccumulator.i.dfy

@@ -1,18 +1,15 @@
-Overall: Fail
+Overall: Success
 
-Files failing with exceeded rlimit
-	./Impl/FlushImpl.i.dfy
-
-Total build time: 11189 seconds
+Total build time: 11034 seconds
 
 Slowest files:
-	850.22	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	401.78	./Impl/IndirectionTable.i.dfy
-	396.15	./Betree/BetreeInv.i.dfy
-	278.12	./Impl/MarshallingImpl.i.dfy
-	267.47	./lib/Base/BitsetLemmas.i.dfy
-	256.5	./Impl/CommitterImpl.i.dfy
-	253.76	./lib/Base/total_order.i.dfy
-	236.92	./Impl/BookkeepingModel.i.dfy
-	221.03	./Impl/SuccModel.i.dfy
-	219.55	./Impl/EvictImpl.i.dfy
+	828.77	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	400.28	./Impl/IndirectionTable.i.dfy
+	391.03	./Betree/BetreeInv.i.dfy
+	277.47	./Impl/MarshallingImpl.i.dfy
+	265.83	./lib/Base/BitsetLemmas.i.dfy
+	257.76	./Impl/CommitterImpl.i.dfy
+	253.85	./lib/Base/total_order.i.dfy
+	234.47	./Impl/BookkeepingModel.i.dfy
+	230.19	./Impl/SuccModel.i.dfy
+	212.72	./Impl/EvictImpl.i.dfy

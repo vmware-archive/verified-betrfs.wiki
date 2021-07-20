@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 7962 seconds
+Total build time: 7855 seconds
 
 Slowest files:
-	850.22	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	401.78	./Impl/IndirectionTable.i.dfy
-	396.15	./Betree/BetreeInv.i.dfy
-	278.12	./Impl/MarshallingImpl.i.dfy
-	267.47	./lib/Base/BitsetLemmas.i.dfy
-	256.5	./Impl/CommitterImpl.i.dfy
-	253.76	./lib/Base/total_order.i.dfy
-	210.39	./Impl/IOImpl.i.dfy
-	198.7	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
-	180.28	./lib/Buckets/PackedKV.i.dfy
+	828.77	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	400.28	./Impl/IndirectionTable.i.dfy
+	391.03	./Betree/BetreeInv.i.dfy
+	277.47	./Impl/MarshallingImpl.i.dfy
+	265.83	./lib/Base/BitsetLemmas.i.dfy
+	257.76	./Impl/CommitterImpl.i.dfy
+	253.85	./lib/Base/total_order.i.dfy
+	208.84	./Impl/IOImpl.i.dfy
+	181.78	./lib/Buckets/PackedKV.i.dfy
+	176.42	./BlockCacheSystem/BlockJournalCache.i.dfy
