@@ -1,18 +1,15 @@
-Overall: Fail
+Overall: Success
 
-Files failing with verification error
-	./lib/Buckets/LKMBPKVOps.i.dfy
-
-Total build time: 1573 seconds
+Total build time: 1581 seconds
 
 Slowest files:
-	252.8	./lib/Base/total_order.i.dfy
-	171.35	./lib/Buckets/PackedKV.i.dfy
-	140.9	./lib/Buckets/BucketFlushModel.i.dfy
-	135.47	./lib/DataStructures/BtreeModel.i.dfy
-	109.21	./lib/Buckets/LKMBPKVOps.i.dfy
-	98.58	./lib/DataStructures/KMBtree.i.dfy
-	88.76	./lib/Buckets/BucketWeights.i.dfy
-	84.24	./lib/Buckets/PackedStringArray.i.dfy
-	80.28	./lib/Base/total_order_impl.i.dfy
-	75.66	./lib/Buckets/BucketsLib.i.dfy
+	254.51	./lib/Base/total_order.i.dfy
+	183.32	./lib/Buckets/PackedKV.i.dfy
+	142.34	./lib/Buckets/BucketFlushModel.i.dfy
+	134.49	./lib/DataStructures/BtreeModel.i.dfy
+	100.03	./lib/DataStructures/KMBtree.i.dfy
+	97.74	./lib/Buckets/LKMBPKVOps.i.dfy
+	89.18	./lib/Buckets/BucketWeights.i.dfy
+	83.62	./lib/Buckets/PackedStringArray.i.dfy
+	80.73	./lib/Base/total_order_impl.i.dfy
+	77.29	./lib/Buckets/BucketsLib.i.dfy

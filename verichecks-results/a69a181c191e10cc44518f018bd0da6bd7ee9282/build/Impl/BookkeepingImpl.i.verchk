@@ -9,5 +9,5 @@
 /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/IndirectionTable.i.dfy(1795,16): Warning: /!\ No terms found to trigger on.
 
 Dafny program verifier finished with 15 verified, 0 errors
-112.24user 2.37system 0:59.74elapsed 191%CPU (0avgtext+0avgdata 1908788maxresident)k
-0inputs+0outputs (0major+630060minor)pagefaults 0swaps
+112.93user 2.49system 1:00.95elapsed 189%CPU (0avgtext+0avgdata 1892248maxresident)k
+0inputs+0outputs (0major+622690minor)pagefaults 0swaps

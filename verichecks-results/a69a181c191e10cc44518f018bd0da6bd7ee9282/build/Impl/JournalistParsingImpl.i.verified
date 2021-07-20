@@ -1,15 +1,15 @@
 Overall: Success
 
-Total build time: 307 seconds
+Total build time: 309 seconds
 
 Slowest files:
-	39.38	./lib/Base/Sequences.i.dfy
-	26.22	./lib/Checksums/CRC32C_Lemmas.i.dfy
-	25.3	./lib/Checksums/F2_X_Lemmas.i.dfy
-	19.63	./lib/Checksums/CRC32CImpl.i.dfy
-	18.01	./BlockCacheSystem/JournalRange.i.dfy
-	16.1	./lib/Lang/LinearSequence.i.dfy
-	14.8	./ByteBlockCacheSystem/JournalBytes.i.dfy
-	14.54	./lib/Checksums/BitLemmas.i.dfy
-	14.45	./Impl/JournalistParsingImpl.i.dfy
-	13.34	./lib/Checksums/CRC32C_Lut.i.dfy
+	40.09	./lib/Base/Sequences.i.dfy
+	26.92	./lib/Checksums/CRC32C_Lemmas.i.dfy
+	25.22	./lib/Checksums/F2_X_Lemmas.i.dfy
+	19.03	./lib/Checksums/CRC32CImpl.i.dfy
+	18.3	./BlockCacheSystem/JournalRange.i.dfy
+	16.74	./lib/Lang/LinearSequence.i.dfy
+	14.86	./lib/Checksums/BitLemmas.i.dfy
+	14.7	./ByteBlockCacheSystem/JournalBytes.i.dfy
+	14.36	./Impl/JournalistParsingImpl.i.dfy
+	14.01	./lib/Checksums/CRC32C_Lut.i.dfy

@@ -1,18 +1,15 @@
-Overall: Fail
+Overall: Success
 
-Files failing with verification error
-	./lib/Buckets/LKMBPKVOps.i.dfy
-
-Total build time: 5688 seconds
+Total build time: 5702 seconds
 
 Slowest files:
-	836.42	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
-	398.66	./Impl/IndirectionTable.i.dfy
-	391.9	./Betree/BetreeInv.i.dfy
-	267.97	./lib/Base/BitsetLemmas.i.dfy
-	252.8	./lib/Base/total_order.i.dfy
-	173.91	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
-	171.35	./lib/Buckets/PackedKV.i.dfy
-	169.3	./lib/Buckets/BucketImpl.i.dfy
-	162.84	./lib/Buckets/TranslationImpl.i.dfy
-	154.11	./lib/Buckets/TranslationLib.i.dfy
+	832.62	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	401.57	./Impl/IndirectionTable.i.dfy
+	393.85	./Betree/BetreeInv.i.dfy
+	268.92	./lib/Base/BitsetLemmas.i.dfy
+	254.51	./lib/Base/total_order.i.dfy
+	183.32	./lib/Buckets/PackedKV.i.dfy
+	172.27	./lib/Buckets/BucketImpl.i.dfy
+	171.96	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
+	160.55	./lib/Buckets/TranslationLib.i.dfy
+	155.72	./lib/Buckets/TranslationImpl.i.dfy

@@ -1,4 +1,6 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/Impl/FlushImpl.i.dfy(37,34): Verification out of resource (Impl$$FlushImpl.__default.doFlush)
 
-Dafny program verifier finished with 4 verified, 0 errors
-128.18user 1.98system 1:49.10elapsed 119%CPU (0avgtext+0avgdata 1385140maxresident)k
-0inputs+0outputs (0major+595262minor)pagefaults 0swaps
+Dafny program verifier finished with 3 verified, 0 errors, 1 out of resource
+Command exited with non-zero status 4
+137.44user 2.08system 1:58.82elapsed 117%CPU (0avgtext+0avgdata 1383492maxresident)k
+0inputs+0outputs (0major+638920minor)pagefaults 0swaps

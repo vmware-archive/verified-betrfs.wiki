@@ -3,4 +3,4 @@ Overall: Success
 Total build time: 1 seconds
 
 Slowest files:
-	1.46	./lib/Lang/Inout.i.dfy
+	1.44	./lib/Lang/Inout.i.dfy
