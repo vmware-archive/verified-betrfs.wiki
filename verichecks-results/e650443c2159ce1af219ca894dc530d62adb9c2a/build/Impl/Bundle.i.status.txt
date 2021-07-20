@@ -1,0 +1,4 @@
+verification error:
+  lib/Buckets/LKMBPKVOps.i.dfy
+exceeded rlimit:
+  ByteBlockCacheSystem/InterpretationDisk.i.dfy
