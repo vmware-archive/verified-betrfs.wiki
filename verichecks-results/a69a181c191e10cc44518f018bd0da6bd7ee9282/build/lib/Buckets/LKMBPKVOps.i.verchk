@@ -1,0 +1,28 @@
+/home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(330,34): Error: assertion violation
+Execution trace:
+    (0,0): anon0
+    (0,0): anon65_Then
+    (0,0): anon66_Then
+    (0,0): anon67_Then
+    (0,0): anon5
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(225,5): anon68_Else
+    (0,0): anon69_Then
+    (0,0): anon70_Then
+    (0,0): anon71_Then
+    (0,0): anon12
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(228,5): anon72_Else
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(232,5): anon73_Else
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(235,5): anon74_Else
+    (0,0): anon75_Else
+    (0,0): anon79_Else
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(269,5): anon81_LoopHead
+    (0,0): anon81_LoopBody
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(269,5): anon82_Else
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(269,5): anon83_Else
+    /home/ubuntu/actions-runner/_work/verified-betrfs/verified-betrfs/lib/Buckets/LKMBPKVOps.i.dfy(298,7): anon91_Else
+    (0,0): anon100_Then
+
+Dafny program verifier finished with 27 verified, 1 error
+Command exited with non-zero status 4
+109.21user 1.39system 1:08.73elapsed 160%CPU (0avgtext+0avgdata 887972maxresident)k
+0inputs+0outputs (0major+358109minor)pagefaults 0swaps

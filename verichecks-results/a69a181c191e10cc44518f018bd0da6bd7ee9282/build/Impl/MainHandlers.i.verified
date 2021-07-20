@@ -1,0 +1,18 @@
+Overall: Fail
+
+Files failing with verification error
+	./lib/Buckets/LKMBPKVOps.i.dfy
+
+Total build time: 18787 seconds
+
+Slowest files:
+	3741.94	./ByteBlockCacheSystem/InterpretationDisk.i.dfy
+	1413.55	./ByteBlockCacheSystem/ByteSystem.i.dfy
+	836.42	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	833.52	./BlockCacheSystem/BlockSystem.i.dfy
+	398.66	./Impl/IndirectionTable.i.dfy
+	391.9	./Betree/BetreeInv.i.dfy
+	277.59	./Impl/MarshallingImpl.i.dfy
+	267.97	./lib/Base/BitsetLemmas.i.dfy
+	256.67	./Impl/CommitterImpl.i.dfy
+	252.8	./lib/Base/total_order.i.dfy
