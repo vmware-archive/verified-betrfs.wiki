@@ -1,0 +1,15 @@
+Overall: Success
+
+Total build time: 8639 seconds
+
+Slowest files:
+	850.22	./PivotBetree/PivotBetreeSpecRefinement.i.dfy
+	401.78	./Impl/IndirectionTable.i.dfy
+	396.15	./Betree/BetreeInv.i.dfy
+	278.12	./Impl/MarshallingImpl.i.dfy
+	267.47	./lib/Base/BitsetLemmas.i.dfy
+	253.76	./lib/Base/total_order.i.dfy
+	236.92	./Impl/BookkeepingModel.i.dfy
+	219.55	./Impl/EvictImpl.i.dfy
+	210.39	./Impl/IOImpl.i.dfy
+	198.7	./PivotBetree/PivotBetreeSpecWFNodes.i.dfy
